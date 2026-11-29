@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2584,
+    "totalAPIs": 2585,
     "totalCategories": 51,
-    "lastUpdated": "2026-11-29T07:22:35.034Z"
+    "lastUpdated": "2026-11-29T07:34:20.205Z"
   },
   "categories": [
     {
@@ -12167,6 +12167,15 @@
           "https": true,
           "cors": "unknown",
           "link": "https://ipwhois.net/"
+        },
+        {
+          "name": "IPIDB",
+          "slug": "geocoding-ipidb",
+          "description": "IP geolocation API: city, coordinates, time zone, ISP, ASN and connection type",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "link": "https://ipidb.com/docs/"
         }
       ]
     },
