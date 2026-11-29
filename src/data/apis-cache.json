@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2585,
+    "totalAPIs": 2608,
     "totalCategories": 51,
-    "lastUpdated": "2026-11-29T11:14:12.955Z"
+    "lastUpdated": "2026-11-29T17:16:08.724Z"
   },
   "categories": [
     {
@@ -620,6 +620,15 @@
           "https": true,
           "cors": "yes",
           "slug": "art-design-art-institute-of-chicago"
+        },
+        {
+          "name": "ColorID",
+          "link": "https://colorid.org/api/",
+          "description": "Closest paint colors to any hex across 35 brands and RAL, plus search by color name or code",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "art-design-colorid"
         },
         {
           "name": "Colormind",
@@ -1360,6 +1369,15 @@
           "slug": "books-open-library"
         },
         {
+          "name": "OpenQuran",
+          "link": "https://openquran.app/en/developers",
+          "description": "Free AI search that returns Quran surah and verse references from a plain-language query",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "books-openquran"
+        },
+        {
           "name": "Penguin Publishing",
           "link": "http://www.penguinrandomhouse.biz/webservices/rest/",
           "description": "Books, book covers and related data",
@@ -1634,6 +1652,15 @@
           "https": true,
           "cors": "no",
           "slug": "business-gstinapi"
+        },
+        {
+          "name": "Hailtrades",
+          "link": "https://hailtrades.com/for-agents",
+          "description": "Emergency plumbers and electricians in Toronto/GTA: hours, call-out fees, licences",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "business-hailtrades"
         },
         {
           "name": "Instatus",
@@ -2957,11 +2984,11 @@
         },
         {
           "name": "CoinStats",
-          "link": "https://documenter.getpostman.com/view/5734027/RzZ6Hzr3?version=latest",
-          "description": "Crypto Tracker",
-          "auth": "No",
+          "link": "https://coinstats.app/api-docs",
+          "description": "Crypto prices, market data, wallet balances and news",
+          "auth": "apiKey",
           "https": true,
-          "cors": "unknown",
+          "cors": "yes",
           "slug": "cryptocurrency-coinstats"
         },
         {
@@ -3965,6 +3992,15 @@
           "https": true,
           "cors": "yes",
           "slug": "data-validation-attestwire"
+        },
+        {
+          "name": "CheckVAT",
+          "link": "https://checkvatnumber.co.uk/vat-api",
+          "description": "UK and EU VAT number checks: live EU VIES lookups and UK format and check digit validation",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "data-validation-checkvat"
         },
         {
           "name": "EU VAT Format Check",
@@ -6358,6 +6394,15 @@
           "slug": "development-unique-domains"
         },
         {
+          "name": "UrlChart",
+          "link": "https://urlchart.com",
+          "description": "Chart images from a URL, compatible with Google Image Charts; free tier without a key",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "development-urlchart"
+        },
+        {
           "name": "URLpipe",
           "link": "https://urlpipe.dev/docs",
           "description": "Turn a URL into Markdown, screenshots, metadata or Lighthouse audits, rendered in real Chrome",
@@ -7663,6 +7708,15 @@
           "slug": "email-mailtrap"
         },
         {
+          "name": "MyTempMail",
+          "link": "https://mytempmail.cc/developers/",
+          "description": "Disposable receive-only inboxes for testing signup and verification emails",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "email-mytempmail"
+        },
+        {
           "name": "Nitrosend",
           "link": "https://docs.nitrosend.com/api",
           "description": "Send marketing and transactional email; manage contacts, segments and flows",
@@ -7688,6 +7742,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "email-rankfabrik-verify"
+        },
+        {
+          "name": "Sendfinery",
+          "link": "https://sendfinery.com/docs",
+          "description": "Check a domain's SPF, DKIM, DMARC and MX records, look up DNS and analyze email headers",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "email-sendfinery"
         },
         {
           "name": "Sendgrid",
@@ -7814,6 +7877,15 @@
           "https": true,
           "cors": "unknown",
           "link": "https://fairvalid.com/en/help/api"
+        },
+        {
+          "name": "Poptin REST API",
+          "slug": "email-poptin-rest-api",
+          "description": "Manage popups, forms, contacts, conversions, and email campaigns",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "link": "https://developers.poptin.com/docs/getting-started"
         }
       ]
     },
@@ -8731,6 +8803,15 @@
           "slug": "finance-farmdash"
         },
         {
+          "name": "Fear Gauge by Trifecta Signals",
+          "link": "https://github.com/trifectasignals/fear-gauge-feed",
+          "description": "Daily close-based stock market sentiment gauge (0-100) as free JSON",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "finance-fear-gauge-by-trifecta-signals"
+        },
+        {
           "name": "Fed Treasury",
           "link": "https://fiscaldata.treasury.gov/api-documentation/",
           "description": "U.S. Department of the Treasury Data",
@@ -9118,6 +9199,15 @@
           "slug": "finance-nubra"
         },
         {
+          "name": "Numbers, Singapore",
+          "link": "https://numbers.sg/developers/",
+          "description": "Singapore SORA, T-bills, COE, CPF, tax and SGD exchange rates, each with its source and date",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "finance-numbers-singapore"
+        },
+        {
           "name": "OpenFIGI",
           "link": "https://www.openfigi.com/api",
           "description": "Equity, index, futures, options symbology from Bloomberg LP",
@@ -9325,6 +9415,15 @@
           "slug": "finance-sanctions-screening"
         },
         {
+          "name": "T21",
+          "link": "https://t21.one/en/developers/",
+          "description": "Mongolian financial facts (prices, filings, ownership, statistics) with source and observation time",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "finance-t21"
+        },
+        {
           "name": "Tax Data",
           "link": "https://apilayer.com/marketplace/tax_data-api",
           "description": "Instant VAT number and tax validation across the globe",
@@ -9386,6 +9485,15 @@
           "https": true,
           "cors": "yes",
           "slug": "finance-tradoshi"
+        },
+        {
+          "name": "Trifecta Oscillator",
+          "link": "https://github.com/trifectasignals/oscillator-feed",
+          "description": "Daily close-based market-breadth oscillator reading as free JSON, history back to 1999",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "finance-trifecta-oscillator"
         },
         {
           "name": "Twelve Data",
@@ -9494,6 +9602,15 @@
           "https": true,
           "cors": "yes",
           "slug": "finance-yahoo-finance"
+        },
+        {
+          "name": "YieldTerminal Pro",
+          "link": "https://yieldterminalpro.com/developers",
+          "description": "Quarterly revenue, net income and EPS read from company results filings, each with its SEC link",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "finance-yieldterminal-pro"
         },
         {
           "name": "YNAB",
@@ -9698,6 +9815,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "food-drink-fruityvice"
+        },
+        {
+          "name": "HealthyFastFood",
+          "link": "https://healthyfastfood.org/developers",
+          "description": "Restaurant menu, nutrition, size and allergen data for 290+ chains across 6 countries",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "food-drink-healthyfastfood"
         },
         {
           "name": "IndiaRestros",
@@ -11521,6 +11647,15 @@
           "slug": "geocoding-ipapi-co"
         },
         {
+          "name": "IPDatum",
+          "link": "https://www.ipdatum.com/docs",
+          "description": "IPv4/IPv6 geolocation, ASN, and VPN/proxy/Tor/cloud/anycast signals with confidence radius",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "geocoding-ipdatum"
+        },
+        {
           "name": "IPGEO",
           "link": "https://api.techniknews.net/ipgeo/",
           "description": "Unlimited free IP Address API with useful information",
@@ -11809,6 +11944,15 @@
           "slug": "geocoding-parcelgps"
         },
         {
+          "name": "ParseAddr",
+          "link": "https://parseaddr.com/docs",
+          "description": "Split free-text postal addresses into structured fields",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "geocoding-parseaddr"
+        },
+        {
           "name": "Pinball Map",
           "link": "https://pinballmap.com/api/v1/docs",
           "description": "A crowdsourced map of public pinball machines",
@@ -11843,6 +11987,15 @@
           "https": true,
           "cors": "yes",
           "slug": "geocoding-postalcodecheck"
+        },
+        {
+          "name": "PostalCR",
+          "link": "https://postalcr.dev/en/api/",
+          "description": "Costa Rica postal codes for every province, canton and district, plus towns and beaches",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "geocoding-postalcr"
         },
         {
           "name": "Postali",
@@ -14839,6 +14992,15 @@
           "slug": "machine-learning-not-human-search"
         },
         {
+          "name": "nRouter",
+          "link": "https://nrouter.ai/docs",
+          "description": "OpenAI-compatible LLM gateway with routing, per-key budgets and request audit records",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "slug": "machine-learning-nrouter"
+        },
+        {
           "name": "onomeo",
           "link": "https://onomeo.com/docs",
           "description": "OpenAI-compatible, about 30 free LLMs, 30 calls per 5 hours, optional pay-as-you-go, public beta",
@@ -15989,6 +16151,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "open-data-genesis"
+        },
+        {
+          "name": "GPU Price Index",
+          "link": "https://bestneoclouds.com/gpu-price-index/",
+          "description": "On-demand GPU cloud prices per GPU-hour from 21 providers, plus a weekly median index (CSV, JSON)",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "open-data-gpu-price-index"
         },
         {
           "name": "hexplace",
@@ -18058,6 +18229,15 @@
           "slug": "science-math-spacex"
         },
         {
+          "name": "Starport",
+          "link": "https://starport.im/data/api",
+          "description": "Visible satellite passes, launch schedule with viewing spots, satellite coverage, GPS jamming",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "science-math-starport"
+        },
+        {
           "name": "Sunrise and Sunset",
           "link": "https://sunrise-sunset.org/api",
           "description": "Sunset and sunrise times for a given latitude and longitude",
@@ -18341,6 +18521,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "security-emailrep"
+        },
+        {
+          "name": "EPSS",
+          "link": "https://api.first.org/epss/",
+          "description": "Exploit Prediction Scoring System scores for CVEs, published daily by FIRST",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "security-epss"
         },
         {
           "name": "Escape",
@@ -18878,6 +19067,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "shopping-cartscout"
+        },
+        {
+          "name": "CompsAPI",
+          "link": "https://compsapi.com/docs",
+          "description": "Sold eBay listings with 3 years of price history, plus sold prices from 12 more marketplaces",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "shopping-compsapi"
         },
         {
           "name": "DeepScout",
@@ -23474,6 +23672,15 @@
           "https": true,
           "cors": "yes",
           "slug": "weather-terrace-weather"
+        },
+        {
+          "name": "tides.watch",
+          "link": "https://tides.watch/api/",
+          "description": "Worldwide tide times and heights from official and open sources",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "weather-tides-watch"
         },
         {
           "name": "Tomorrow",
