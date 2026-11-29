@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-11-28T05:16:55.546Z"
+    "lastUpdated": "2026-11-29T07:22:34.826Z"
   },
   "add": [
     {
@@ -710,6 +710,16 @@
       "https": true,
       "cors": "yes",
       "source_issue": 151
+    },
+    {
+      "name": "IPWHOIS.net",
+      "link": "https://ipwhois.net/",
+      "description": "IP WHOIS, geolocation, ASN, VPN flag and abuse contact for any IPv4/IPv6 address",
+      "category": "Geocoding",
+      "auth": "apiKey",
+      "https": true,
+      "cors": "unknown",
+      "source_issue": 152
     }
   ],
   "remove": [],

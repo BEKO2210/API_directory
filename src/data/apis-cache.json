@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2561,
+    "totalAPIs": 2584,
     "totalCategories": 51,
-    "lastUpdated": "2026-11-28T11:07:01.554Z"
+    "lastUpdated": "2026-11-29T07:22:35.034Z"
   },
   "categories": [
     {
@@ -2110,6 +2110,15 @@
           "slug": "calendar-czech-namedays-calendar"
         },
         {
+          "name": "EventCompletion",
+          "link": "https://eventcompletion.com/agents",
+          "description": "Source-verified dates for sports events, festivals and French school holidays",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "calendar-eventcompletion"
+        },
+        {
           "name": "Festivo Public Holidays",
           "link": "https://docs.getfestivo.com/docs/products/public-holidays-api/intro",
           "description": "Fastest and most advanced public holiday and observance service on the market",
@@ -4003,6 +4012,15 @@
           "slug": "data-validation-purgomalum"
         },
         {
+          "name": "Qelka",
+          "link": "https://qelka.com/docs",
+          "description": "Validate phones, verify emails, analyze IPs, check IBAN, VAT, VIN and LEI; free tier",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "data-validation-qelka"
+        },
+        {
           "name": "RevAddress",
           "link": "https://revaddress.com/docs/",
           "description": "US address standardization, congressional and state legislative districts, Census data; free tier",
@@ -4142,6 +4160,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "development-userstack"
+        },
+        {
+          "name": "12happy",
+          "link": "https://be.12hpy.com/docs/api",
+          "description": "Create uptime monitors and read incidents, uptime and response times; the free plan includes a key",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "development-12happy"
         },
         {
           "name": "24 Pull Requests",
@@ -4700,6 +4727,15 @@
           "https": true,
           "cors": "yes",
           "slug": "development-endoflife-date"
+        },
+        {
+          "name": "EnrichedNow",
+          "link": "https://docs.enrichednow.com",
+          "description": "Structured JSON records from 450+ ready-made scrapers across 200+ sites",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "development-enrichednow"
         },
         {
           "name": "Enterno",
@@ -6259,6 +6295,15 @@
           "slug": "development-tinymind-agent-tools"
         },
         {
+          "name": "Tool Chest Co",
+          "link": "https://toolchestco.com/#api",
+          "description": "Free JSON utilities: random numbers, dice, coin, passwords, unscramble, shuffle",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "development-tool-chest-co"
+        },
+        {
           "name": "ToolForte",
           "link": "https://toolforte.com/developers",
           "description": "Deterministic utilities: IBAN/VAT validation, cron parsing, regex, diffs, Dutch holidays, test data",
@@ -6937,6 +6982,15 @@
           "slug": "documents-productivity-kaijuconverter"
         },
         {
+          "name": "makesPDF",
+          "link": "https://makespdf.com/docs/api",
+          "description": "Render Markdown or data-filled templates to accessible PDF/UA-1 and PDF/A-2A PDFs; free tier",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "documents-productivity-makespdf"
+        },
+        {
           "name": "Mattermost",
           "link": "https://api.mattermost.com/",
           "description": "An open source platform for developer collaboration",
@@ -7178,6 +7232,15 @@
           "https": true,
           "cors": "yes",
           "slug": "documents-productivity-teamsort"
+        },
+        {
+          "name": "TexToolsAI",
+          "link": "https://texttoolsai.org",
+          "description": "Convert Markdown to sanitized HTML",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "slug": "documents-productivity-textoolsai"
         },
         {
           "name": "The Drive AI",
@@ -8329,6 +8392,15 @@
           "slug": "events-seatgeek"
         },
         {
+          "name": "Suumer",
+          "link": "https://suumer.com/api",
+          "description": "Local US events by town and date (trivia, live music, karaoke), each checked at its source",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "events-suumer"
+        },
+        {
           "name": "Things To Do",
           "link": "https://thingstodoapi.com/docs/",
           "description": "Local events in plain words: concerts, pop-ups, markets, classes, gallery nights",
@@ -8569,6 +8641,15 @@
           "slug": "finance-degenscan-intel-macro"
         },
         {
+          "name": "DescriptorAPI",
+          "link": "https://descriptorapi.com/docs",
+          "description": "Turn raw card statement lines into clean merchant data, Arabic script included",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "slug": "finance-descriptorapi"
+        },
+        {
           "name": "Dino.markets",
           "link": "https://dino.markets/docs",
           "description": "Matched Kalshi and Polymarket prediction-market data, cross-venue spreads",
@@ -8630,6 +8711,15 @@
           "https": true,
           "cors": "yes",
           "slug": "finance-estimatetax"
+        },
+        {
+          "name": "EU ETF Check",
+          "link": "https://api.ucitsfinder.com/",
+          "description": "EU retail eligibility (PRIIPs) of tickers and UCITS alternatives to US ETFs",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "finance-eu-etf-check"
         },
         {
           "name": "FarmDash",
@@ -8875,6 +8965,15 @@
           "slug": "finance-intrinio"
         },
         {
+          "name": "Investboard Public Calculators",
+          "link": "https://investboard.com/calculators/api",
+          "description": "Compound interest, fund fees, rebalancing, and German investment tax calculations",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "finance-investboard-public-calculators"
+        },
+        {
           "name": "Invoice & Payment ID Validator",
           "link": "https://rapidapi.com/MohamedBahaa/api/invoice-payment-id-validator",
           "description": "Validate IBAN, BIC, EU VAT (live VIES), UK VAT and EIN, with a pay/review/hold payee check",
@@ -8882,6 +8981,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "finance-invoice-payment-id-validator"
+        },
+        {
+          "name": "Japan Alternative Data (EDINET)",
+          "link": "https://vivlica.vivlica.workers.dev/docs/api",
+          "description": "EDINET filings, large-holding reports and tender offers for Japanese listed companies as JSON",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "slug": "finance-japan-alternative-data-edinet"
         },
         {
           "name": "Klarna",
@@ -12050,6 +12158,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://www.ip2location.io/ip2whois-domains-documentation"
+        },
+        {
+          "name": "IPWHOIS.net",
+          "slug": "geocoding-ipwhois-net",
+          "description": "IP WHOIS, geolocation, ASN, VPN flag and abuse contact for any IPv4/IPv6 address",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "link": "https://ipwhois.net/"
         }
       ]
     },
@@ -12677,6 +12794,15 @@
           "https": true,
           "cors": "yes",
           "slug": "government-nu-legal-deutsches-recht"
+        },
+        {
+          "name": "Obrasgov",
+          "link": "https://api-publica.obrasgov.gestao.gov.br/obras/docs",
+          "description": "Data on federally funded public works in Brazil, including projects, contracts and progress",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "government-obrasgov"
         },
         {
           "name": "Open Government, ACT",
@@ -14317,6 +14443,15 @@
       "slug": "machine-learning",
       "apis": [
         {
+          "name": "AdapterSpot",
+          "link": "https://adapterspot.com/en/api/",
+          "description": "Read power adapter labels from a photo: voltage, current, wattage, plug and polarity as JSON",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "machine-learning-adapterspot"
+        },
+        {
           "name": "AI Economics Tools",
           "link": "https://piszczek.pl/tools/api",
           "description": "Token cost, LLM energy, agent-hour and Proof-Adjusted Autonomy calculators by Michał Piszczek",
@@ -14551,6 +14686,15 @@
           "slug": "machine-learning-inferdo"
         },
         {
+          "name": "InferIndex",
+          "link": "https://inferindex.dev/en/api",
+          "description": "LLM API prices by provider with conditions, price history and cost estimates",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "machine-learning-inferindex"
+        },
+        {
           "name": "Irisnet",
           "link": "https://irisnet.de/api/",
           "description": "Realtime content moderation API that blocks or blurs unwanted images in real-time",
@@ -14567,6 +14711,15 @@
           "https": true,
           "cors": "yes",
           "slug": "machine-learning-jina-ai"
+        },
+        {
+          "name": "JustTranscribe",
+          "link": "https://justtranscribe.ai/developers",
+          "description": "Timestamped transcripts with speaker labels from YouTube, TikTok links or audio and video files",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "machine-learning-justtranscribe"
         },
         {
           "name": "Keen IO",
@@ -14594,6 +14747,15 @@
           "https": true,
           "cors": "yes",
           "slug": "machine-learning-laya-decision-gateway"
+        },
+        {
+          "name": "LLMTR",
+          "link": "https://llmtr.com/docs/en/quickstart/",
+          "description": "OpenAI-compatible gateway to many LLM providers, including some free models",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "slug": "machine-learning-llmtr"
         },
         {
           "name": "Machinetutors",
@@ -15730,6 +15892,15 @@
           "slug": "open-data-coworkingview"
         },
         {
+          "name": "cropauth",
+          "link": "https://cropauth-api.axolo6.workers.dev/",
+          "description": "German and French plant protection product authorisations, with a dated daily change feed",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "open-data-cropauth"
+        },
+        {
           "name": "CuttingToolsAI",
           "link": "https://cuttingtoolsai.eu/api",
           "description": "Cross-brand carbide insert grade equivalents by ISO application class",
@@ -15782,6 +15953,15 @@
           "https": true,
           "cors": "yes",
           "slug": "open-data-eosl"
+        },
+        {
+          "name": "Everyversion",
+          "link": "https://everyversion.net/api/",
+          "description": "Every version of popular Windows, macOS and Linux apps, with official download links and SHA-256",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "open-data-everyversion"
         },
         {
           "name": "French Address Search",
@@ -17941,6 +18121,15 @@
           "slug": "science-math-usgs-water-services"
         },
         {
+          "name": "VPS Scouter",
+          "link": "https://vpsscouter.com/data",
+          "description": "Weekly VPS prices and specs from 34 providers in CSV and JSON, CC BY 4.0",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "science-math-vps-scouter"
+        },
+        {
           "name": "World Bank",
           "link": "https://datahelpdesk.worldbank.org/knowledgebase/topics/125589",
           "description": "World Data",
@@ -19010,6 +19199,15 @@
           "https": true,
           "cors": "yes",
           "slug": "social-4chan"
+        },
+        {
+          "name": "Ampost",
+          "link": "https://ampost.io/docs",
+          "description": "Publish and schedule posts on 11 social networks from one API, with a free tier",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "social-ampost"
         },
         {
           "name": "API Direct",
@@ -22256,6 +22454,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "vehicle-nhtsa-vehicle-recalls"
+        },
+        {
+          "name": "Oil & Miles",
+          "link": "https://oilandmiles.com/developers",
+          "description": "US OBD-II code meanings, owner's-manual coolant specs, repair-cost ranges and warranty extensions",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "vehicle-oil-miles"
         },
         {
           "name": "ProblemsByVin",
