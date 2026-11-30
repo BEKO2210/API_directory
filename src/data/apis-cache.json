@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2608,
+    "totalAPIs": 2625,
     "totalCategories": 51,
-    "lastUpdated": "2026-11-29T17:16:08.724Z"
+    "lastUpdated": "2026-11-30T12:38:37.186Z"
   },
   "categories": [
     {
@@ -667,6 +667,15 @@
           "slug": "art-design-dribbble"
         },
         {
+          "name": "Drint",
+          "link": "https://drint.io/developers",
+          "description": "3D packaging mockups and print-ready dielines (FEFCO, ECMA) at any size",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "art-design-drint"
+        },
+        {
           "name": "DummyImage",
           "link": "https://dummyimage.com/",
           "description": "Generate placeholder images with custom size, colors and text",
@@ -1019,6 +1028,15 @@
           "https": true,
           "cors": "no",
           "slug": "blockchain-blockscout"
+        },
+        {
+          "name": "Carbium",
+          "link": "https://carbium.sh/docs",
+          "description": "Solana JSON-RPC, DAS, WebSocket and a quote API, with a free plan and a no-key endpoint",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "blockchain-carbium"
         },
         {
           "name": "Chainlink",
@@ -1517,6 +1535,15 @@
           "https": true,
           "cors": "yes",
           "slug": "business-apache-superset"
+        },
+        {
+          "name": "Belfirm",
+          "link": "https://belfirm.be/en/docs/",
+          "description": "Belgian company register (KBO/BCE) with webhooks and email alerts on bankruptcy, moves and renames",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "business-belfirm"
         },
         {
           "name": "CEA Digital",
@@ -5809,6 +5836,15 @@
           "slug": "development-qrdx"
         },
         {
+          "name": "QRlanza",
+          "link": "https://qrlanza.com/free-qr-code-api",
+          "description": "Static QR codes as SVG or PNG from one GET request, with size, colors and error correction",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "development-qrlanza"
+        },
+        {
           "name": "QRX",
           "link": "https://qrx.codes/developers",
           "description": "Artistic, branded QR codes from a text prompt and a link, checked to scan",
@@ -7342,6 +7378,15 @@
           "slug": "documents-productivity-vector-express-v2-0"
         },
         {
+          "name": "VendID MRZ",
+          "link": "https://vend-id.com/sdk/docs",
+          "description": "Read passport and ID card MRZ from a photo, ICAO 9303 check digits verified",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "documents-productivity-vendid-mrz"
+        },
+        {
           "name": "WakaTime",
           "link": "https://wakatime.com/developers",
           "description": "Automated time tracking leaderboards for programmers",
@@ -7868,6 +7913,15 @@
           "https": true,
           "cors": "no",
           "slug": "email-xeramail-temp-mail"
+        },
+        {
+          "name": "ZeroBounce",
+          "link": "https://www.zerobounce.net/docs/",
+          "description": "Validate and score email addresses, find business emails and check recent inbox activity",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "email-zerobounce"
         },
         {
           "name": "FairValid",
@@ -10210,6 +10264,15 @@
           "slug": "games-comics-cross-universe"
         },
         {
+          "name": "Cubeyay",
+          "link": "https://cubeyay.com/cube-solver-api/",
+          "description": "Solve a 3x3 puzzle cube from a scramble or facelets, with each move explained in plain words",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "games-comics-cubeyay"
+        },
+        {
           "name": "Deck of Cards",
           "link": "http://deckofcardsapi.com/",
           "description": "Deck of Cards",
@@ -10991,6 +11054,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "games-comics-tetr-io"
+        },
+        {
+          "name": "The Board Game Database",
+          "link": "https://docs.theboardgamedb.com/",
+          "description": "Board games in 7 languages: players, play time, designers, publishers, awards and rules",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "games-comics-the-board-game-database"
         },
         {
           "name": "TickerMint",
@@ -14686,6 +14758,15 @@
           "slug": "machine-learning-clarifai"
         },
         {
+          "name": "ClipCloud",
+          "link": "https://clipcloud.cliplabs.top/docs/",
+          "description": "Text-to-image generation in 35 styles, prompts in any language, 25 free images a day",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "machine-learning-clipcloud"
+        },
+        {
           "name": "Cohere",
           "link": "https://docs.cohere.com/reference/about",
           "description": "NLP API for text generation, embeddings, classification and summarization with a free trial tier",
@@ -15340,6 +15421,15 @@
           "slug": "music-genrenator"
         },
         {
+          "name": "Hearthis",
+          "link": "https://hearthis.at/api/",
+          "description": "Music and DJ mixes: tracks, profiles, sets, groups, genres and search",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "music-hearthis"
+        },
+        {
           "name": "iTunes Search",
           "link": "https://affiliate.itunes.apple.com/resources/documentation/itunes-store-web-service-search-api/",
           "description": "Software products",
@@ -15473,6 +15563,15 @@
           "https": true,
           "cors": "no",
           "slug": "music-phishin"
+        },
+        {
+          "name": "PlayScan",
+          "link": "https://developer.playscan.app/docs",
+          "description": "Sheet music photos, scans and PDFs to MusicXML, MXL and MIDI (OMR)",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "music-playscan"
         },
         {
           "name": "Radio Browser",
@@ -16126,6 +16225,15 @@
           "slug": "open-data-eosl"
         },
         {
+          "name": "Errata Air Alerts",
+          "link": "https://api.errata.page/docs/",
+          "description": "Air-danger alerts (UAV, missile) by Russian region from official and relay channels, with history",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "open-data-errata-air-alerts"
+        },
+        {
           "name": "Everyversion",
           "link": "https://everyversion.net/api/",
           "description": "Every version of popular Windows, macOS and Linux apps, with official download links and SHA-256",
@@ -16232,6 +16340,15 @@
           "https": true,
           "cors": "no",
           "slug": "open-data-kite"
+        },
+        {
+          "name": "Korea Real Estate",
+          "link": "https://api.koreapropertydata.com/docs",
+          "description": "South Korean property sale and lease records from the government (MOLIT), in English",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "open-data-korea-real-estate"
         },
         {
           "name": "Kvartiry-Phuket",
@@ -19507,6 +19624,15 @@
           "slug": "social-doge-meme"
         },
         {
+          "name": "EGC Tracker",
+          "link": "https://egctracker.com/docs",
+          "description": "Winning posts, hooks and team playbooks from tech company founders and employees on X",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "social-egc-tracker"
+        },
+        {
           "name": "Facebook",
           "link": "https://developers.facebook.com/",
           "description": "Facebook Login, Share on FB, Social Plugins, Analytics and more",
@@ -19804,6 +19930,15 @@
           "slug": "social-slack"
         },
         {
+          "name": "SocialAPI",
+          "link": "https://socialapi.sh/docs",
+          "description": "Public profiles, posts, comments and trends from TikTok, Instagram, YouTube, X, Reddit and more",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "social-socialapi"
+        },
+        {
           "name": "SocialCrawl",
           "link": "https://www.socialcrawl.dev/docs",
           "description": "Social and commerce data from 50+ platforms in one JSON schema",
@@ -19820,6 +19955,15 @@
           "https": true,
           "cors": "no",
           "slug": "social-socialswarm"
+        },
+        {
+          "name": "SocialTap",
+          "link": "https://socialtap.dev/docs/",
+          "description": "Public profiles, posts, comments and transcripts from 35 social platforms in one schema",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "social-socialtap"
         },
         {
           "name": "SwarmMemo",
@@ -20573,6 +20717,15 @@
           "https": true,
           "cors": "yes",
           "slug": "sports-fitness-sport-vision"
+        },
+        {
+          "name": "Sports Data Platform",
+          "link": "https://sportsdataplatform.me/docs",
+          "description": "Historical football standings (1938-2026), match stats and closing odds via OpenAPI 3.1",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "sports-fitness-sports-data-platform"
         },
         {
           "name": "Sports Jedi",
