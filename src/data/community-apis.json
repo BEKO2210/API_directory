@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-11-29T17:16:08.491Z"
+    "lastUpdated": "2026-12-01T20:58:26.646Z"
   },
   "add": [
     {
@@ -740,6 +740,16 @@
       "https": true,
       "cors": "unknown",
       "source_issue": 154
+    },
+    {
+      "name": "QuelLLM Local Model Catalog",
+      "link": "https://quelllm.fr/api/",
+      "description": "Free JSON catalog of open-weight LLMs, GPU requirements, and local hardware compatibility.",
+      "category": "Machine Learning",
+      "auth": "",
+      "https": true,
+      "cors": "yes",
+      "source_issue": 156
     }
   ],
   "remove": [],
