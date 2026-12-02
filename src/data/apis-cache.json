@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2625,
+    "totalAPIs": 2626,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-01T20:58:27.026Z"
+    "lastUpdated": "2026-12-02T03:11:53.042Z"
   },
   "categories": [
     {
@@ -11198,6 +11198,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://gocdkey.nl/data"
+        },
+        {
+          "name": "TypeMatchup",
+          "slug": "games-comics-typematchup",
+          "description": "Look up Pokémon by type or name and calculate defensive weaknesses and attack multipliers.",
+          "auth": "",
+          "https": true,
+          "cors": "no",
+          "link": "https://www.typematchup.org/openapi.json"
         }
       ]
     },

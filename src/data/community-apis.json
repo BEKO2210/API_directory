@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-01T20:58:26.646Z"
+    "lastUpdated": "2026-12-02T03:11:52.763Z"
   },
   "add": [
     {
@@ -750,6 +750,16 @@
       "https": true,
       "cors": "yes",
       "source_issue": 156
+    },
+    {
+      "name": "TypeMatchup",
+      "link": "https://www.typematchup.org/openapi.json",
+      "description": "Look up Pokémon by type or name and calculate defensive weaknesses and attack multipliers.",
+      "category": "Games & Comics",
+      "auth": "",
+      "https": true,
+      "cors": "no",
+      "source_issue": 157
     }
   ],
   "remove": [],
