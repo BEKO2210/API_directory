@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2626,
+    "totalAPIs": 2627,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-02T03:11:53.042Z"
+    "lastUpdated": "2026-12-02T03:19:52.292Z"
   },
   "categories": [
     {
@@ -224,6 +224,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "animals-xeno-canto"
+        },
+        {
+          "name": "API Recipe",
+          "slug": "animals-api-recipe",
+          "description": "Search recipes by ingredient and retrieve ingredient lists and cooking steps.",
+          "auth": "",
+          "https": true,
+          "cors": "no",
+          "link": "https://apirecipe.com/developers"
         }
       ]
     },
