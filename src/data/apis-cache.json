@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2627,
+    "totalAPIs": 2628,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-02T03:19:52.292Z"
+    "lastUpdated": "2026-12-02T07:47:32.172Z"
   },
   "categories": [
     {
@@ -2102,6 +2102,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://datacircle.dev"
+        },
+        {
+          "name": "Sirenic",
+          "slug": "business-sirenic",
+          "description": "Company data from official French and European registers: profiles, accounts, sanctions, VAT, IBAN",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "link": "https://api.sirenic.eu/en/api"
         }
       ]
     },
