@@ -790,6 +790,15 @@
       "https": true,
       "cors": "unknown",
       "source_issue": 160
+    },
+    {
+      "name": "Revenue Scout MCP",
+      "link": "https://revenuescout.ai/product/agents",
+      "description": "Read saved social sales leads and source evidence with a scoped key and metered free credits.",
+      "category": "Business",
+      "auth": "apiKey",
+      "https": true,
+      "cors": "unknown"
     }
   ],
   "remove": [],
