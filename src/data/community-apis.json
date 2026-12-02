@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-02T07:47:31.998Z"
+    "lastUpdated": "2026-12-02T13:24:13.378Z"
   },
   "add": [
     {
@@ -780,6 +780,16 @@
       "https": true,
       "cors": "yes",
       "source_issue": 159
+    },
+    {
+      "name": "MAK Immigration Source Guide",
+      "link": "https://mak-public-rcic-mcp.vercel.app/sources",
+      "description": "Read-only MCP for Canadian immigration official-source links and educational references.",
+      "category": "Documents & Productivity",
+      "auth": "",
+      "https": true,
+      "cors": "unknown",
+      "source_issue": 160
     }
   ],
   "remove": [],

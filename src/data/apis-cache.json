@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2628,
+    "totalAPIs": 2629,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-02T07:47:32.172Z"
+    "lastUpdated": "2026-12-02T13:24:13.554Z"
   },
   "categories": [
     {
@@ -7457,6 +7457,15 @@
           "https": true,
           "cors": "unknown",
           "link": "https://fastscribe.org/help/mcp-server"
+        },
+        {
+          "name": "MAK Immigration Source Guide",
+          "slug": "documents-productivity-mak-immigration-source-guide",
+          "description": "Read-only MCP for Canadian immigration official-source links and educational references.",
+          "auth": "",
+          "https": true,
+          "cors": "unknown",
+          "link": "https://mak-public-rcic-mcp.vercel.app/sources"
         }
       ]
     },
