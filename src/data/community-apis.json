@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-03T00:17:02.092Z"
+    "lastUpdated": "2026-12-03T23:06:53.788Z"
   },
   "add": [
     {
@@ -800,6 +800,16 @@
       "https": true,
       "cors": "unknown",
       "source_issue": 162
+    },
+    {
+      "name": "BounceNot",
+      "link": "https://bouncenot.com/email-validation-api",
+      "description": "Verify individual email addresses and batch lists through a REST API.",
+      "category": "Email",
+      "auth": "apiKey",
+      "https": true,
+      "cors": "no",
+      "source_issue": 163
     }
   ],
   "remove": [],

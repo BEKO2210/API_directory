@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2656,
+    "totalAPIs": 2657,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-03T01:18:25.798Z"
+    "lastUpdated": "2026-12-03T23:06:54.074Z"
   },
   "categories": [
     {
@@ -8030,6 +8030,15 @@
           "https": true,
           "cors": "unknown",
           "link": "https://developers.poptin.com/docs/getting-started"
+        },
+        {
+          "name": "BounceNot",
+          "slug": "email-bouncenot",
+          "description": "Verify individual email addresses and batch lists through a REST API.",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "link": "https://bouncenot.com/email-validation-api"
         }
       ]
     },
