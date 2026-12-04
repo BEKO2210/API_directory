@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2658,
+    "totalAPIs": 2659,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-04T21:17:56.589Z"
+    "lastUpdated": "2026-12-04T21:33:06.929Z"
   },
   "categories": [
     {
@@ -12563,6 +12563,15 @@
           "https": true,
           "cors": "unknown",
           "link": "https://ipwhois.net/"
+        },
+        {
+          "name": "Encontra CEP",
+          "slug": "geocoding-encontra-cep",
+          "description": "Brazilian CEP lookup with IBGE code, coordinates, Census address count and nearby schools",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://encontracep.com.br/desenvolvedores/"
         }
       ]
     },

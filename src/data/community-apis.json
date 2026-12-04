@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-04T21:17:56.321Z"
+    "lastUpdated": "2026-12-04T21:33:06.703Z"
   },
   "add": [
     {
@@ -820,6 +820,16 @@
       "https": true,
       "cors": "yes",
       "source_issue": 165
+    },
+    {
+      "name": "Encontra CEP",
+      "link": "https://encontracep.com.br/desenvolvedores/",
+      "description": "Brazilian CEP lookup with IBGE code, coordinates, Census address count and nearby schools",
+      "category": "Geocoding",
+      "auth": "",
+      "https": true,
+      "cors": "yes",
+      "source_issue": 166
     }
   ],
   "remove": [],
