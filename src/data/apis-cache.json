@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2659,
+    "totalAPIs": 2660,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-04T21:33:06.929Z"
+    "lastUpdated": "2026-12-05T07:25:58.521Z"
   },
   "categories": [
     {
@@ -2174,7 +2174,7 @@
         },
         {
           "name": "Checkiday - National Holiday",
-          "link": "https://apilayer.com/marketplace/checkiday-api",
+          "link": "https://apilayer.com/developers/suite",
           "description": "Industry-leading holiday data with over 5,000 holidays and thousands of descriptions",
           "auth": "apiKey",
           "https": true,
@@ -7424,7 +7424,7 @@
         },
         {
           "name": "Smart Image Enhancement",
-          "link": "https://apilayer.com/marketplace/image_enhancement-api",
+          "link": "https://apilayer.com/developers/suite",
           "description": "Performs image upscaling by adding detail to images through multiple super-resolution algorithms",
           "auth": "apiKey",
           "https": true,
@@ -8732,7 +8732,7 @@
         },
         {
           "name": "Bank Data",
-          "link": "https://apilayer.com/marketplace/bank_data-api",
+          "link": "https://apilayer.com/developers/suite",
           "description": "Instant IBAN and SWIFT number validation across the globe",
           "auth": "apiKey",
           "https": true,
@@ -9596,7 +9596,7 @@
         },
         {
           "name": "Tax Data",
-          "link": "https://apilayer.com/marketplace/tax_data-api",
+          "link": "https://apilayer.com/developers/suite",
           "description": "Instant VAT number and tax validation across the globe",
           "auth": "apiKey",
           "https": true,
@@ -17132,6 +17132,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://www.gotopseo.com/api/public/ai-crawlers"
+        },
+        {
+          "name": "Fonsora Data Catalog",
+          "slug": "open-data-fonsora-data-catalog",
+          "description": "Find public datasets with source records, reuse terms and downloadable CSV or Parquet files",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://fonsora.net/agents/"
         }
       ]
     },
@@ -17804,7 +17813,7 @@
         },
         {
           "name": "Image Upload",
-          "link": "https://apilayer.com/marketplace/image_upload-api",
+          "link": "https://apilayer.com/developers/suite",
           "description": "Image Optimization",
           "auth": "apiKey",
           "https": true,
