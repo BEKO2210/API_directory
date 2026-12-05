@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2660,
+    "totalAPIs": 2661,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-05T11:19:46.272Z"
+    "lastUpdated": "2026-12-05T16:37:28.841Z"
   },
   "categories": [
     {
@@ -23810,6 +23810,15 @@
           "https": true,
           "cors": "no",
           "link": "https://getyoutubetranscript.com/youtube-transcript-api"
+        },
+        {
+          "name": "Apiwren Instagram Reels Downloader",
+          "slug": "video-apiwren-instagram-reels-downloader",
+          "description": "Public Instagram reel or post link to an MP4 with audio, caption, author and song",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "link": "https://apiwren.com/instagram-reels-api"
         }
       ]
     },

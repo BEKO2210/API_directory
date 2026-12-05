@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-05T07:25:58.282Z"
+    "lastUpdated": "2026-12-05T16:37:28.684Z"
   },
   "add": [
     {
@@ -840,6 +840,16 @@
       "https": true,
       "cors": "yes",
       "source_issue": 167
+    },
+    {
+      "name": "Apiwren Instagram Reels Downloader",
+      "link": "https://apiwren.com/instagram-reels-api",
+      "description": "Public Instagram reel or post link to an MP4 with audio, caption, author and song",
+      "category": "Video",
+      "auth": "apiKey",
+      "https": true,
+      "cors": "yes",
+      "source_issue": 168
     }
   ],
   "remove": [],
