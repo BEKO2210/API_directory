@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2661,
+    "totalAPIs": 2685,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-05T16:37:28.841Z"
+    "lastUpdated": "2026-12-06T11:10:06.119Z"
   },
   "categories": [
     {
@@ -1111,6 +1111,15 @@
           "slug": "blockchain-etherscan"
         },
         {
+          "name": "FreeRPC",
+          "link": "https://freerpc.com",
+          "description": "Free keyless RPC endpoints for Ethereum, Bitcoin, Solana and many other blockchains",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "blockchain-freerpc"
+        },
+        {
           "name": "Get Started with Web3",
           "link": "https://github.com/beihaili/Get-Started-with-Web3/blob/main/docs/api.md",
           "description": "Bilingual Web3 lessons, glossary search and role-based learning paths",
@@ -1627,6 +1636,15 @@
           "slug": "business-crustdata"
         },
         {
+          "name": "Deedz",
+          "link": "https://www.deedz.fr/developpeurs",
+          "description": "French company, director and trademark autocomplete with SIREN, SIRET, VAT number and activity",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "business-deedz"
+        },
+        {
           "name": "Domainsdb.info",
           "link": "https://domainsdb.info/",
           "description": "Registered Domain Names Search",
@@ -1634,6 +1652,15 @@
           "https": true,
           "cors": "no",
           "slug": "business-domainsdb-info"
+        },
+        {
+          "name": "EInvoice Engine",
+          "link": "https://einvoiceengine.com/docs/quickstart",
+          "description": "Validate, parse, convert and create EU e-invoices (XRechnung, ZUGFeRD, Peppol, KSeF), free sandbox",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "business-einvoice-engine"
         },
         {
           "name": "EuroValidate",
@@ -2936,6 +2963,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "cryptocurrency-coinbase-pro"
+        },
+        {
+          "name": "Coinbell",
+          "link": "https://coinbell.org/developers",
+          "description": "Live USDT P2P rates in 28 currencies, crypto prices, funding, liquidations and whale transfers",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "cryptocurrency-coinbell"
         },
         {
           "name": "CoinCap",
@@ -4630,6 +4666,15 @@
           "slug": "development-claudecookie"
         },
         {
+          "name": "Cloudbrowser",
+          "link": "https://cloudbrowser.tv/docs/api",
+          "description": "Manage persistent Chrome browsers for agents with CDP connections, pause and fork",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "development-cloudbrowser"
+        },
+        {
           "name": "Cloudflare",
           "link": "https://developers.cloudflare.com/api/",
           "description": "Manage DNS, CDN, Workers and other services; documented with an official OpenAPI 3.0 spec",
@@ -5890,6 +5935,15 @@
           "slug": "development-qr-kept"
         },
         {
+          "name": "QRCode Alligator",
+          "link": "https://qrcode-alligator.com/developers?utm_source=public-apis&utm_medium=dev_directory&utm_campaign=listings",
+          "description": "Create dynamic QR codes and short links, change destinations after printing, read scan statistics",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "development-qrcode-alligator"
+        },
+        {
           "name": "Qrcode Monkey",
           "link": "https://www.qrcode-monkey.com/qr-code-api-with-logo/",
           "description": "Integrate custom and unique looking QR codes into your system or workflow",
@@ -6601,6 +6655,15 @@
           "slug": "development-what-is-my-ip-by-rahakit"
         },
         {
+          "name": "WhatsDownNow",
+          "link": "https://whatsdownnow.com/developers",
+          "description": "Live status for 280 apps, AI APIs and cloud services from official status pages plus HTTP checks",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "development-whatsdownnow"
+        },
+        {
           "name": "XLSX Inspector",
           "link": "https://api.lifestep.io",
           "description": "Inspect XLSX/XLSM structure: sheets, formulas, macros and external links",
@@ -6662,15 +6725,6 @@
           "https": true,
           "cors": "no",
           "link": "https://breadcrumbs-mailbox.pages.dev/discover"
-        },
-        {
-          "name": "Cloudbrowser REST API",
-          "slug": "development-cloudbrowser-rest-api",
-          "description": "Create, pause, resume, and fork persistent cloud Chrome browsers for AI agents.",
-          "auth": "apiKey",
-          "https": true,
-          "cors": "no",
-          "link": "https://cloudbrowser.tv/docs/api"
         },
         {
           "name": "NOTABIS Discovery API",
@@ -7475,6 +7529,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "documents-productivity-wakatime"
+        },
+        {
+          "name": "Webcite",
+          "link": "https://webcite.co/api-docs",
+          "description": "Parse documents to Markdown with OCR and verify claims against sources with citations",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "documents-productivity-webcite"
         },
         {
           "name": "Zube",
@@ -9514,6 +9577,15 @@
           "slug": "finance-seiche"
         },
         {
+          "name": "SLDX",
+          "link": "https://api.sldx.com.br/docs/",
+          "description": "Brazilian B3 stock quotes, dividends, fundamentals, FIIs, investment funds and exchange rates",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "finance-sldx"
+        },
+        {
           "name": "SmartAPI",
           "link": "https://smartapi.angelbroking.com/",
           "description": "Gain access to set of <SmartAPI> and create end-to-end broking services",
@@ -9887,6 +9959,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "food-drink-chomp"
+        },
+        {
+          "name": "ClipParse",
+          "link": "https://docs.clipparse.com/",
+          "description": "Recipes with ingredients, quantities and steps from short-form videos (TikTok, Instagram)",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "food-drink-clipparse"
         },
         {
           "name": "Coffee",
@@ -11656,6 +11737,15 @@
           "slug": "geocoding-geographql"
         },
         {
+          "name": "GeoIPHub",
+          "link": "https://help.geoiphub.com/docs/api?utm_source=public-apis&utm_medium=directory&utm_campaign=listings",
+          "description": "IP geolocation, ASN, VPN/proxy/Tor detection, threat flags and a rules-based 0-100 fraud score",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "geocoding-geoiphub"
+        },
+        {
           "name": "GeoJS",
           "link": "https://www.geojs.io/",
           "description": "IP geolocation with ChatOps integration",
@@ -12446,6 +12536,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "geocoding-what3words"
+        },
+        {
+          "name": "Which District India",
+          "link": "https://which-district-india.at01.io/api/",
+          "description": "Indian PIN codes to post offices, district and state; towns and villages to districts",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "geocoding-which-district-india"
         },
         {
           "name": "Yandex.Maps Geocoder",
@@ -14386,6 +14485,15 @@
           "slug": "health-thc-open-mindfulness-resources"
         },
         {
+          "name": "TRTcompare",
+          "link": "https://trtcompare.co/data",
+          "description": "US online testosterone (TRT) clinic cash prices, first-year costs and public records",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "health-trtcompare"
+        },
+        {
           "name": "Urgences Québec",
           "link": "https://sante.handled.tools/api",
           "description": "Hourly emergency room occupancy, stretcher counts and wait times for every hospital in Quebec, Canada",
@@ -14597,6 +14705,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "jobs-jobs2careers"
+        },
+        {
+          "name": "JobsGlitch",
+          "link": "https://jobsglitch.com/developer",
+          "description": "Over a million live jobs from employers' own hiring systems, filterable by skills, pay and seniority",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "jobs-jobsglitch"
         },
         {
           "name": "JobsPipe",
@@ -14918,6 +15035,15 @@
           "https": true,
           "cors": "yes",
           "slug": "machine-learning-audexum"
+        },
+        {
+          "name": "Autelica Capture QA",
+          "link": "https://app.autelica.com/check/docs/api",
+          "description": "Scores multi-camera robot-learning video per second as usable or unusable, with a free tier",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "machine-learning-autelica-capture-qa"
         },
         {
           "name": "BRAINIALL",
@@ -15406,6 +15532,15 @@
           "slug": "machine-learning-tanvo"
         },
         {
+          "name": "TeamoRouter",
+          "link": "https://teamorouter.com/docs",
+          "description": "One API key for Claude, GPT, Gemini, DeepSeek and more via OpenAI and Anthropic-compatible APIs",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "machine-learning-teamorouter"
+        },
+        {
           "name": "TensorFeed",
           "link": "https://tensorfeed.ai/developers",
           "description": "Real-time AI news, model pricing, service status, and agent activity feeds",
@@ -15485,15 +15620,6 @@
           "https": true,
           "cors": "yes",
           "link": "https://sfwapi.dev"
-        },
-        {
-          "name": "Autelica Capture QA API",
-          "slug": "machine-learning-autelica-capture-qa-api",
-          "description": "Per-second usable/unusable QA and sync offsets for multi-camera robot-learning video",
-          "auth": "apiKey",
-          "https": true,
-          "cors": "no",
-          "link": "https://app.autelica.com/check/docs/api"
         },
         {
           "name": "Uydi",
@@ -16774,6 +16900,15 @@
           "slug": "open-data-peakmetrics"
         },
         {
+          "name": "PetrolCast",
+          "link": "https://petrolcast.com/developers",
+          "description": "Official fuel prices by country, with history, forecasts and their accuracy record",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "slug": "open-data-petrolcast"
+        },
+        {
           "name": "ProductGuru",
           "link": "https://myproduct.guru/lookup/",
           "description": "Consumer product-safety recall notices from 11 government registers, looked up by barcode (EAN/GTIN)",
@@ -16889,6 +17024,15 @@
           "https": true,
           "cors": "yes",
           "slug": "open-data-statorigin"
+        },
+        {
+          "name": "STK",
+          "link": "https://stk-evidence.com/docs#rules",
+          "description": "Which laws give each customer-service action to a person, per jurisdiction; signed, CC BY 4.0",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "open-data-stk"
         },
         {
           "name": "Teleport",
@@ -17261,6 +17405,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "patent-epo"
+        },
+        {
+          "name": "NameCheck",
+          "link": "https://getnamecheck.xyz/api/",
+          "description": "Free US trademark search and YouTube handle check, no key required",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "patent-namecheck"
         },
         {
           "name": "PatentRef",
@@ -18784,6 +18937,15 @@
           "slug": "security-censys"
         },
         {
+          "name": "CheckLeaked",
+          "link": "https://checkleaked.cc/developers",
+          "description": "Data-breach search by email, username, phone or domain, plus free k-anonymity password checks",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "security-checkleaked"
+        },
+        {
           "name": "CISA Known Exploited Vulnerabilities",
           "link": "https://rapidapi.com/crisp-point-studio-crisp-point-studio-default/api/live-cisa-cybersecurity-vulnerabilities-kev",
           "description": "CISA KEV catalog of actively exploited CVEs as JSON, filterable by vendor, with CWE and due dates",
@@ -19070,6 +19232,15 @@
           "https": true,
           "cors": "yes",
           "slug": "security-loginradius"
+        },
+        {
+          "name": "MandateGuard",
+          "link": "https://mandateguard.getingeniousai.com/openapi.json",
+          "description": "Spending-policy layer for AI agents with signed mandate receipts",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "slug": "security-mandateguard"
         },
         {
           "name": "Maskbreak",
@@ -19966,6 +20137,15 @@
           "slug": "social-getxapi"
         },
         {
+          "name": "Groundsocial",
+          "link": "https://groundsocial.dev/docs",
+          "description": "Public posts, comments, profiles and search from 77 social and web platforms as JSON",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "social-groundsocial"
+        },
+        {
           "name": "HackerNews",
           "link": "https://github.com/HackerNews/API",
           "description": "Social news for CS and entrepreneurship",
@@ -19973,6 +20153,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "social-hackernews"
+        },
+        {
+          "name": "Handles",
+          "link": "https://handlesapi.com/docs",
+          "description": "Public social data from X, Instagram, TikTok, YouTube, Telegram, Bluesky, Twitch, Kick and LinkedIn",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "social-handles"
         },
         {
           "name": "Hashnode",
@@ -20726,6 +20915,15 @@
           "https": true,
           "cors": "yes",
           "slug": "sports-fitness-kickoffapi"
+        },
+        {
+          "name": "Korean League Standings",
+          "link": "https://thesportswave.net/developers",
+          "description": "Standings for KBO baseball, K League football, KBL/WKBL basketball and V-League volleyball",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "sports-fitness-korean-league-standings"
         },
         {
           "name": "LiftRadar",
@@ -21674,6 +21872,15 @@
           "https": true,
           "cors": "yes",
           "slug": "text-analysis-sentiment-analysis"
+        },
+        {
+          "name": "SlopCheck",
+          "link": "https://slopcheck.io/developers",
+          "description": "Score an X (Twitter) post for slop: engagement bait and filler. 50 calls a day, no key",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "text-analysis-slopcheck"
         },
         {
           "name": "Tisane",
@@ -24014,6 +24221,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "weather-meteorologisk-institutt"
+        },
+        {
+          "name": "Meteosource",
+          "link": "https://www.meteosource.com",
+          "description": "Weather forecasts, alerts, 20 years of history and air quality for any location",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "weather-meteosource"
         },
         {
           "name": "NASA POWER",
