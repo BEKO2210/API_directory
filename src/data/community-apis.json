@@ -850,6 +850,15 @@
       "https": true,
       "cors": "yes",
       "source_issue": 168
+    },
+    {
+      "name": "Giky Model Catalog",
+      "link": "https://gikyapi.com/docs/#section-3",
+      "description": "Read-only image and video model inputs, availability, and published USD price metadata",
+      "category": "Machine Learning",
+      "auth": "",
+      "https": true,
+      "cors": "no"
     }
   ],
   "remove": [],
