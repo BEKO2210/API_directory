@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2685,
+    "totalAPIs": 2686,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-07T12:22:43.707Z"
+    "lastUpdated": "2026-12-07T22:33:36.181Z"
   },
   "categories": [
     {
@@ -17285,6 +17285,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://fonsora.net/agents/"
+        },
+        {
+          "name": "SI Resets",
+          "slug": "open-data-si-resets",
+          "description": "Usage-limit reset history for AI coding plans (Claude Code, Codex, Gemini)",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://si-resets.com/llms.txt"
         }
       ]
     },

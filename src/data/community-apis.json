@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-05T16:37:28.684Z"
+    "lastUpdated": "2026-12-07T22:33:35.993Z"
   },
   "add": [
     {
@@ -850,6 +850,16 @@
       "https": true,
       "cors": "yes",
       "source_issue": 168
+    },
+    {
+      "name": "SI Resets",
+      "link": "https://si-resets.com/llms.txt",
+      "description": "Usage-limit reset history for AI coding plans (Claude Code, Codex, Gemini)",
+      "category": "Open Data",
+      "auth": "",
+      "https": true,
+      "cors": "yes",
+      "source_issue": 174
     }
   ],
   "remove": [],
