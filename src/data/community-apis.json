@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-07T22:33:35.993Z"
+    "lastUpdated": "2026-12-08T09:22:44.909Z"
   },
   "add": [
     {
@@ -860,6 +860,16 @@
       "https": true,
       "cors": "yes",
       "source_issue": 174
+    },
+    {
+      "name": "tradeNAIRA Rates API",
+      "link": "https://tradenaira.com/rates-api/",
+      "description": "Daily and historical Nigerian naira exchange rates in JSON.",
+      "category": "Currency Exchange",
+      "auth": "",
+      "https": true,
+      "cors": "unknown",
+      "source_issue": 175
     }
   ],
   "remove": [],
