@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-09T07:25:56.564Z"
+    "lastUpdated": "2026-12-09T14:27:12.634Z"
   },
   "add": [
     {
@@ -880,6 +880,16 @@
       "https": true,
       "cors": "unknown",
       "source_issue": 176
+    },
+    {
+      "name": "URL to Price",
+      "link": "https://urltoprice.com/docs",
+      "description": "Price, old price, currency, stock and product details from any online store by a product page URL",
+      "category": "Shopping",
+      "auth": "apiKey",
+      "https": true,
+      "cors": "no",
+      "source_issue": 178
     }
   ],
   "remove": [],

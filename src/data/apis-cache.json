@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2688,
+    "totalAPIs": 2689,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-09T07:27:07.021Z"
+    "lastUpdated": "2026-12-09T14:27:12.824Z"
   },
   "categories": [
     {
@@ -19967,6 +19967,15 @@
           "https": true,
           "cors": "unknown",
           "link": "https://docs.soldfetch.com"
+        },
+        {
+          "name": "URL to Price",
+          "slug": "shopping-url-to-price",
+          "description": "Price, old price, currency, stock and product details from any online store by a product page URL",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "link": "https://urltoprice.com/docs"
         }
       ]
     },
