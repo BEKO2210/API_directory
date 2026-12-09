@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-08T09:22:44.909Z"
+    "lastUpdated": "2026-12-09T07:25:56.564Z"
   },
   "add": [
     {
@@ -870,6 +870,16 @@
       "https": true,
       "cors": "unknown",
       "source_issue": 175
+    },
+    {
+      "name": "TwitterAPI.io",
+      "link": "https://docs.twitterapi.io",
+      "description": "X (Twitter) data API: search tweets, user profiles, followers, timelines and real-time streams",
+      "category": "Social",
+      "auth": "apiKey",
+      "https": true,
+      "cors": "unknown",
+      "source_issue": 176
     }
   ],
   "remove": [],

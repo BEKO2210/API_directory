@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2687,
+    "totalAPIs": 2688,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-08T13:47:40.189Z"
+    "lastUpdated": "2026-12-09T07:25:57.316Z"
   },
   "categories": [
     {
@@ -20630,6 +20630,15 @@
           "https": true,
           "cors": "unknown",
           "link": "https://leftunsaid.app/"
+        },
+        {
+          "name": "TwitterAPI.io",
+          "slug": "social-twitterapi-io",
+          "description": "X (Twitter) data API: search tweets, user profiles, followers, timelines and real-time streams",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "link": "https://docs.twitterapi.io"
         }
       ]
     },
