@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-09T14:27:12.634Z"
+    "lastUpdated": "2026-12-10T14:08:35.811Z"
   },
   "add": [
     {
@@ -890,6 +890,16 @@
       "https": true,
       "cors": "no",
       "source_issue": 178
+    },
+    {
+      "name": "IndieVoice Agent API",
+      "link": "https://indievoice.app/agent.md",
+      "description": "Create and manage IndieVoice startup listings, founder interviews, and reviews.",
+      "category": "Business",
+      "auth": "apiKey",
+      "https": true,
+      "cors": "no",
+      "source_issue": 179
     }
   ],
   "remove": [],

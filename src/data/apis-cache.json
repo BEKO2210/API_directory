@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2689,
+    "totalAPIs": 2690,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-09T15:43:25.447Z"
+    "lastUpdated": "2026-12-10T14:08:36.060Z"
   },
   "categories": [
     {
@@ -2156,6 +2156,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://api.sirenic.eu/en/api"
+        },
+        {
+          "name": "IndieVoice Agent API",
+          "slug": "business-indievoice-agent-api",
+          "description": "Create and manage IndieVoice startup listings, founder interviews, and reviews.",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "link": "https://indievoice.app/agent.md"
         }
       ]
     },
