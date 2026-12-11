@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-11T00:07:09.085Z"
+    "lastUpdated": "2026-12-11T04:53:39.460Z"
   },
   "add": [
     {
@@ -910,6 +910,16 @@
       "https": true,
       "cors": "yes",
       "source_issue": 180
+    },
+    {
+      "name": "AMZ Downloader API",
+      "link": "https://amzdownloader.com/docs",
+      "description": "Amazon listing images and videos, with limited free credits for eligible accounts.",
+      "category": "Shopping",
+      "auth": "apiKey",
+      "https": true,
+      "cors": "no",
+      "source_issue": 181
     }
   ],
   "remove": [],

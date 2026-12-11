@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2717,
+    "totalAPIs": 2718,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-11T00:07:09.433Z"
+    "lastUpdated": "2026-12-11T04:53:39.672Z"
   },
   "categories": [
     {
@@ -20174,6 +20174,15 @@
           "https": true,
           "cors": "no",
           "link": "https://urltoprice.com/docs"
+        },
+        {
+          "name": "AMZ Downloader API",
+          "slug": "shopping-amz-downloader-api",
+          "description": "Amazon listing images and videos, with limited free credits for eligible accounts.",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "link": "https://amzdownloader.com/docs"
         }
       ]
     },
