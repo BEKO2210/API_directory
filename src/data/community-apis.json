@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-10T14:08:35.811Z"
+    "lastUpdated": "2026-12-11T00:07:09.085Z"
   },
   "add": [
     {
@@ -900,6 +900,16 @@
       "https": true,
       "cors": "no",
       "source_issue": 179
+    },
+    {
+      "name": "AllRatesToday",
+      "link": "https://allratestoday.com/docs/",
+      "description": "Real-time and official exchange rates from 141 central banks and 68 tax authorities",
+      "category": "Currency Exchange",
+      "auth": "apiKey",
+      "https": true,
+      "cors": "yes",
+      "source_issue": 180
     }
   ],
   "remove": [],
