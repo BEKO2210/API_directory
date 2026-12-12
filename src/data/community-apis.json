@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-11T04:53:39.460Z"
+    "lastUpdated": "2026-12-12T05:02:00.508Z"
   },
   "add": [
     {
@@ -920,6 +920,16 @@
       "https": true,
       "cors": "no",
       "source_issue": 181
+    },
+    {
+      "name": "ThumbGlance site lookup API",
+      "link": "https://thumbglance.com/openapi.json",
+      "description": "Find ThumbGlance guides and tools for thumbnail, banner and profile image sizes by keyword.",
+      "category": "Art & Design",
+      "auth": "",
+      "https": true,
+      "cors": "yes",
+      "source_issue": 182
     }
   ],
   "remove": [],

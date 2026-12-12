@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2718,
+    "totalAPIs": 2746,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-11T18:51:46.677Z"
+    "lastUpdated": "2026-12-12T05:02:00.767Z"
   },
   "categories": [
     {
@@ -971,6 +971,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "art-design-word-cloud"
+        },
+        {
+          "name": "ThumbGlance site lookup API",
+          "slug": "art-design-thumbglance-site-lookup-api",
+          "description": "Find ThumbGlance guides and tools for thumbnail, banner and profile image sizes by keyword.",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://thumbglance.com/openapi.json"
         }
       ]
     },
@@ -1529,6 +1538,15 @@
           "https": true,
           "cors": "yes",
           "slug": "books-quran-api"
+        },
+        {
+          "name": "QuranEnc",
+          "link": "https://quranenc.com/en/home/api",
+          "description": "Multilingual Quran verse translations, explanations, and audio",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "books-quranenc"
         },
         {
           "name": "Readark",
@@ -3658,6 +3676,15 @@
           "slug": "cryptocurrency-paribu"
         },
         {
+          "name": "PerpGuard",
+          "link": "https://perpguard.com/partners#free-feed",
+          "description": "Hyperliquid open interest near its liquidation price, by asset, with sample coverage",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "cryptocurrency-perpguard"
+        },
+        {
           "name": "Poloniex",
           "link": "https://docs.poloniex.com",
           "description": "US based digital asset exchange",
@@ -3755,6 +3782,15 @@
           "https": true,
           "cors": "yes",
           "slug": "cryptocurrency-the-river"
+        },
+        {
+          "name": "TronEnergyFrog",
+          "link": "https://api.tronenergyfrog.com/v1/docs",
+          "description": "TRON Energy rental prices with 7-day history and the TRX burn they replace",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "cryptocurrency-tronenergyfrog"
         },
         {
           "name": "TronOrb",
@@ -5296,6 +5332,15 @@
           "slug": "development-homebrew-formulae"
         },
         {
+          "name": "Horizon Pulse",
+          "link": "https://horizonpulse.dev/docs",
+          "description": "Pay-per-call APIs for AI agents via x402, with no signup or API key",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "development-horizon-pulse"
+        },
+        {
           "name": "host-t.com",
           "link": "https://host-t.com",
           "description": "Basic DNS query via HTTP GET request",
@@ -6347,6 +6392,15 @@
           "https": true,
           "cors": "no",
           "slug": "development-serialif-color"
+        },
+        {
+          "name": "Serpent",
+          "link": "https://apiserpent.com/docs",
+          "description": "Google and Bing search results as JSON, plus News, Images and Maps; 10 free calls to start",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "development-serpent"
         },
         {
           "name": "SerpKite",
@@ -7904,6 +7958,15 @@
           "https": true,
           "cors": "yes",
           "slug": "email-eva"
+        },
+        {
+          "name": "Fake Email",
+          "link": "https://fake-email.pro/api/docs",
+          "description": "Disposable inboxes for email tests: long-poll for a message, get its OTP code and confirm link",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "email-fake-email"
         },
         {
           "name": "Guerrilla Mail",
@@ -10036,6 +10099,15 @@
           "slug": "finance-ynab"
         },
         {
+          "name": "Zahab Today",
+          "link": "https://www.zahabtoday.com/api-docs",
+          "description": "Live gold price per gram (24k, 22k, 21k, 18k) in the six Gulf states, Egypt and Jordan",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "finance-zahab-today"
+        },
+        {
           "name": "Zelothorn",
           "link": "https://zelothorn.com/developers",
           "description": "Plain-English explanations of US public companies with SEC filings and earnings data",
@@ -10276,6 +10348,15 @@
           "slug": "food-drink-lcbo"
         },
         {
+          "name": "Medhya Recipes",
+          "link": "https://nourish.getmedhya.com/developers",
+          "description": "Photographed recipes with nutrition, allergen and low-FODMAP filters, swaps and meal plans",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "food-drink-medhya-recipes"
+        },
+        {
           "name": "Noms",
           "link": "https://noms.sh/docs",
           "description": "Nutrition data for 3.7M foods and 298K brands across 230 countries, with barcodes and images",
@@ -10427,6 +10508,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "food-drink-untappd"
+        },
+        {
+          "name": "Vietnamese Food",
+          "link": "https://github.com/dangduycuong/vietnamese-food-api",
+          "description": "Free JSON API of traditional Vietnamese foods, drinks, ingredients, and recipes",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "food-drink-vietnamese-food"
         },
         {
           "name": "What's on the menu?",
@@ -11351,6 +11441,15 @@
           "https": true,
           "cors": "yes",
           "slug": "games-comics-seedfinder"
+        },
+        {
+          "name": "ServerRoam",
+          "link": "https://serverroam.com/developers/api",
+          "description": "Live player counts, votes and tags of Minecraft, FiveM and RedM servers",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "games-comics-serverroam"
         },
         {
           "name": "Social Casino Index",
@@ -14002,6 +14101,15 @@
           "slug": "government-radar-cnpj"
         },
         {
+          "name": "Registry Pages",
+          "link": "https://registrypages.com/developers",
+          "description": "Companies in the official registers of France, the UK and Norway: lookup, name search, VAT check",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "government-registry-pages"
+        },
+        {
           "name": "Regulations.gov",
           "link": "https://open.gsa.gov/api/regulationsgov/",
           "description": "US federal rulemaking comments and dockets",
@@ -14036,6 +14144,15 @@
           "https": true,
           "cors": "yes",
           "slug": "government-right-to-disconnect"
+        },
+        {
+          "name": "SAM Gov",
+          "link": "https://samgovapi.io/docs",
+          "description": "SAM.gov entities, contract opportunities, exclusions and USAspending awards as JSON, free tier",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "government-sam-gov"
         },
         {
           "name": "SchoolAPI",
@@ -14636,6 +14753,15 @@
           "https": true,
           "cors": "yes",
           "slug": "health-quarantine"
+        },
+        {
+          "name": "Reachout",
+          "link": "https://reachout.kurtrasmussen.com/api/v1/docs",
+          "description": "Recovery meetings of every fellowship (AA, NA, Al-Anon and more), worldwide, with a secular score",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "health-reachout"
         },
         {
           "name": "RxNorm",
@@ -15775,6 +15901,15 @@
           "slug": "machine-learning-tokenroute"
         },
         {
+          "name": "TrustedRouter",
+          "link": "https://trustedrouter.com/docs",
+          "description": "OpenAI-compatible gateway to hundreds of LLMs from many vendors, with a free model and free tier",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "machine-learning-trustedrouter"
+        },
+        {
           "name": "Unplugg",
           "link": "https://unplu.gg/test_api.html",
           "description": "Forecasting API for timeseries data",
@@ -16262,6 +16397,15 @@
           "https": true,
           "cors": "yes",
           "slug": "news-currents"
+        },
+        {
+          "name": "Daily Digest",
+          "link": "https://dailydigest.com/developers/",
+          "description": "News stories grouped across outlets, with outlet counts, owners, coverage speed and timelines",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "news-daily-digest"
         },
         {
           "name": "daily.dev",
@@ -18325,6 +18469,15 @@
           "slug": "photography-readme-typing-svg"
         },
         {
+          "name": "remove.ac",
+          "link": "https://remove.ac/api-info",
+          "description": "Remove image backgrounds up to 50 MP with a remove.bg-compatible REST API",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "photography-remove-ac"
+        },
+        {
           "name": "Remove.bg",
           "link": "https://www.remove.bg/api",
           "description": "Image Background removal",
@@ -19747,6 +19900,15 @@
           "slug": "security-website-security-scanner"
         },
         {
+          "name": "Who Got Hacked",
+          "link": "https://whogothacked.com/developers",
+          "description": "Breach records from US regulator filings and Have I Been Pwned, by organization or domain",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "security-who-got-hacked"
+        },
+        {
           "name": "DomainIntel",
           "slug": "security-domainintel",
           "description": "Real-time domain intelligence with RDAP, DNS-over-HTTPS, Certificate Transparency and bulk lookups",
@@ -19922,6 +20084,15 @@
           "https": true,
           "cors": "yes",
           "slug": "shopping-flipkart-marketplace"
+        },
+        {
+          "name": "Glowjakt",
+          "link": "https://glowjakt.se/openapi.json",
+          "description": "Beauty product prices from stores in Sweden, Norway, Denmark, Finland and Germany, matched by EAN",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "shopping-glowjakt"
         },
         {
           "name": "Lazada",
@@ -20614,6 +20785,15 @@
           "slug": "social-shortsintel"
         },
         {
+          "name": "ShortSync",
+          "link": "https://www.shortsync.app/docs/api",
+          "description": "Publish and schedule videos, images and posts to TikTok, YouTube, Instagram, Snapchat and more",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "slug": "social-shortsync"
+        },
+        {
           "name": "Slack",
           "link": "https://api.slack.com/",
           "description": "Team Instant Messaging",
@@ -20899,6 +21079,15 @@
           "slug": "sports-fitness-apimedic"
         },
         {
+          "name": "AsianScore",
+          "link": "https://github.com/AIYIXIU/asianscore-xg-ledger-dataset",
+          "description": "Pre-match football and NBA win probabilities locked with SHA-256 hashes and Brier scores",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "sports-fitness-asianscore"
+        },
+        {
           "name": "AU Odds",
           "link": "https://lucasfox.dev/odds/docs/",
           "description": "Timestamped odds from 11 Australian bookmakers, with line history and devigged consensus",
@@ -20924,6 +21113,15 @@
           "https": true,
           "cors": "yes",
           "slug": "sports-fitness-balldontlie"
+        },
+        {
+          "name": "Basketlog",
+          "link": "https://basketlog-app.com/en/app/donnees",
+          "description": "Pre-game NBA win probabilities and projected scores for every game, plus season CSV history",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "sports-fitness-basketlog"
         },
         {
           "name": "Bet Better",
@@ -21538,6 +21736,15 @@
           "slug": "sports-fitness-thesportsdb"
         },
         {
+          "name": "Totality Exercise",
+          "link": "https://totality360.com.au/api.html",
+          "description": "Gym exercises with setup steps, coaching cues, muscles, equipment and animated videos",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "sports-fitness-totality-exercise"
+        },
+        {
           "name": "Touchline Wire",
           "link": "https://touchlinewire.com/docs",
           "description": "Premier League predicted starting lineups, tactics, injuries, and standings",
@@ -21632,6 +21839,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "test-data-bacon-ipsum"
+        },
+        {
+          "name": "DevSeed",
+          "link": "https://www.devseedapi.com/",
+          "description": "Mock users, e-commerce and SaaS data with relations, simulated writes and error simulation",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "test-data-devseed"
         },
         {
           "name": "Dicebear Avatars",
@@ -22106,6 +22322,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "text-analysis-libretranslate"
+        },
+        {
+          "name": "Sapling",
+          "link": "https://sapling.ai/docs/",
+          "description": "Grammar and spell checking, AI-generated text detection, paraphrasing and other writing APIs",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "text-analysis-sapling"
         },
         {
           "name": "Semantria",
@@ -22795,6 +23020,15 @@
           "slug": "transportation-smklog"
         },
         {
+          "name": "SSCC Pro Vision",
+          "link": "https://pormenores.net/sscc/sscc-api-guide.html",
+          "description": "GS1 SSCC-18 validation, check digit calculation, and multi-format EDIFACT/IDoc extraction",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "transportation-sscc-pro-vision"
+        },
+        {
           "name": "Stadiq",
           "link": "https://stadiq.app/developers",
           "description": "Road works, transit disruptions and air quality for Antwerp and Flanders",
@@ -23440,6 +23674,15 @@
           "slug": "url-shorteners-shrtlnk"
         },
         {
+          "name": "siz.la",
+          "link": "https://siz.la/docs",
+          "description": "URL shortener with QR codes, link-in-bio pages and click stats",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "url-shorteners-siz-la"
+        },
+        {
           "name": "TinyURL",
           "link": "https://tinyurl.com/app/dev",
           "description": "Shorten long URLs",
@@ -23489,6 +23732,15 @@
           "https": true,
           "cors": "yes",
           "slug": "vehicle-boltpatternhq"
+        },
+        {
+          "name": "Brazilian License Plate Reader",
+          "link": "https://placas.caldeiralab.dev.br/docs",
+          "description": "Read Brazilian license plates, old and Mercosul, from a car photo, with the likeliest readings",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "vehicle-brazilian-license-plate-reader"
         },
         {
           "name": "Brazilian Vehicles and Prices",
