@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-12T05:02:00.508Z"
+    "lastUpdated": "2026-12-13T14:02:49.163Z"
   },
   "add": [
     {
@@ -930,6 +930,16 @@
       "https": true,
       "cors": "yes",
       "source_issue": 182
+    },
+    {
+      "name": "IsMarketUp Climate",
+      "link": "https://ismarketup.com/climate",
+      "description": "Free daily index of the crypto market mood, from -4 to +4, with JSON and CSV history",
+      "category": "Cryptocurrency",
+      "auth": "",
+      "https": true,
+      "cors": "yes",
+      "source_issue": 183
     }
   ],
   "remove": [],

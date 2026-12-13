@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2746,
+    "totalAPIs": 2747,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-12T17:31:08.357Z"
+    "lastUpdated": "2026-12-13T14:02:49.461Z"
   },
   "categories": [
     {
@@ -3899,6 +3899,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://www.limitquant.com/"
+        },
+        {
+          "name": "IsMarketUp Climate",
+          "slug": "cryptocurrency-ismarketup-climate",
+          "description": "Free daily index of the crypto market mood, from -4 to +4, with JSON and CSV history",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://ismarketup.com/climate"
         }
       ]
     },
