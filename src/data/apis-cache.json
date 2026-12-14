@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2747,
+    "totalAPIs": 2780,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-13T16:51:33.549Z"
+    "lastUpdated": "2026-12-14T08:34:09.973Z"
   },
   "categories": [
     {
@@ -71,6 +71,15 @@
           "https": true,
           "cors": "yes",
           "slug": "animals-dog-facts"
+        },
+        {
+          "name": "Dog Image",
+          "link": "https://dogimage.dev/docs",
+          "description": "AI-generated images of nearly 300 dog breeds in the same nine views, free previews without a key",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "animals-dog-image"
         },
         {
           "name": "Dogs",
@@ -2488,6 +2497,15 @@
           "slug": "calendar-public-holidays"
         },
         {
+          "name": "PublicHolidaysEU",
+          "link": "https://www.publicholidayseu.com/sources#api",
+          "description": "Public holidays for 27 European countries, 2025-2028, from primary government sources",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "calendar-publicholidayseu"
+        },
+        {
           "name": "Russian Calendar",
           "link": "https://github.com/egno/work-calendar",
           "description": "Check if a date is a Russian holiday or not",
@@ -2531,6 +2549,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "calendar-uk-bank-holidays"
+        },
+        {
+          "name": "US Holiday Reference",
+          "link": "https://api.usefulgoodsco.com/",
+          "description": "US federal holidays, observances, and daylight saving dates as free JSON",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "calendar-us-holiday-reference"
         }
       ]
     },
@@ -4882,6 +4909,15 @@
           "slug": "development-codex"
         },
         {
+          "name": "Common Crawl",
+          "link": "https://index.commoncrawl.org/",
+          "description": "Query petabytes of web crawl data by URL across monthly crawl indexes",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "development-common-crawl"
+        },
+        {
           "name": "Compute Comparison",
           "link": "https://computecomparison.com/api-docs",
           "description": "GPU rental prices, providers, models and price history across cloud providers",
@@ -5593,6 +5629,15 @@
           "slug": "development-json-2-jsonp"
         },
         {
+          "name": "JSON Diff",
+          "link": "https://jsondiff.tools/json-diff/#json-diff-api",
+          "description": "Compare two JSON documents semantically, ignoring key order and formatting",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "development-json-diff"
+        },
+        {
           "name": "JSONbin.io",
           "link": "https://jsonbin.io",
           "description": "Free JSON storage service. Ideal for small scale Web apps, Websites and Mobile apps",
@@ -6007,6 +6052,15 @@
           "slug": "development-postman"
         },
         {
+          "name": "Project Noosphere",
+          "link": "https://projectnoosphere.org/api-docs",
+          "description": "Open CC0 commons of fixes for software problems, each with reports of whether it worked",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "development-project-noosphere"
+        },
+        {
           "name": "Proxifly",
           "link": "https://proxifly.dev",
           "description": "Rotating proxy API that returns tested HTTP, SOCKS4 and SOCKS5 proxies, filterable by country",
@@ -6376,6 +6430,15 @@
           "slug": "development-screenshotapi-net"
         },
         {
+          "name": "SearchApi",
+          "link": "https://www.searchapi.io/docs/google",
+          "description": "Google, Bing, YouTube, Amazon and Google Maps search results as structured JSON",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "development-searchapi"
+        },
+        {
           "name": "SegmentLite",
           "link": "https://segmentlite-api-dfru.fly.dev",
           "description": "Lightweight event routing and webhook fan-out API alternative to Segment",
@@ -6536,6 +6599,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "development-solidping"
+        },
+        {
+          "name": "Some Systems Operational",
+          "link": "https://somesystemsoperational.com/api",
+          "description": "Live status and open incidents for 250+ internet services, read from their official status pages",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "development-some-systems-operational"
         },
         {
           "name": "Sonar",
@@ -7019,6 +7091,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "dictionaries-merriam-webster"
+        },
+        {
+          "name": "Open Dictionary",
+          "link": "https://opendictionary.dev/docs/",
+          "description": "English definitions, IPA, audio, etymologies and translations from Wiktionary",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "dictionaries-open-dictionary"
         },
         {
           "name": "Oxford",
@@ -7868,6 +7949,15 @@
           "https": true,
           "cors": "no",
           "slug": "email-best-temp-mail"
+        },
+        {
+          "name": "BounceLayer",
+          "link": "https://bouncelayer.com/docs",
+          "description": "Verify emails with a plain-English reason: invalid, disposable, role-based, catch-all",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "email-bouncelayer"
         },
         {
           "name": "Cloudmersive Validate",
@@ -9640,6 +9730,15 @@
           "slug": "finance-mortgagecalculator"
         },
         {
+          "name": "Narwhal",
+          "link": "https://narwhalapi.com/docs",
+          "description": "Sourced figures across economics, markets, companies and calendars, over REST and MCP",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "slug": "finance-narwhal"
+        },
+        {
           "name": "Nigeria PAYE",
           "link": "https://www.orionsoftlimited.com/developers",
           "description": "Nigerian income tax (PAYE) and take-home pay under the Nigeria Tax Act 2025",
@@ -9710,6 +9809,15 @@
           "https": true,
           "cors": "yes",
           "slug": "finance-pink-agentic-ai-payments"
+        },
+        {
+          "name": "PipAtlas",
+          "link": "https://pipatlas.com/api-docs",
+          "description": "Forex economic calendar JSON from the ForexFactory feed: time, currency, impact, forecast, previous",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "finance-pipatlas"
         },
         {
           "name": "PIT Financial State",
@@ -10537,6 +10645,15 @@
           "slug": "food-drink-what-s-on-the-menu"
         },
         {
+          "name": "WhatMoved",
+          "link": "https://api.whatmoved.co.uk/docs",
+          "description": "Daily changes to UK food businesses and hygiene ratings: openings, takeovers, closures",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "food-drink-whatmoved"
+        },
+        {
           "name": "WhiskyHunter",
           "link": "https://whiskyhunter.net/api/",
           "description": "Past online whisky auctions statistical data",
@@ -11065,6 +11182,15 @@
           "slug": "games-comics-hytale"
         },
         {
+          "name": "HytaleONE",
+          "link": "https://hytale.one/developers",
+          "description": "Hytale server search, live player counts and uptime history",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "games-comics-hytaleone"
+        },
+        {
           "name": "IGDB.com",
           "link": "https://api-docs.igdb.com",
           "description": "Video Game Database",
@@ -11173,6 +11299,15 @@
           "slug": "games-comics-master-setter"
         },
         {
+          "name": "MC-Status",
+          "link": "https://www.mc-status.com/en/api-docs",
+          "description": "Live Minecraft Java & Bedrock server status, players, MOTD, latency and 30-day uptime",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "games-comics-mc-status"
+        },
+        {
           "name": "Minecraft Server Status",
           "link": "https://api.mcsrvstat.us",
           "description": "API to get Information about a Minecraft Server",
@@ -11225,6 +11360,15 @@
           "https": true,
           "cors": "yes",
           "slug": "games-comics-neosatoshi-card-recognition"
+        },
+        {
+          "name": "NewMinecraftServers",
+          "link": "https://newminecraftservers.net/minecraft-api",
+          "description": "Minecraft server directory: search, address lookup, player-count history and service status",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "games-comics-newminecraftservers"
         },
         {
           "name": "Online Sudoku - Sudokumax",
@@ -11693,6 +11837,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "games-comics-yu-gi-oh"
+        },
+        {
+          "name": "Zenless Zone Zero Codes",
+          "link": "https://zenlesscodes.com/about/#api",
+          "description": "Active and expired Zenless Zone Zero redemption codes with rewards and dates",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "games-comics-zenless-zone-zero-codes"
         },
         {
           "name": "Gocdkey.nl Public Data API",
@@ -12824,6 +12977,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "geocoding-what3words"
+        },
+        {
+          "name": "WhatIsMyIPer",
+          "link": "https://whatismyiper.com/api",
+          "description": "IP geolocation, ASN, Tor/VPN/iCloud Private Relay checks, each field with its source and date",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "geocoding-whatismyiper"
         },
         {
           "name": "Which District India",
@@ -15166,6 +15328,15 @@
           "slug": "jobs-siftsmith-company-jobs"
         },
         {
+          "name": "SkillzDunya",
+          "link": "https://github.com/Skillzdunya/jobs-api",
+          "description": "Government and private jobs in Pakistan with BPS grade, age limit, qualification and last date",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "jobs-skillzdunya"
+        },
+        {
           "name": "Techmap",
           "link": "https://api.techmap.io/jobs-api",
           "description": "Job postings from 185 sources in 250 countries and territories, with an archive since 2020",
@@ -15766,6 +15937,15 @@
           "slug": "machine-learning-opper"
         },
         {
+          "name": "ParalonCloud GPU Prices",
+          "link": "https://paraloncloud.com/resources/free-gpu-price-api",
+          "description": "Live GPU rental prices per machine and per GPU, on-demand or spot, in stock or not, every 30 s",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "machine-learning-paraloncloud-gpu-prices"
+        },
+        {
           "name": "Perspective",
           "link": "https://perspectiveapi.com",
           "description": "NLP API to return probability that if text is toxic, obscene, insulting or threatening",
@@ -15928,6 +16108,15 @@
           "slug": "machine-learning-unplugg"
         },
         {
+          "name": "Voicedex",
+          "link": "https://voicedex.dev/docs",
+          "description": "Speech-to-text and text-to-speech models from 120+ providers: prices, languages and shutdown dates",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "machine-learning-voicedex"
+        },
+        {
           "name": "Voxell Forge",
           "link": "https://voxell.ai/docs/#forge",
           "description": "OpenAI-compatible text embeddings API, free-forever model with no credit card required",
@@ -15971,6 +16160,15 @@
           "https": true,
           "cors": "unknown",
           "link": "https://uydi.com/api-docs"
+        },
+        {
+          "name": "GrexLabs",
+          "slug": "machine-learning-grexlabs",
+          "description": "OpenAI-compatible LLM API gateway with 304 models, 21 keyless free models",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "link": "https://grexlabs.in"
         }
       ]
     },
@@ -16489,6 +16687,15 @@
           "slug": "news-marketaux"
         },
         {
+          "name": "Monitor the Situation",
+          "link": "https://monitor-the-situation.com/developers",
+          "description": "Live world events geolocated from news, agencies and X posts, with severity and sources",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "news-monitor-the-situation"
+        },
+        {
           "name": "New York Times",
           "link": "https://developer.nytimes.com/",
           "description": "The New York Times Developer Network",
@@ -16718,6 +16925,15 @@
           "https": true,
           "cors": "yes",
           "slug": "open-data-band-atlas"
+        },
+        {
+          "name": "BatchData",
+          "link": "https://developer.batchdata.com",
+          "description": "Property, owner and skip-trace data for 169 million+ U.S. parcels; free sandbox API key",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "slug": "open-data-batchdata"
         },
         {
           "name": "Big Data Explained",
@@ -17294,6 +17510,15 @@
           "https": true,
           "cors": "yes",
           "slug": "open-data-publicdatahub"
+        },
+        {
+          "name": "RateDeed City Home Facts",
+          "link": "https://www.ratedeed.com/developers/city-data",
+          "description": "Housing age, heating, climate, trade wages, licensing and permit offices for 724 US cities",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "open-data-ratedeed-city-home-facts"
         },
         {
           "name": "RebateHub",
@@ -18016,6 +18241,15 @@
           "slug": "personality-quotes-on-design"
         },
         {
+          "name": "Sagius Philosophy Quotes",
+          "link": "https://sagius.app/developers",
+          "description": "Philosophy quotes in 5 languages with quote of the day, misattributions filtered",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "personality-sagius-philosophy-quotes"
+        },
+        {
           "name": "Stoicism Quote",
           "link": "https://github.com/tlcheah2/stoic-quote-lambda-public-api",
           "description": "Quotes about Stoicism",
@@ -18155,6 +18389,15 @@
           "https": true,
           "cors": "no",
           "slug": "phone-placecall"
+        },
+        {
+          "name": "prefixkit Phone Lookup",
+          "link": "https://prefixkit.com/api-docs/",
+          "description": "Country, number type, operator and region for any phone number from world numbering plans",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "phone-prefixkit-phone-lookup"
         },
         {
           "name": "ProWebLook",
@@ -18469,6 +18712,15 @@
           "slug": "photography-placekeanu"
         },
         {
+          "name": "Profile Photo Specs",
+          "link": "https://narkis.ai/developers",
+          "description": "Profile picture sizes, file limits and formats for 28 platforms and passports, with sources",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "photography-profile-photo-specs"
+        },
+        {
           "name": "Readme typing SVG",
           "link": "https://github.com/DenverCoder1/readme-typing-svg",
           "description": "Customizable typing and deleting text SVG",
@@ -18557,6 +18809,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "photography-unsplash"
+        },
+        {
+          "name": "Upscale Media",
+          "link": "https://www.upscale-media.ai/api-docs",
+          "description": "Upscale photos and images up to 4x, rebuilding detail instead of stretching pixels",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "photography-upscale-media"
         },
         {
           "name": "Wallhaven",
@@ -19448,6 +19709,15 @@
           "https": true,
           "cors": "no",
           "slug": "security-escape"
+        },
+        {
+          "name": "Fencer Intel",
+          "link": "https://intel.fencer.dev/docs",
+          "description": "Free merged CVE, GHSA and OSV feed, with RSS, JSON, and a lockfile or SBOM check",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "security-fencer-intel"
         },
         {
           "name": "FilterLists",
@@ -22012,6 +22282,15 @@
           "slug": "test-data-mockaroo"
         },
         {
+          "name": "Narkis Avatars",
+          "link": "https://narkis.ai/developers/avatars",
+          "description": "Seedable placeholder avatars: realistic AI faces of people who don't exist, any size",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "test-data-narkis-avatars"
+        },
+        {
           "name": "NovaFortix Dev",
           "link": "https://public-dev-apis.surge.sh",
           "description": "Zero-auth REST endpoints for mock user profiles, UUIDs and HTTP status codes",
@@ -23887,6 +24166,15 @@
           "slug": "vehicle-revcardata"
         },
         {
+          "name": "RevvedUpCars",
+          "link": "https://revvedupcars.com/developers",
+          "description": "Monthly cost to own 440+ new US cars: loan, insurance, maintenance and fuel, ranked",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "vehicle-revvedupcars"
+        },
+        {
           "name": "SalvageAlert",
           "link": "https://salvagealert.com/developers/docs",
           "description": "IAA, Copart and GovDeals salvage auction lots, VIN history and buyer-fee estimates",
@@ -24797,6 +25085,15 @@
           "https": true,
           "cors": "yes",
           "slug": "weather-nasa-power"
+        },
+        {
+          "name": "Nimbo Weather",
+          "link": "https://nimboweather.com/api",
+          "description": "Minute-by-minute rain nowcast for Europe, next 3 hours at 2 km",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "weather-nimbo-weather"
         },
         {
           "name": "NOAA CO-OPS",
