@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2781,
+    "totalAPIs": 2782,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-14T18:11:22.547Z"
+    "lastUpdated": "2026-12-14T18:35:40.014Z"
   },
   "categories": [
     {
@@ -22103,6 +22103,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://ballranks.com/"
+        },
+        {
+          "name": "NFLMeta",
+          "slug": "sports-fitness-nflmeta",
+          "description": "NFL scores, play-by-play, historical player statistics, rosters and injury reports",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "link": "https://nflmeta.org/api-docs"
         }
       ]
     },

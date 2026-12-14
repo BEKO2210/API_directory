@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-14T17:11:33.537Z"
+    "lastUpdated": "2026-12-14T18:35:39.730Z"
   },
   "add": [
     {
@@ -960,6 +960,16 @@
       "https": true,
       "cors": "unknown",
       "source_issue": 188
+    },
+    {
+      "name": "NFLMeta",
+      "link": "https://nflmeta.org/api-docs",
+      "description": "NFL scores, play-by-play, historical player statistics, rosters and injury reports",
+      "category": "Sports & Fitness",
+      "auth": "apiKey",
+      "https": true,
+      "cors": "no",
+      "source_issue": 189
     }
   ],
   "remove": [],
