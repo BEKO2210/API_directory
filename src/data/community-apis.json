@@ -970,6 +970,15 @@
       "https": true,
       "cors": "no",
       "source_issue": 189
+    },
+    {
+      "name": "Pepys Transcribe API",
+      "link": "https://pepys.co/docs/api",
+      "description": "Transcribe audio and video; 60 one-time signup credits, then pay as you go.",
+      "category": "Machine Learning",
+      "auth": "apiKey",
+      "https": true,
+      "cors": "unknown"
     }
   ],
   "remove": [],
