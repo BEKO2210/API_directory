@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2780,
+    "totalAPIs": 2781,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-14T08:34:09.973Z"
+    "lastUpdated": "2026-12-14T17:11:33.698Z"
   },
   "categories": [
     {
@@ -16169,6 +16169,15 @@
           "https": true,
           "cors": "unknown",
           "link": "https://grexlabs.in"
+        },
+        {
+          "name": "YisamaAPI",
+          "slug": "machine-learning-yisamaapi",
+          "description": "Third-party AI gateway for text, images and video with shared daily tokens and paid usage",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "link": "https://api.yisama.asia/"
         }
       ]
     },

@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-14T08:34:09.795Z"
+    "lastUpdated": "2026-12-14T17:11:33.537Z"
   },
   "add": [
     {
@@ -950,6 +950,16 @@
       "https": true,
       "cors": "unknown",
       "source_issue": 187
+    },
+    {
+      "name": "YisamaAPI",
+      "link": "https://api.yisama.asia/",
+      "description": "Third-party AI gateway for text, images and video with shared daily tokens and paid usage",
+      "category": "Machine Learning",
+      "auth": "apiKey",
+      "https": true,
+      "cors": "unknown",
+      "source_issue": 188
     }
   ],
   "remove": [],
