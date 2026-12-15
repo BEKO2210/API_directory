@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-14T18:35:39.730Z"
+    "lastUpdated": "2026-12-15T04:40:15.709Z"
   },
   "add": [
     {
@@ -970,6 +970,16 @@
       "https": true,
       "cors": "no",
       "source_issue": 189
+    },
+    {
+      "name": "doc.cheap",
+      "link": "https://doc.cheap/docs",
+      "description": "Passport, ID card, driver licence and MRZ recognition API with 100 free scans/month",
+      "category": "Documents & Productivity",
+      "auth": "apiKey",
+      "https": true,
+      "cors": "no",
+      "source_issue": 191
     }
   ],
   "remove": [],
