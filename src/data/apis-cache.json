@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2782,
+    "totalAPIs": 2783,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-15T22:23:58.800Z"
+    "lastUpdated": "2026-12-15T23:12:40.287Z"
   },
   "categories": [
     {
@@ -21323,6 +21323,15 @@
           "https": true,
           "cors": "unknown",
           "link": "https://docs.twitterapi.io"
+        },
+        {
+          "name": "Pereval Dating API",
+          "slug": "social-pereval-dating-api",
+          "description": "Connect dating apps for opt-in profile discovery, mutual likes, matches and messaging",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "link": "https://pereval.dating/en/docs/"
         }
       ]
     },
