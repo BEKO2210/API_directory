@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-16T09:51:12.417Z"
+    "lastUpdated": "2026-12-16T09:54:01.608Z"
   },
   "add": [
     {
@@ -1043,5 +1043,13 @@
     }
   ],
   "remove": [],
-  "update": []
+  "update": [
+    {
+      "name": "Malware Families Catalog",
+      "fields": {
+        "link": "https://malware-families-catalog.systemhelpdesk.com/api"
+      },
+      "source_issue": 198
+    }
+  ]
 }
