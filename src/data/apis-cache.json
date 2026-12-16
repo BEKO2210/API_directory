@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2787,
+    "totalAPIs": 2788,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-16T08:20:21.716Z"
+    "lastUpdated": "2026-12-16T09:51:12.588Z"
   },
   "categories": [
     {
@@ -623,6 +623,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "anti-malware-web-of-trust"
+        },
+        {
+          "name": "Malware Families Catalog",
+          "slug": "anti-malware-malware-families-catalog",
+          "description": "Look up malware family names, aliases and vendor detection labels in public JSON records",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://malware-families-catalog.systemhelpdesk.com/api/openapi.json"
         }
       ]
     },
