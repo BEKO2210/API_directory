@@ -5,6 +5,15 @@
   },
   "add": [
     {
+      "name": "TronixRent",
+      "link": "https://tronix.rent/tron-energy-api",
+      "description": "Read TRX rental quotes and included Energy and Bandwidth for TRON transfer packages",
+      "category": "Blockchain",
+      "auth": "",
+      "https": true,
+      "cors": "no"
+    },
+    {
       "name": "PostalCodes.info",
       "link": "https://postalcodes.info/api",
       "description": "Postal-code lookup, country exports, and address validation data",
