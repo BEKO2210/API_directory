@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2785,
+    "totalAPIs": 2787,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-16T07:33:09.925Z"
+    "lastUpdated": "2026-12-16T08:20:21.716Z"
   },
   "categories": [
     {
@@ -7880,6 +7880,15 @@
           "https": true,
           "cors": "unknown",
           "link": "https://mak-public-rcic-mcp.vercel.app/sources"
+        },
+        {
+          "name": "Homechecker Guides Read API",
+          "slug": "documents-productivity-homechecker-guides-read-api",
+          "description": "Search Australian homebuyer guides and build checklists for property and document checks",
+          "auth": "",
+          "https": true,
+          "cors": "unknown",
+          "link": "https://mcp.homechecker.com.au/openapi.json"
         }
       ]
     },
@@ -10295,6 +10304,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://equibles.com/docs/api"
+        },
+        {
+          "name": "Moyne Ross Read API",
+          "slug": "finance-moyne-ross-read-api",
+          "description": "Search commercial real estate capital planning research and compare building elements",
+          "auth": "",
+          "https": true,
+          "cors": "unknown",
+          "link": "https://mcp.moyneross.com/openapi.json"
         }
       ]
     },

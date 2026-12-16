@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-16T07:33:09.626Z"
+    "lastUpdated": "2026-12-16T08:20:21.308Z"
   },
   "add": [
     {
@@ -1010,6 +1010,26 @@
       "https": true,
       "cors": "yes",
       "source_issue": 194
+    },
+    {
+      "name": "Homechecker Guides Read API",
+      "link": "https://mcp.homechecker.com.au/openapi.json",
+      "description": "Search Australian homebuyer guides and build checklists for property and document checks",
+      "category": "Documents & Productivity",
+      "auth": "",
+      "https": true,
+      "cors": "unknown",
+      "source_issue": 196
+    },
+    {
+      "name": "Moyne Ross Read API",
+      "link": "https://mcp.moyneross.com/openapi.json",
+      "description": "Search commercial real estate capital planning research and compare building elements",
+      "category": "Finance",
+      "auth": "",
+      "https": true,
+      "cors": "unknown",
+      "source_issue": 195
     }
   ],
   "remove": [],
