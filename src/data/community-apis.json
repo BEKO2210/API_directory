@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-15T23:12:40.137Z"
+    "lastUpdated": "2026-12-16T00:50:59.170Z"
   },
   "add": [
     {
@@ -990,6 +990,16 @@
       "https": true,
       "cors": "unknown",
       "source_issue": 192
+    },
+    {
+      "name": "Equibles",
+      "link": "https://equibles.com/docs/api",
+      "description": "Stock prices, SEC financials, earnings call transcripts, 13F and insider holdings as JSON",
+      "category": "Finance",
+      "auth": "apiKey",
+      "https": true,
+      "cors": "yes",
+      "source_issue": 193
     }
   ],
   "remove": [],

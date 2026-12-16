@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2783,
+    "totalAPIs": 2784,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-15T23:12:40.287Z"
+    "lastUpdated": "2026-12-16T00:50:59.451Z"
   },
   "categories": [
     {
@@ -10286,6 +10286,15 @@
           "https": true,
           "cors": "no",
           "link": "https://macrodial.org/ai-resources"
+        },
+        {
+          "name": "Equibles",
+          "slug": "finance-equibles",
+          "description": "Stock prices, SEC financials, earnings call transcripts, 13F and insider holdings as JSON",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "link": "https://equibles.com/docs/api"
         }
       ]
     },
