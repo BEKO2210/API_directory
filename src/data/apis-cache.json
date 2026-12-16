@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2788,
+    "totalAPIs": 2789,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-16T15:15:35.874Z"
+    "lastUpdated": "2026-12-16T17:28:35.544Z"
   },
   "categories": [
     {
@@ -11900,6 +11900,15 @@
           "https": true,
           "cors": "no",
           "link": "https://www.typematchup.org/openapi.json"
+        },
+        {
+          "name": "Steam KRW Launch Price Check",
+          "slug": "games-comics-steam-krw-launch-price-check",
+          "description": "Compare Steam list prices in Korean won against a launch discount and a target price ceiling",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://agents.reseorch-ai.com/steam-korea-price"
         }
       ]
     },
