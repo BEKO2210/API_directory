@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2789,
+    "totalAPIs": 2790,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-17T14:52:46.824Z"
+    "lastUpdated": "2026-12-17T16:30:43.248Z"
   },
   "categories": [
     {
@@ -2273,6 +2273,15 @@
           "https": true,
           "cors": "no",
           "link": "https://indievoice.app/agent.md"
+        },
+        {
+          "name": "Clerkfield",
+          "slug": "business-clerkfield",
+          "description": "US business registry checks (50 states and DC) and UCC lien search (38 states and DC)",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "link": "https://clerkfield.com/docs"
         }
       ]
     },
