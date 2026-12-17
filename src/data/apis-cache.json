@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2790,
+    "totalAPIs": 2819,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-17T16:30:43.248Z"
+    "lastUpdated": "2026-12-17T18:56:22.284Z"
   },
   "categories": [
     {
@@ -152,6 +152,15 @@
           "https": true,
           "cors": "yes",
           "slug": "animals-movebank"
+        },
+        {
+          "name": "Pet Import Guide",
+          "link": "https://petimportguide.com/api/",
+          "description": "Pet import rules for 350 routes, checked against official sources",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "animals-pet-import-guide"
         },
         {
           "name": "PlaceBear",
@@ -829,6 +838,15 @@
           "slug": "art-design-icons8"
         },
         {
+          "name": "Internet Aesthetics",
+          "link": "https://internetaesthetics.com/agents/#files",
+          "description": "168 named visual styles with palettes, fonts, rules and credited references to real websites",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "art-design-internet-aesthetics"
+        },
+        {
           "name": "JamFrame",
           "link": "https://jamframe.com/docs/api/",
           "description": "Fill your design templates with data to render images, carousels, PDFs and MP4 videos",
@@ -1333,6 +1351,15 @@
           "slug": "books-amanah-sunnah"
         },
         {
+          "name": "Atharvaveda",
+          "link": "https://vedicscriptures.github.io/docs/atharvaveda/",
+          "description": "Shaunaka Samhita in Sanskrit by kanda, sukta and mantra",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "books-atharvaveda"
+        },
+        {
           "name": "Bayan",
           "link": "https://bayan.alwa7i.com/api",
           "description": "Arabic Islamic encyclopedia: hadith with grades and takhrij, Quran with tafsir, narrators",
@@ -1567,6 +1594,15 @@
           "slug": "books-quranenc"
         },
         {
+          "name": "Ramayana",
+          "link": "https://bitwisebro.github.io/ramayana-api/",
+          "description": "Verses of Valmiki's Ramayana with Sanskrit text, transliteration and translations",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "books-ramayana"
+        },
+        {
           "name": "Readark",
           "link": "https://readark.app/developers/",
           "description": "Dark romance books with spice and darkness ratings, subgenres, tropes and authors",
@@ -1576,6 +1612,15 @@
           "slug": "books-readark"
         },
         {
+          "name": "Rigveda",
+          "link": "https://vedicscriptures.github.io/docs/rigveda/",
+          "description": "Accented Sanskrit hymns by mandala, sukta and mantra",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "books-rigveda"
+        },
+        {
           "name": "Runyankole Bible",
           "link": "https://runyankole-bible-api.vercel.app",
           "description": "Free REST API for the Runyankore-Rukiga Bible — 66 books, 31106 verses",
@@ -1583,6 +1628,15 @@
           "https": true,
           "cors": "yes",
           "slug": "books-runyankole-bible"
+        },
+        {
+          "name": "Samaveda",
+          "link": "https://vedicscriptures.github.io/docs/samaveda/",
+          "description": "Kauthuma Samhita in Sanskrit with Sama accents and continuous mantra numbering",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "books-samaveda"
         },
         {
           "name": "Sovereign Logos",
@@ -1612,6 +1666,15 @@
           "slug": "books-thirukkural"
         },
         {
+          "name": "Upanishads",
+          "link": "https://vedicscriptures.github.io/docs/upanishads/",
+          "description": "Isha, Kena and Katha Upanishads in Sanskrit with numbered mantras and invocations",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "books-upanishads"
+        },
+        {
           "name": "Urantia Papers",
           "link": "https://urantia.dev",
           "description": "Full-text + semantic search across the Urantia Papers, with audio narration, entities, translations",
@@ -1637,6 +1700,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "books-wolne-lektury"
+        },
+        {
+          "name": "Yajurveda",
+          "link": "https://vedicscriptures.github.io/docs/yajurveda/",
+          "description": "Madhyandina Vajasaneyi Samhita in Sanskrit by adhyaya and mantra",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "books-yajurveda"
         },
         {
           "name": "List Of Books",
@@ -1895,6 +1967,15 @@
           "https": true,
           "cors": "yes",
           "slug": "business-kontragentpro"
+        },
+        {
+          "name": "Lansary",
+          "link": "https://lansary.com/agents/",
+          "description": "Company intelligence on 328,886 companies in 29 sectors: dossiers, events, contracts, screening",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "business-lansary"
         },
         {
           "name": "Leadgen Romania",
@@ -2672,6 +2753,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "cloud-storage-file-sharing-gyazo"
+        },
+        {
+          "name": "imagg.cc",
+          "link": "https://imagg.cc/api/",
+          "description": "Image hosting with direct image links and a free API key",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "cloud-storage-file-sharing-imagg-cc"
         },
         {
           "name": "Imgbb",
@@ -6520,6 +6610,15 @@
           "slug": "development-serpstack"
         },
         {
+          "name": "SerpWiz",
+          "link": "https://serpwiz.com/docs",
+          "description": "Google Search and Google Maps results as JSON, up to 200 places per Maps query",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "development-serpwiz"
+        },
+        {
           "name": "Shareglint",
           "link": "https://shareglint.com/en/docs",
           "description": "Open Graph and social images from HTML/CSS templates, page screenshots, GIF and MP4; free tier",
@@ -7846,6 +7945,15 @@
           "slug": "documents-productivity-webcite"
         },
         {
+          "name": "Yople",
+          "link": "https://yople.org/agents",
+          "description": "Retrieve workflow steps, responsible roles and approval gates as JSON",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "documents-productivity-yople"
+        },
+        {
           "name": "Zube",
           "link": "https://zube.io/docs/api",
           "description": "Full stack project management",
@@ -9145,6 +9253,15 @@
           "slug": "finance-aurastream"
         },
         {
+          "name": "AwardClaw",
+          "link": "https://www.awardclaw.com/mcp",
+          "description": "US credit card welcome offer history, live transfer bonuses, bonuses since 2016, transfer partners",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "finance-awardclaw"
+        },
+        {
           "name": "Banco do Brasil",
           "link": "https://developers.bb.com.br/home",
           "description": "All Banco do Brasil financial transaction APIs",
@@ -9188,6 +9305,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "finance-billplz"
+        },
+        {
+          "name": "BinAPI24",
+          "link": "https://binapi24.com/",
+          "description": "BIN lookup: issuing bank, country, brand, card type and prepaid flag from the first 6 to 8 digits",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "finance-binapi24"
         },
         {
           "name": "Binlist",
@@ -10759,6 +10885,15 @@
           "slug": "games-comics-animal-crossing-new-horizons"
         },
         {
+          "name": "API Skins",
+          "link": "https://apiskins.com/api-docs",
+          "description": "CS2 skin prices across marketplaces, buy orders, sales, item data, inventories and a 3D skin viewer",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "games-comics-api-skins"
+        },
+        {
           "name": "Astroworld",
           "link": "https://api.astroworldmc.com",
           "description": "Free Minecraft data: mobs, biomes, items, enchantments, structures, commands, versions, achievements, trades",
@@ -10820,6 +10955,15 @@
           "https": true,
           "cors": "yes",
           "slug": "games-comics-bugsnax"
+        },
+        {
+          "name": "CagePixel",
+          "link": "https://cagepixel.com/api/",
+          "description": "Daily and practice puzzle library: Killer Sudoku, Jigsaw Sudoku and Nonogram, with solutions",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "games-comics-cagepixel"
         },
         {
           "name": "Call of Duty Mobile",
@@ -12644,6 +12788,15 @@
           "https": true,
           "cors": "no",
           "slug": "geocoding-mapquest"
+        },
+        {
+          "name": "Mapricot",
+          "link": "https://mapricot.com/docs/",
+          "description": "Geocoding, places, routing, and IP geolocation, with 250,000 free requests every 30 days",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "geocoding-mapricot"
         },
         {
           "name": "Mexico",
@@ -15874,6 +16027,15 @@
           "slug": "machine-learning-laya-decision-gateway"
         },
         {
+          "name": "LLM Latency Tracker",
+          "link": "https://llmlatency.dev/data",
+          "description": "Measured latency, time to first token and uptime of 40+ AI inference APIs, by region",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "machine-learning-llm-latency-tracker"
+        },
+        {
           "name": "LLMTR",
           "link": "https://llmtr.com/docs/en/quickstart/",
           "description": "OpenAI-compatible gateway to many LLM providers, including some free models",
@@ -16187,6 +16349,15 @@
           "https": true,
           "cors": "no",
           "slug": "machine-learning-voxell-forge"
+        },
+        {
+          "name": "WantPrompt",
+          "link": "https://wantprompt.com",
+          "description": "110 free AI prompts, 13 AI tools, 16 dev utilities via agent API and MCP",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "machine-learning-wantprompt"
         },
         {
           "name": "WolframAlpha",
@@ -16990,6 +17161,15 @@
           "slug": "open-data-auregistre"
         },
         {
+          "name": "AustinsDomain",
+          "link": "https://austinsdomain.com/api/v1/",
+          "description": "Read-only JSON feeds for AI agents: live TV listings, AI service status, site changes",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "open-data-austinsdomain"
+        },
+        {
           "name": "Band Atlas",
           "link": "https://www.aiotrf.com/en/ai/band-atlas/developers/",
           "description": "Cellular IoT bands, 2G/3G sunsets and device compatibility for 46 countries",
@@ -17575,6 +17755,15 @@
           "slug": "open-data-propraven"
         },
         {
+          "name": "Prosto Tools",
+          "link": "https://tools.prostoi.net/en/api",
+          "description": "Live internet and service outage status in Russia",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "open-data-prosto-tools"
+        },
+        {
           "name": "PublicDataHub",
           "link": "https://publicdatahub.org/api",
           "description": "US public schools, hospitals and federal agency budgets as JSON/CSV, with provenance",
@@ -17618,6 +17807,15 @@
           "https": true,
           "cors": "no",
           "slug": "open-data-registrum"
+        },
+        {
+          "name": "repairinfo",
+          "link": "https://www.repairinfo.app/en/data-and-api/",
+          "description": "Repairability class, update years and spare parts of phones, laptops and appliances from EU EPREL",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "open-data-repairinfo"
         },
         {
           "name": "Scoop.it",
@@ -19057,6 +19255,15 @@
           "slug": "science-math-core"
         },
         {
+          "name": "CosmoDex",
+          "link": "https://cosmodex.nuttakul-sv.workers.dev/",
+          "description": "Galaxies, star systems, planets and moons with sizes, distances, atmospheres and sources",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "science-math-cosmodex"
+        },
+        {
           "name": "CycleCalcs",
           "link": "https://www.cyclecalcs.com/api.html",
           "description": "Interpreted astronomy: sun and moon times, moon phases, planets, eclipses, seasons",
@@ -20105,6 +20312,15 @@
           "https": true,
           "cors": "yes",
           "slug": "security-sealed-rose"
+        },
+        {
+          "name": "SecureXcel",
+          "link": "https://securexcel.com/api",
+          "description": "DMARC, SPF, MX, MTA-STS, TLS-RPT, BIMI, security.txt and TLS certificate checks for a domain",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "security-securexcel"
         },
         {
           "name": "SecurityTrails",
@@ -21316,6 +21532,15 @@
           "slug": "social-twittrapi"
         },
         {
+          "name": "UseNadia",
+          "link": "https://usenadia.com/docs/public-api/introduction",
+          "description": "Schedule and publish posts to Instagram, Facebook, TikTok, YouTube, Pinterest, LinkedIn, X and more",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "social-usenadia"
+        },
+        {
           "name": "vk",
           "link": "https://vk.com/dev/sites",
           "description": "Read and write vk data",
@@ -21395,6 +21620,15 @@
           "https": true,
           "cors": "unknown",
           "link": "https://pereval.dating/en/docs/"
+        },
+        {
+          "name": "Shuffle MCP Server",
+          "slug": "social-shuffle-mcp-server",
+          "description": "Schedule and automatically publish social posts or check the calendar through a hosted MCP server.",
+          "auth": "OAuth",
+          "https": true,
+          "cors": "unknown",
+          "link": "https://www.textshuffle.com/mcp"
         }
       ]
     },
@@ -21662,6 +21896,15 @@
           "https": true,
           "cors": "yes",
           "slug": "sports-fitness-football-leagues"
+        },
+        {
+          "name": "Football Odds",
+          "link": "https://footballoddsapi.com/#docs",
+          "description": "Real-time 1X2, Asian handicap and totals odds from 10 bookmaker feeds, with value bets and arbitrage",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "sports-fitness-football-odds"
         },
         {
           "name": "Football Standings",
@@ -23434,6 +23677,15 @@
           "slug": "transportation-tankerkoenig"
         },
         {
+          "name": "The Dwell",
+          "link": "https://the-dwell.com/api",
+          "description": "US port congestion: vessels waiting, container and rail dwell, port volumes and imports",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "transportation-the-dwell"
+        },
+        {
           "name": "TieredTravel",
           "link": "https://tieredtravel.com/api-docs",
           "description": "Daily travel costs at budget, mid-range and luxury for 100 cities, plus walking routes",
@@ -24200,6 +24452,15 @@
           "https": true,
           "cors": "no",
           "slug": "vehicle-mercedes-benz"
+        },
+        {
+          "name": "Motor Yearbook",
+          "link": "https://motoryearbook.com/developers",
+          "description": "Free US vehicle data: recalls, owner complaints, crash ratings, fuel economy and EV charging costs",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "vehicle-motor-yearbook"
         },
         {
           "name": "NHTSA",

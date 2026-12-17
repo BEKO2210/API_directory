@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-17T16:30:42.967Z"
+    "lastUpdated": "2026-12-17T18:56:21.838Z"
   },
   "add": [
     {
@@ -1070,6 +1070,16 @@
       "https": true,
       "cors": "no",
       "source_issue": 203
+    },
+    {
+      "name": "Shuffle MCP Server",
+      "link": "https://www.textshuffle.com/mcp",
+      "description": "Schedule and automatically publish social posts or check the calendar through a hosted MCP server.",
+      "category": "Social",
+      "auth": "OAuth",
+      "https": true,
+      "cors": "unknown",
+      "source_issue": 204
     }
   ],
   "remove": [],
