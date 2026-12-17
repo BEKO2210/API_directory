@@ -5,6 +5,16 @@
   },
   "add": [
     {
+      "name": "SportsDataHQ",
+      "link": "https://sportsdatahq.com/docs",
+      "description": "Stats and play-by-play for nine sports via REST and MCP",
+      "category": "Sports & Fitness",
+      "auth": "apiKey",
+      "https": true,
+      "cors": "unknown",
+      "source_issue": 199
+    },
+    {
       "name": "PostalCodes.info",
       "link": "https://postalcodes.info/api",
       "description": "Postal-code lookup, country exports, and address validation data",
