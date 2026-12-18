@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2820,
+    "totalAPIs": 2821,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-18T13:13:06.690Z"
+    "lastUpdated": "2026-12-18T22:24:17.736Z"
   },
   "categories": [
     {
@@ -1316,6 +1316,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://melega.space/developers"
+        },
+        {
+          "name": "QBX Chain Testnet API",
+          "slug": "blockchain-qbx-chain-testnet-api",
+          "description": "Read block and node history as JSON on Reza Moradifar’s experimental ML-DSA-87 testnet.",
+          "auth": "",
+          "https": true,
+          "cors": "unknown",
+          "link": "https://docs.qbxchain.org/api"
         }
       ]
     },

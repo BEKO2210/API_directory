@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-18T13:13:06.418Z"
+    "lastUpdated": "2026-12-18T22:24:17.461Z"
   },
   "add": [
     {
@@ -1090,6 +1090,16 @@
       "https": true,
       "cors": "unknown",
       "source_issue": 205
+    },
+    {
+      "name": "QBX Chain Testnet API",
+      "link": "https://docs.qbxchain.org/api",
+      "description": "Read block and node history as JSON on Reza Moradifar’s experimental ML-DSA-87 testnet.",
+      "category": "Blockchain",
+      "auth": "",
+      "https": true,
+      "cors": "unknown",
+      "source_issue": 206
     }
   ],
   "remove": [],
