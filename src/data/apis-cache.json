@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2819,
+    "totalAPIs": 2820,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-18T08:59:04.865Z"
+    "lastUpdated": "2026-12-18T13:13:06.690Z"
   },
   "categories": [
     {
@@ -15230,6 +15230,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://healthvietnam.com/mcp"
+        },
+        {
+          "name": "OpiCalc Clinical & Drug API",
+          "slug": "health-opicalc-clinical-drug-api",
+          "description": "Clinical calculators, drug monographs and medication interaction screening via REST.",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "link": "https://www.opicalc.com/developers/docs"
         }
       ]
     },
