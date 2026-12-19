@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2821,
+    "totalAPIs": 2822,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-18T22:24:17.736Z"
+    "lastUpdated": "2026-12-19T06:49:19.322Z"
   },
   "categories": [
     {
@@ -10466,6 +10466,15 @@
           "https": true,
           "cors": "unknown",
           "link": "https://mcp.moyneross.com/openapi.json"
+        },
+        {
+          "name": "Precision Algorithms Data API",
+          "slug": "finance-precision-algorithms-data-api",
+          "description": "Read selected Kalshi and Polymarket contracts and available model estimates without a key.",
+          "auth": "",
+          "https": true,
+          "cors": "unknown",
+          "link": "https://markets.precisionalgorithms.com/developers/api"
         }
       ]
     },
