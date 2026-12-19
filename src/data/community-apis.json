@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-19T16:25:26.154Z"
+    "lastUpdated": "2026-12-19T20:13:47.403Z"
   },
   "add": [
     {
@@ -1120,6 +1120,16 @@
       "https": true,
       "cors": "no",
       "source_issue": 208
+    },
+    {
+      "name": "HumansWanted AI Training Pay Data",
+      "link": "https://humanswanted.io/pay/data",
+      "description": "Advertised pay for AI training jobs by platform, field, language and country, in JSON and CSV.",
+      "category": "Open Data",
+      "auth": "",
+      "https": true,
+      "cors": "yes",
+      "source_issue": 209
     }
   ],
   "remove": [],

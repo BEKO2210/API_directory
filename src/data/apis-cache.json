@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2823,
+    "totalAPIs": 2824,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-19T16:25:26.404Z"
+    "lastUpdated": "2026-12-19T20:13:47.700Z"
   },
   "categories": [
     {
@@ -18185,6 +18185,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://si-resets.com/llms.txt"
+        },
+        {
+          "name": "HumansWanted AI Training Pay Data",
+          "slug": "open-data-humanswanted-ai-training-pay-data",
+          "description": "Advertised pay for AI training jobs by platform, field, language and country, in JSON and CSV.",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://humanswanted.io/pay/data"
         }
       ]
     },
