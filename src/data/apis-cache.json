@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2822,
+    "totalAPIs": 2823,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-19T08:46:57.207Z"
+    "lastUpdated": "2026-12-19T16:25:26.404Z"
   },
   "categories": [
     {
@@ -2372,6 +2372,15 @@
           "https": true,
           "cors": "no",
           "link": "https://clerkfield.com/docs"
+        },
+        {
+          "name": "ReplyNodes Logo",
+          "slug": "business-replynodes-logo",
+          "description": "Company logo image from a domain. Free, no account or API key",
+          "auth": "",
+          "https": true,
+          "cors": "no",
+          "link": "https://replynodes.com/logo-api/"
         }
       ]
     },
