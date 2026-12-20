@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2853,
+    "totalAPIs": 2854,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-20T08:52:43.305Z"
+    "lastUpdated": "2026-12-20T16:46:19.833Z"
   },
   "categories": [
     {
@@ -24431,6 +24431,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "transportation-windsock"
+        },
+        {
+          "name": "Ignav",
+          "slug": "transportation-ignav",
+          "description": "Flight prices, date comparisons and booking links. First 1,000 successful requests free per account.",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "link": "https://ignav.com/docs"
         }
       ]
     },

@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-19T20:13:47.403Z"
+    "lastUpdated": "2026-12-20T16:46:19.565Z"
   },
   "add": [
     {
@@ -1130,6 +1130,16 @@
       "https": true,
       "cors": "yes",
       "source_issue": 209
+    },
+    {
+      "name": "Ignav",
+      "link": "https://ignav.com/docs",
+      "description": "Flight prices, date comparisons and booking links. First 1,000 successful requests free per account.",
+      "category": "Transportation",
+      "auth": "apiKey",
+      "https": true,
+      "cors": "no",
+      "source_issue": 210
     }
   ],
   "remove": [],
