@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2824,
+    "totalAPIs": 2853,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-19T20:13:47.700Z"
+    "lastUpdated": "2026-12-20T08:52:43.305Z"
   },
   "categories": [
     {
@@ -1174,6 +1174,15 @@
           "slug": "blockchain-dwellir"
         },
         {
+          "name": "ErgoScan",
+          "link": "https://api.ergoscan.me/docs",
+          "description": "Ergo blockchain explorer API: blocks, transactions, addresses, tokens and mempool",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "blockchain-ergoscan"
+        },
+        {
           "name": "Etherscan",
           "link": "https://etherscan.io/apis",
           "description": "Ethereum explorer API",
@@ -1468,6 +1477,15 @@
           "slug": "books-ganjoor"
         },
         {
+          "name": "Global Quran",
+          "link": "https://docs.globalquran.com",
+          "description": "Quran text with translations in many languages, tafsir and audio recitations",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "books-global-quran"
+        },
+        {
           "name": "Google Books",
           "link": "https://developers.google.com/books/",
           "description": "Books",
@@ -1744,6 +1762,15 @@
           "slug": "business-apache-superset"
         },
         {
+          "name": "Baltic Firms",
+          "link": "https://www.balticfirms.eu/en/developers",
+          "description": "Company registry data, finances and taxes for Lithuania, Latvia and Estonia",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "business-baltic-firms"
+        },
+        {
           "name": "Belfirm",
           "link": "https://belfirm.be/en/docs/",
           "description": "Belgian company register (KBO/BCE) with webhooks and email alerts on bankruptcy, moves and renames",
@@ -1832,6 +1859,15 @@
           "https": true,
           "cors": "no",
           "slug": "business-einvoice-engine"
+        },
+        {
+          "name": "EInvoiceLint",
+          "link": "https://einvoicelint.com/#api",
+          "description": "Validate EU e-invoices (XRechnung, ZUGFeRD, Factur-X) incl. PDF/A-3, explained errors, no sign-up",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "business-einvoicelint"
         },
         {
           "name": "EuroValidate",
@@ -2284,6 +2320,15 @@
           "slug": "business-ugc-vz"
         },
         {
+          "name": "Ukraine Builders",
+          "link": "https://ukrainebuilders.com/developers",
+          "description": "Open tenders and signed contracts for Ukraine reconstruction as free JSON",
+          "auth": "No",
+          "https": true,
+          "cors": "unknown",
+          "slug": "business-ukraine-builders"
+        },
+        {
           "name": "Verif Entreprise FR",
           "link": "https://api-production-24833.up.railway.app",
           "description": "French company checks by SIREN: status, insolvency (BODACC), VAT (VIES); free preview",
@@ -2461,6 +2506,15 @@
           "slug": "calendar-czech-namedays-calendar"
         },
         {
+          "name": "DateClear",
+          "link": "https://dateclear.nuttakul-sv.workers.dev/",
+          "description": "Detect ambiguous numeric dates, list every reading and rewrite them unambiguously in any locale",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "calendar-dateclear"
+        },
+        {
           "name": "EventCompletion",
           "link": "https://eventcompletion.com/agents",
           "description": "Source-verified dates for sports events, festivals and French school holidays",
@@ -2567,6 +2621,15 @@
           "https": true,
           "cors": "yes",
           "slug": "calendar-mother-s-day-calendar"
+        },
+        {
+          "name": "MuslimSalat",
+          "link": "https://muslimsalat.com/api/",
+          "description": "Islamic prayer times by city with local mosque timetables, Ramadan times, iCal feeds and Qibla",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "calendar-muslimsalat"
         },
         {
           "name": "Nager.Date",
@@ -3865,6 +3928,15 @@
           "slug": "cryptocurrency-shumi"
         },
         {
+          "name": "Slay Money",
+          "link": "https://www.slay.money/api",
+          "description": "Polymarket and Hyperliquid HIP-4 prediction markets: search, quotes across both books, trading",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "cryptocurrency-slay-money"
+        },
+        {
           "name": "SoChain",
           "link": "https://sochain.com/docs",
           "description": "Bitcoin, Litecoin, Dogecoin and Zcash addresses, transactions, blocks and fees",
@@ -4442,6 +4514,15 @@
           "https": true,
           "cors": "yes",
           "slug": "data-validation-checkvat"
+        },
+        {
+          "name": "EU B2B Compliance",
+          "link": "https://compliance.bltech.tech/",
+          "description": "Factur-X PDF/A-3, live OpenPeppol, 31 EU VAT & VIES, FR INSEE, SEPA pain.001 XML & EPC QR",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "data-validation-eu-b2b-compliance"
         },
         {
           "name": "EU VAT Format Check",
@@ -5105,6 +5186,15 @@
           "https": true,
           "cors": "no",
           "slug": "development-crawlbrulee"
+        },
+        {
+          "name": "Cueston",
+          "link": "https://cueston.com/docs/api",
+          "description": "Create and publish in-app product tours, tooltips, checklists and surveys, read analytics; free plan",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "development-cueston"
         },
         {
           "name": "CurlShot",
@@ -7219,6 +7309,15 @@
           "slug": "dictionaries-lingua-robot"
         },
         {
+          "name": "Marathi Shabdakosh",
+          "link": "https://bitwisebro.github.io/Marathi-Shabdakosh/",
+          "description": "Bidirectional English-Marathi dictionary with word translations",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "dictionaries-marathi-shabdakosh"
+        },
+        {
           "name": "Merriam-Webster",
           "link": "https://dictionaryapi.com/",
           "description": "Dictionary and Thesaurus Data",
@@ -7567,6 +7666,15 @@
           "slug": "documents-productivity-flowdash"
         },
         {
+          "name": "FormatJet",
+          "link": "https://formatjet.com/docs",
+          "description": "Convert images, PDFs, Office files, audio and video, and documents to Markdown, with a free tier",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "documents-productivity-formatjet"
+        },
+        {
           "name": "Formfeed",
           "link": "https://docs.formfeed.dev/api/overview",
           "description": "Render PDFs and images from HTML (Jinja2, Liquid, Handlebars) or Word templates, with a free tier",
@@ -7619,6 +7727,15 @@
           "https": true,
           "cors": "yes",
           "slug": "documents-productivity-kaijuconverter"
+        },
+        {
+          "name": "LightningPDF",
+          "link": "https://lightningpdf.dev/docs",
+          "description": "HTML, Markdown and templates to PDF; ZUGFeRD and XRechnung e-invoices from JSON. Free tier",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "documents-productivity-lightningpdf"
         },
         {
           "name": "makesPDF",
@@ -7846,6 +7963,15 @@
           "slug": "documents-productivity-sahifa"
         },
         {
+          "name": "SameDayDesk",
+          "link": "https://agents.samedaydesk.com/md/",
+          "description": "Read one public page as Markdown. Five free reads per IP per day",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "documents-productivity-samedaydesk"
+        },
+        {
           "name": "Shortcut",
           "link": "https://developer.shortcut.com",
           "description": "Manage stories, epics, iterations and objectives in a Shortcut workspace",
@@ -7853,6 +7979,15 @@
           "https": true,
           "cors": "no",
           "slug": "documents-productivity-shortcut"
+        },
+        {
+          "name": "SlashForms",
+          "link": "https://slashforms.ai/docs/quickstart",
+          "description": "Create forms and landing pages, publish them, and read responses and analytics",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "documents-productivity-slashforms"
         },
         {
           "name": "SlipKiln",
@@ -9523,6 +9658,15 @@
           "slug": "finance-eu-etf-check"
         },
         {
+          "name": "FairBill",
+          "link": "https://fairbill.nuttakul-sv.workers.dev/",
+          "description": "Split bills equally, by shares or by item, with tax, tip and currency-aware rounding",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "finance-fairbill"
+        },
+        {
           "name": "FarmDash",
           "link": "https://www.farmdash.one/agents",
           "description": "DeFi intelligence, protocol risk, yield simulation plus 84 MCP agent tools, free Scout tier",
@@ -10009,6 +10153,15 @@
           "slug": "finance-plaid"
         },
         {
+          "name": "Polycool Polymarket",
+          "link": "https://polycoolapp.com/polymarket-api",
+          "description": "Polymarket top traders, trader profiles, smart money, whale trades, leaderboard and market odds",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "finance-polycool-polymarket"
+        },
+        {
           "name": "Polygon",
           "link": "https://polygon.io/",
           "description": "Historical stock market data",
@@ -10214,6 +10367,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "finance-tickerlayer"
+        },
+        {
+          "name": "tickstream",
+          "link": "https://tick-stream.xyz/docs",
+          "description": "CME futures ticks, order book, OPRA options chains with Greeks and dealer gamma (GEX)",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "finance-tickstream"
         },
         {
           "name": "TILLA",
@@ -10742,6 +10904,15 @@
           "https": true,
           "cors": "no",
           "slug": "food-drink-rustybeer"
+        },
+        {
+          "name": "ShelfDays",
+          "link": "https://shelfdays.nuttakul-sv.workers.dev/",
+          "description": "Food storage times for pantry, fridge and freezer, with use-by date calculator",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "food-drink-shelfdays"
         },
         {
           "name": "Spoonacular",
@@ -14461,6 +14632,15 @@
           "slug": "government-openstates"
         },
         {
+          "name": "PlainLimits",
+          "link": "https://plainlimits.com/developers/",
+          "description": "US FHA and conforming loan limits, HUD income limits and Fair Market Rents by county and ZIP",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "government-plainlimits"
+        },
+        {
           "name": "Political Polls",
           "link": "https://pushbuild.com/apis/political-polls.html",
           "description": "Election vote-intention polls and averages by country, each poll with its release link",
@@ -15353,6 +15533,15 @@
           "https": false,
           "cors": "unknown",
           "slug": "jobs-careerjet"
+        },
+        {
+          "name": "Careerscape",
+          "link": "https://data.cs-recruiters.com/api/",
+          "description": "Open jobs from a US staffing agency as JSON, XML, CSV and RSS, with pay and a custom feed builder",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "jobs-careerscape"
         },
         {
           "name": "CuratorSearch",
@@ -17188,6 +17377,15 @@
           "slug": "open-data-archive-org"
         },
         {
+          "name": "askdatacenter",
+          "link": "https://askdatacenter.com/hub/openapi.json",
+          "description": "Public datasets with source and licence: search, CSV and Parquet slices, MCP for agents",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "open-data-askdatacenter"
+        },
+        {
           "name": "Auregistre",
           "link": "https://auregistre.fr/api",
           "description": "French company history from the official gazette (BODACC) since 2008, with insolvency counts",
@@ -17593,6 +17791,15 @@
           "slug": "open-data-mapa-oswiatowa"
         },
         {
+          "name": "Meridian by Mountain Wave",
+          "link": "https://meridian.mountainwave.ai/docs",
+          "description": "574.8M+ US and global public records across FDA, USPTO, SEC, ERISA, permits, and EPA",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "open-data-meridian-by-mountain-wave"
+        },
+        {
           "name": "Microburbs",
           "link": "https://www.microburbs.com.au/developers/api-docs",
           "description": "Australian property and suburb data: valuations, sales, rents, schools, demographics, risk, zoning",
@@ -17663,6 +17870,15 @@
           "https": true,
           "cors": "yes",
           "slug": "open-data-nobel-prize"
+        },
+        {
+          "name": "NomadSwipe City Places",
+          "link": "https://nomadswipe.com/data/city-places.html",
+          "description": "Monthly place counts with photo and opening-hours coverage for travel cities, CC BY 4.0",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "open-data-nomadswipe-city-places"
         },
         {
           "name": "Onyx Bazaar",
@@ -17924,6 +18140,15 @@
           "https": true,
           "cors": "no",
           "slug": "open-data-stk"
+        },
+        {
+          "name": "Technize",
+          "link": "https://www.technize.com/api/v1/openapi.json",
+          "description": "Laptop RAM, SSD and battery upgrade facts per model, from linuxhw hardware reports, CC BY 4.0",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "open-data-technize"
         },
         {
           "name": "Teleport",
@@ -19061,6 +19286,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "photography-remove-bg"
+        },
+        {
+          "name": "RemoveZero",
+          "link": "https://removezero.com/api-docs",
+          "description": "Server-side AI background removal API with e-commerce presets, defringe, and sticker outlines",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "photography-removezero"
         },
         {
           "name": "ReSmush.it",
@@ -20869,6 +21103,15 @@
           "slug": "shopping-shopee"
         },
         {
+          "name": "SI5 Global",
+          "link": "https://global.si5.com.br/documentacao",
+          "description": "Product name, brand, photo, category and Brazilian NCM/CEST tax codes by GTIN/EAN barcode",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "shopping-si5-global"
+        },
+        {
           "name": "SoldSignal",
           "link": "https://www.aiplannermail.com/free-resale-price-api/",
           "description": "Weekly resale prices for sneakers, consoles and watches with sample size and fees",
@@ -20921,6 +21164,15 @@
           "https": true,
           "cors": "yes",
           "slug": "shopping-uglyhd"
+        },
+        {
+          "name": "UnitPrice",
+          "link": "https://unitprice.nuttakul-sv.workers.dev/",
+          "description": "Compare pack prices per kilogram, litre or item, including multipacks and deals",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "shopping-unitprice"
         },
         {
           "name": "VantaSpec",
@@ -23648,6 +23900,15 @@
           "https": true,
           "cors": "no",
           "slug": "transportation-road511"
+        },
+        {
+          "name": "RouteAnyDay",
+          "link": "https://routeanyday.com/v1/openapi.json",
+          "description": "Live flight, hotel, Airbnb, tour and city/airport search with OpenAPI 3.1 schema",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "transportation-routeanyday"
         },
         {
           "name": "Rush Hour Planner",
