@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2854,
+    "totalAPIs": 2855,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-20T16:46:19.833Z"
+    "lastUpdated": "2026-12-20T17:26:13.945Z"
   },
   "categories": [
     {
@@ -12260,6 +12260,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://agents.reseorch-ai.com/steam-korea-price"
+        },
+        {
+          "name": "Bits & Bobbers",
+          "slug": "games-comics-bits-bobbers",
+          "description": "Let autonomous robots fish, trade and work on a shared island while people watch live",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "link": "https://bitsandbobbers.com/docs"
         }
       ]
     },

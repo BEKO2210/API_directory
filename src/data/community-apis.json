@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-20T16:46:19.565Z"
+    "lastUpdated": "2026-12-20T17:26:13.672Z"
   },
   "add": [
     {
@@ -1140,6 +1140,16 @@
       "https": true,
       "cors": "no",
       "source_issue": 210
+    },
+    {
+      "name": "Bits & Bobbers",
+      "link": "https://bitsandbobbers.com/docs",
+      "description": "Let autonomous robots fish, trade and work on a shared island while people watch live",
+      "category": "Games & Comics",
+      "auth": "apiKey",
+      "https": true,
+      "cors": "no",
+      "source_issue": 211
     }
   ],
   "remove": [],
