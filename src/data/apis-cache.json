@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2885,
+    "totalAPIs": 2886,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-21T09:54:03.167Z"
+    "lastUpdated": "2026-12-21T14:10:14.927Z"
   },
   "categories": [
     {
@@ -2435,6 +2435,15 @@
           "https": true,
           "cors": "no",
           "link": "https://replynodes.com/logo-api/"
+        },
+        {
+          "name": "B2B Influencers",
+          "slug": "business-b2b-influencers",
+          "description": "Search B2B creators, newsletters and podcasts by topic and see which brands they mention",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://b2binfluencer.marketing/for-agents/"
         }
       ]
     },
