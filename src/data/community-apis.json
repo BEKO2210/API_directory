@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-20T17:26:13.672Z"
+    "lastUpdated": "2026-12-21T04:03:50.229Z"
   },
   "add": [
     {
@@ -1150,6 +1150,16 @@
       "https": true,
       "cors": "no",
       "source_issue": 211
+    },
+    {
+      "name": "BTCMox Public Research",
+      "link": "https://www.btcmox.com/api-documentation/#public-research-api",
+      "description": "Estimate Bitcoin fees, slippage and funding payments and model DeFi collateral risk",
+      "category": "Cryptocurrency",
+      "auth": "",
+      "https": true,
+      "cors": "no",
+      "source_issue": 212
     }
   ],
   "remove": [],

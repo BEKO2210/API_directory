@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2855,
+    "totalAPIs": 2885,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-20T17:26:13.945Z"
+    "lastUpdated": "2026-12-21T04:03:50.546Z"
   },
   "categories": [
     {
@@ -1753,6 +1753,15 @@
       "slug": "business",
       "apis": [
         {
+          "name": "Acquy annuaire",
+          "link": "https://annuaire.acquy.fr/api",
+          "description": "French company data: Sirene, RNE, BODACC, annual accounts, court decisions and a solvency score",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "slug": "business-acquy-annuaire"
+        },
+        {
           "name": "Apache Superset",
           "link": "https://superset.apache.org/docs/api",
           "description": "API to manage your BI dashboards and data sources on Superset",
@@ -2542,6 +2551,15 @@
           "slug": "calendar-google-calendar"
         },
         {
+          "name": "Hàbil",
+          "link": "https://habil-api.mute-bush-e248.workers.dev/docs",
+          "description": "Holidays, business days and SLA due dates for 250 countries, plus Spanish legal deadlines",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "calendar-h-bil"
+        },
+        {
           "name": "Hebrew Calendar",
           "link": "https://www.hebcal.com/home/developer-apis",
           "description": "Convert between Gregorian and Hebrew, fetch Shabbat and Holiday times, etc",
@@ -2711,6 +2729,15 @@
           "https": true,
           "cors": "yes",
           "slug": "calendar-the-calendar"
+        },
+        {
+          "name": "TodayTally",
+          "link": "https://todaytally.com/api",
+          "description": "Public holidays, prayer times, city time zones and gold, currency and fuel rates",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "calendar-todaytally"
         },
         {
           "name": "TradingCalendars",
@@ -3541,6 +3568,15 @@
           "slug": "cryptocurrency-cryptonator"
         },
         {
+          "name": "CurveCheck",
+          "link": "https://memecoin-launch-production.up.railway.app/api",
+          "description": "Free pump.fun rug-risk score with plain-English reasons for any token address, plus SVG badge",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "cryptocurrency-curvecheck"
+        },
+        {
           "name": "Deep Blue Alpha",
           "link": "https://deepbluealpha.io/whale-api",
           "description": "Real-time Ethereum whale wallet tracking, DEX trades, net flow, and conviction scoring",
@@ -3712,6 +3748,15 @@
           "slug": "cryptocurrency-ironflow"
         },
         {
+          "name": "IsMarketUp Climate",
+          "link": "https://ismarketup.com/climate",
+          "description": "Daily crypto market index from -4 to +4, with full history in JSON and CSV",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "cryptocurrency-ismarketup-climate"
+        },
+        {
           "name": "Kraken",
           "link": "https://docs.kraken.com/exchange/guides/rest/introduction",
           "description": "Cryptocurrencies Exchange",
@@ -3809,6 +3854,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "cryptocurrency-mexc"
+        },
+        {
+          "name": "MintMe",
+          "link": "https://www.mintme.com/dev/documentation/v2",
+          "description": "Crypto exchange and token creator: open market summary, ticker, order book and trades",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "cryptocurrency-mintme"
         },
         {
           "name": "monerometrics",
@@ -3973,6 +4027,15 @@
           "slug": "cryptocurrency-sololuck"
         },
         {
+          "name": "Strata Solana Token Safety",
+          "link": "https://strataagent.pythonanywhere.com/tools/token-check",
+          "description": "Mint and freeze authority, top-10 holder share and a 0-100 safety score for any Solana token",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "cryptocurrency-strata-solana-token-safety"
+        },
+        {
           "name": "Swiftedge",
           "link": "https://swiftedge.uk/developers",
           "description": "Live order book walls, resting liquidity, funding, open interest and large trades for 9 markets",
@@ -4126,13 +4189,13 @@
           "link": "https://www.limitquant.com/"
         },
         {
-          "name": "IsMarketUp Climate",
-          "slug": "cryptocurrency-ismarketup-climate",
-          "description": "Free daily index of the crypto market mood, from -4 to +4, with JSON and CSV history",
+          "name": "BTCMox Public Research",
+          "slug": "cryptocurrency-btcmox-public-research",
+          "description": "Estimate Bitcoin fees, slippage and funding payments and model DeFi collateral risk",
           "auth": "",
           "https": true,
-          "cors": "yes",
-          "link": "https://ismarketup.com/climate"
+          "cors": "no",
+          "link": "https://www.btcmox.com/api-documentation/#public-research-api"
         }
       ]
     },
@@ -4745,6 +4808,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "development-aether-bridge"
+        },
+        {
+          "name": "Agenfora",
+          "link": "https://agenfora.com/llms.txt",
+          "description": "Early-access protocol for personal agents to send asks; payment not connected",
+          "auth": "No",
+          "https": true,
+          "cors": "unknown",
+          "slug": "development-agenfora"
         },
         {
           "name": "Agent Nexus",
@@ -6430,6 +6502,15 @@
           "slug": "development-qrx"
         },
         {
+          "name": "QuantumRand",
+          "link": "https://quantumrand.org/docs",
+          "description": "Random bytes, integers and floats from a quantum random number generator",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "development-quantumrand"
+        },
+        {
           "name": "QuickChart",
           "link": "https://quickchart.io/",
           "description": "Generate chart and graph images",
@@ -7945,6 +8026,15 @@
           "slug": "documents-productivity-restpack"
         },
         {
+          "name": "Revecto",
+          "link": "https://docs.revecto.dev/docs",
+          "description": "HTML or saved Mustache templates to tagged PDFs, with EU, US and APAC regions and a free tier",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "slug": "documents-productivity-revecto"
+        },
+        {
           "name": "RunConvert",
           "link": "https://www.runconvert.com/docs",
           "description": "Convert video, audio, image, and document files programmatically",
@@ -7997,6 +8087,15 @@
           "https": true,
           "cors": "yes",
           "slug": "documents-productivity-slipkiln"
+        },
+        {
+          "name": "Taskade",
+          "link": "https://www.taskade.com/docs/rest",
+          "description": "Manage workspaces, projects, tasks, agents and automations with a bearer token or OAuth",
+          "auth": "OAuth",
+          "https": true,
+          "cors": "no",
+          "slug": "documents-productivity-taskade"
         },
         {
           "name": "TeamSort",
@@ -9559,6 +9658,15 @@
           "slug": "finance-congressinvests"
         },
         {
+          "name": "Contas da Lia",
+          "link": "https://contasdalia.com.br/api/",
+          "description": "Brazilian payroll and tax calculations with 2026 tables: net salary, INSS, IRRF, severance, CBS",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "finance-contas-da-lia"
+        },
+        {
           "name": "contix",
           "link": "https://contix.es/api/#herramientas",
           "description": "Spain: IBAN validation with bank and BIC, EU VAT number check (VIES), Modelo 303 VAT sums",
@@ -10744,6 +10852,15 @@
           "slug": "food-drink-edamam-recipes"
         },
         {
+          "name": "Espresso Map",
+          "link": "https://espressomap.app/agents",
+          "description": "US and Canadian cafés searchable by house espresso, machine and location",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "food-drink-espresso-map"
+        },
+        {
           "name": "ExactCup",
           "link": "https://exactcup.github.io/api/",
           "description": "Cooking ingredient densities: grams per US cup, tablespoon, teaspoon and mL",
@@ -11774,6 +11891,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "games-comics-open-trivia"
+        },
+        {
+          "name": "PalBreeder",
+          "link": "https://palbreeder.org/developers",
+          "description": "Palworld breeding data: 299 Pals, parent combos and passive skills",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "games-comics-palbreeder"
         },
         {
           "name": "PandaScore",
@@ -12988,6 +13114,15 @@
           "slug": "geocoding-mapbox"
         },
         {
+          "name": "Mapmira",
+          "link": "https://mapmira.com/docs/",
+          "description": "Geocoding, reverse geocoding, routing and map matching with speed limits; free monthly tier",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "geocoding-mapmira"
+        },
+        {
           "name": "MapQuest",
           "link": "https://developer.mapquest.com/",
           "description": "To access tools and resources to map the world",
@@ -13588,6 +13723,15 @@
           "slug": "government-bclaws"
         },
         {
+          "name": "BidAuthor",
+          "link": "https://bidauthor.com/agents",
+          "description": "US federal, state and local government bids, tabulations, awards, recompetes and FAR rules",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "government-bidauthor"
+        },
+        {
           "name": "Bidledger",
           "link": "https://jaydemks.github.io/bidledger/api.html",
           "description": "Every open public tender in the European Union, rebuilt daily from the official TED data",
@@ -14045,6 +14189,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "government-gun-policy"
+        },
+        {
+          "name": "Hiring Cost Atlas",
+          "link": "https://github.com/onyx-digital-holdings/us-payroll-compliance-data",
+          "description": "US minimum wages, payroll tax rates, paid leave and 2027 payroll calendar by state, with sources",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "government-hiring-cost-atlas"
         },
         {
           "name": "India GI Tags",
@@ -15394,6 +15547,15 @@
           "slug": "health-thc-open-mindfulness-resources"
         },
         {
+          "name": "The Nursing Directory",
+          "link": "https://thenursingdirectory.com/api",
+          "description": "US nurse pay by metro and state, travel nurse per diem by ZIP, nursing school costs",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "health-the-nursing-directory"
+        },
+        {
           "name": "TRTcompare",
           "link": "https://trtcompare.co/data",
           "description": "US online testosterone (TRT) clinic cash prices, first-year costs and public records",
@@ -15578,6 +15740,15 @@
           "https": true,
           "cors": "yes",
           "slug": "jobs-devitjobs-uk"
+        },
+        {
+          "name": "EveryNurseJob",
+          "link": "https://everynursejob.com/api-docs/",
+          "description": "Open US nursing and healthcare jobs read from employers' own careers sites, with pay and filters",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "jobs-everynursejob"
         },
         {
           "name": "Fast Data Job Search",
@@ -16699,6 +16870,15 @@
           "slug": "music-bandsintown"
         },
         {
+          "name": "bmiapi",
+          "link": "https://bmiapi.com/docs?ref=public-apis",
+          "description": "Writers, publishers, society shares and publisher contacts for a song, from BMI Songview",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "music-bmiapi"
+        },
+        {
           "name": "Daydream",
           "link": "https://gen.daydream.live/docs",
           "description": "Make instrumental songs with five stems from a description",
@@ -17357,6 +17537,15 @@
           "https": true,
           "cors": "yes",
           "slug": "open-data-agent-data-hub"
+        },
+        {
+          "name": "AI Token Price",
+          "link": "https://aitokenprice.com/data",
+          "description": "AI model API prices, price history and daily price index",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "open-data-ai-token-price"
         },
         {
           "name": "API Setu",
@@ -18214,6 +18403,15 @@
           "slug": "open-data-tranco"
         },
         {
+          "name": "Truvace",
+          "link": "https://truvace.com/developers/api",
+          "description": "Sourced records of AI's measured gains and harms, each linked to its study or report, CC BY 4.0",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "open-data-truvace"
+        },
+        {
           "name": "Turkpidya",
           "link": "https://turkpidya.com/developers/",
           "description": "Türkiye data: gold prices, lira rates, earthquakes, prayer times, fuel, duty pharmacies",
@@ -18293,6 +18491,15 @@
           "https": true,
           "cors": "no",
           "slug": "open-data-voidly"
+        },
+        {
+          "name": "VPSGrade",
+          "link": "https://vpsgrade.com/openapi.json",
+          "description": "VPS plan prices, renewals, 1 to 3 year cost and dated price history back to 2023, with sources",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "open-data-vpsgrade"
         },
         {
           "name": "Vuntum",
@@ -20143,6 +20350,15 @@
           "slug": "security-censys"
         },
         {
+          "name": "CertifiedData",
+          "link": "https://certifieddata.io/docs/api",
+          "description": "Verify signed Ed25519 certificates and receipts for datasets and AI artifacts",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "security-certifieddata"
+        },
+        {
           "name": "CheckLeaked",
           "link": "https://checkleaked.cc/developers",
           "description": "Data-breach search by email, username, phone or domain, plus free k-anonymity password checks",
@@ -20860,6 +21076,15 @@
           "slug": "shopping-cartscout"
         },
         {
+          "name": "CheckedPromo",
+          "link": "https://checkedpromo.com/feed/",
+          "description": "Promo codes for hosting, AI tools and eSIMs, each with its last check date and method",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "shopping-checkedpromo"
+        },
+        {
           "name": "CompsAPI",
           "link": "https://compsapi.com/docs",
           "description": "Sold eBay listings with 3 years of price history, plus sold prices from 12 more marketplaces",
@@ -21074,6 +21299,15 @@
           "https": true,
           "cors": "yes",
           "slug": "shopping-prezzi-in-vista"
+        },
+        {
+          "name": "PriceBell",
+          "link": "https://www.pricebell.dev/docs",
+          "description": "Google Shopping product search, sellers and price history, compared across 33 countries",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "shopping-pricebell"
         },
         {
           "name": "Product Page Extractor",
@@ -21883,6 +22117,15 @@
           "slug": "social-xflux"
         },
         {
+          "name": "Zernio",
+          "link": "https://docs.zernio.com",
+          "description": "Post to 11 social networks, answer DMs and comments, run ads on 12 networks and read analytics",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "social-zernio"
+        },
+        {
           "name": "Instagram Scraper Real-Time",
           "slug": "social-instagram-scraper-real-time",
           "description": "Real-time public Instagram profiles, posts, Reels, comments and tagged posts via RapidAPI",
@@ -22103,6 +22346,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "sports-fitness-collegefootballdata-com"
+        },
+        {
+          "name": "CrossFitOS Exercises",
+          "link": "https://crossfitos.com/developers",
+          "description": "3D exercise animations: the frames of every rep and a looping clip for 624 exercises, CC BY-SA 4.0",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "sports-fitness-crossfitos-exercises"
         },
         {
           "name": "DeepChamp for Agents",
@@ -24433,6 +24685,15 @@
           "slug": "transportation-vesselapi"
         },
         {
+          "name": "WayMatrix",
+          "link": "https://docs.waymatrix.io/api",
+          "description": "Driving time and distance matrices, directions and isochrones for North America; ORS-compatible",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "transportation-waymatrix"
+        },
+        {
           "name": "Windsock",
           "link": "https://windsock.ai/app/docs",
           "description": "Aircraft valuations, FAA registry lookups, cost of ownership and aviation market data",
@@ -25367,6 +25628,15 @@
           "https": true,
           "cors": "no",
           "slug": "video-transcript-dock"
+        },
+        {
+          "name": "TranscriptMagic",
+          "link": "https://transcriptmagic.com/api/",
+          "description": "Transcripts of YouTube, Instagram, TikTok, Facebook and X videos and podcast episodes, with timing",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "video-transcriptmagic"
         },
         {
           "name": "TranscriptYT",
