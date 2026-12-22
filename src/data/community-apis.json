@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-21T14:10:14.715Z"
+    "lastUpdated": "2026-12-22T01:27:23.700Z"
   },
   "add": [
     {
@@ -1170,6 +1170,16 @@
       "https": true,
       "cors": "yes",
       "source_issue": 216
+    },
+    {
+      "name": "HARD Agent Check",
+      "link": "https://api.hard.fyi/openapi.json",
+      "description": "Check a company's Personal Agent Protocol card for lookalike domains and other risks",
+      "category": "Security",
+      "auth": "",
+      "https": true,
+      "cors": "no",
+      "source_issue": 217
     }
   ],
   "remove": [],

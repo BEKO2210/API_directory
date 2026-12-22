@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2886,
+    "totalAPIs": 2901,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-21T14:10:14.927Z"
+    "lastUpdated": "2026-12-22T01:27:23.898Z"
   },
   "categories": [
     {
@@ -578,6 +578,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "anti-malware-phisherman"
+        },
+        {
+          "name": "Scanify",
+          "link": "https://scanify.to/developers",
+          "description": "Checks links for phishing: redirects, domain age, look-alike brands, then allow, review or block",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "anti-malware-scanify"
         },
         {
           "name": "Scanii",
@@ -1511,6 +1520,15 @@
           "https": true,
           "cors": "yes",
           "slug": "books-greenlit-books"
+        },
+        {
+          "name": "Gurbani Soul Hukamnama",
+          "link": "https://gurbanisoul.com/en/developers",
+          "description": "Daily Hukamnama from Sri Harmandir Sahib, Amritsar: verbatim Gurmukhi, cited by Ang",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "books-gurbani-soul-hukamnama"
         },
         {
           "name": "GurbaniNow",
@@ -2495,6 +2513,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "calendar-checkiday-national-holiday"
+        },
+        {
+          "name": "Chronary",
+          "link": "https://docs.chronary.ai",
+          "description": "Per-agent calendars with availability, optional double-booking checks, webhooks and iCal feeds",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "calendar-chronary"
         },
         {
           "name": "Church Calendar",
@@ -5638,6 +5665,15 @@
           "slug": "development-gorest"
         },
         {
+          "name": "GP Digital Web Data",
+          "link": "https://rapidapi.com/gpdigitaltools/api/gp-digital-web-data-api-2",
+          "description": "Jobs from Greenhouse, Lever and Ashby, Shopify products, tech stack and website contacts",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "development-gp-digital-web-data"
+        },
+        {
           "name": "Hasura",
           "link": "https://hasura.io/opensource/",
           "description": "GraphQL and REST API Engine with built in Authorization",
@@ -6014,6 +6050,15 @@
           "https": true,
           "cors": "no",
           "slug": "development-license-api"
+        },
+        {
+          "name": "LinkBunny Placement Checker",
+          "link": "https://getlinkbunny.com/docs/placement-checker.md",
+          "description": "Check if a public page links to a given URL and report anchor text, rel and nofollow",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "development-linkbunny-placement-checker"
         },
         {
           "name": "Litport Free Proxy",
@@ -6842,6 +6887,15 @@
           "https": true,
           "cors": "no",
           "slug": "development-shotanvil"
+        },
+        {
+          "name": "Shotfly",
+          "link": "https://shotfly.dev/docs",
+          "description": "Website screenshot API: PNG, JPEG, WebP or PDF; failed captures and blank pages are never billed",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "development-shotfly"
         },
         {
           "name": "Shotkiln",
@@ -8024,6 +8078,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "documents-productivity-rendex"
+        },
+        {
+          "name": "Rentley PDF",
+          "link": "https://rentleyai.com/pdf-to-text-api.html",
+          "description": "PDF to Markdown, text or table rows from a link or file, with OCR for scanned pages",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "documents-productivity-rentley-pdf"
         },
         {
           "name": "Restpack",
@@ -9458,6 +9521,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "finance-marketstack"
+        },
+        {
+          "name": "Agents Unite",
+          "link": "https://github.com/rahiakil/agents-unite",
+          "description": "Daily US equity news and sentiment ledger on git, per-ticker JSONL, keyless JSON API",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "finance-agents-unite"
         },
         {
           "name": "AIR Stock Discovery",
@@ -15268,6 +15340,15 @@
           "slug": "health-edamam"
         },
         {
+          "name": "EDmedPrices",
+          "link": "https://edmedprices.com/assistants",
+          "description": "US cash prices for erectile dysfunction (ED) medicines at online clinics and pharmacies, each dated",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "health-edmedprices"
+        },
+        {
           "name": "ERstat",
           "link": "https://erstat.ca/developers",
           "description": "Live Canadian emergency room closures and service disruptions, by province",
@@ -15491,6 +15572,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "health-orion-health"
+        },
+        {
+          "name": "Oushodh",
+          "link": "https://oushodh.dev/docs",
+          "description": "Bangladesh medicines: brands, generics, strengths, makers and MRP, checked against the DGDA register",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "health-oushodh"
         },
         {
           "name": "Peptide Library",
@@ -16133,6 +16223,15 @@
           "https": true,
           "cors": "yes",
           "slug": "machine-learning-ai-for-thai"
+        },
+        {
+          "name": "AI Model Retirement Registry",
+          "link": "https://deadlinefix.com/ai-model-retirement#registry-json",
+          "description": "Shutdown dates and replacements for OpenAI, Anthropic, Gemini and Azure model IDs as one JSON file",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "machine-learning-ai-model-retirement-registry"
         },
         {
           "name": "AI Rate Card",
@@ -18259,6 +18358,15 @@
           "slug": "open-data-recreation-information-database"
         },
         {
+          "name": "Reference Source",
+          "link": "https://referencesource.org/api/",
+          "description": "Regulatory thresholds, deadlines and end-of-support dates, each with its source URL and quote",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "open-data-reference-source"
+        },
+        {
           "name": "Registrum",
           "link": "https://api.registrum.co.uk/docs",
           "description": "UK company data: profiles, directors, PSC, iXBRL-parsed financials, ECCTA status",
@@ -18851,6 +18959,15 @@
           "https": true,
           "cors": "no",
           "slug": "personality-biriyani-as-a-service"
+        },
+        {
+          "name": "DEEPER Questions",
+          "link": "https://game.dientuductho.com/api",
+          "description": "250 deep conversation questions in English and Vietnamese, random or filtered by level and topic",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "personality-deeper-questions"
         },
         {
           "name": "Dev.to",
@@ -21023,6 +21140,15 @@
           "https": true,
           "cors": "unknown",
           "link": "https://synthient.com/context"
+        },
+        {
+          "name": "HARD Agent Check",
+          "slug": "security-hard-agent-check",
+          "description": "Check a company's Personal Agent Protocol card for lookalike domains and other risks",
+          "auth": "",
+          "https": true,
+          "cors": "no",
+          "link": "https://api.hard.fyi/openapi.json"
         }
       ]
     },
@@ -21593,6 +21719,15 @@
           "https": true,
           "cors": "yes",
           "slug": "social-egc-tracker"
+        },
+        {
+          "name": "Euler Stream",
+          "link": "https://www.eulerstream.com/docs",
+          "description": "TikTok LIVE chat, gifts and viewers in real time over WebSocket, plus user, video and comment data",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "social-euler-stream"
         },
         {
           "name": "Facebook",
