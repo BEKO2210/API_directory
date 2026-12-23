@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2901,
+    "totalAPIs": 2902,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-23T02:19:00.380Z"
+    "lastUpdated": "2026-12-23T08:33:51.273Z"
   },
   "categories": [
     {
@@ -4793,6 +4793,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://pactman.org/nonprofitcheckplus-api/docs"
+        },
+        {
+          "name": "NeoMundi Evidence Verification",
+          "slug": "data-validation-neomundi-evidence-verification",
+          "description": "Check the signature and integrity of a stored AI measurement by request ID",
+          "auth": "",
+          "https": true,
+          "cors": "unknown",
+          "link": "https://neomundi.io/verified-ai-evidence/"
         }
       ]
     },
