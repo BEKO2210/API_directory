@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2902,
+    "totalAPIs": 2903,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-23T09:21:40.870Z"
+    "lastUpdated": "2026-12-23T11:26:42.378Z"
   },
   "categories": [
     {
@@ -23717,6 +23717,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "text-analysis-watson-natural-language-understanding"
+        },
+        {
+          "name": "Tafqeet",
+          "slug": "text-analysis-tafqeet",
+          "description": "Converts numbers and money amounts to Arabic and English words, 20 currencies, no key",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://ahmed-abdelhamed.com/en/tools/tafqeet-api/"
         }
       ]
     },

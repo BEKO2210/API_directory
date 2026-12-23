@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-23T08:33:51.048Z"
+    "lastUpdated": "2026-12-23T11:26:42.220Z"
   },
   "add": [
     {
@@ -1190,6 +1190,16 @@
       "https": true,
       "cors": "unknown",
       "source_issue": 219
+    },
+    {
+      "name": "Tafqeet",
+      "link": "https://ahmed-abdelhamed.com/en/tools/tafqeet-api/",
+      "description": "Converts numbers and money amounts to Arabic and English words, 20 currencies, no key",
+      "category": "Text Analysis",
+      "auth": "",
+      "https": true,
+      "cors": "yes",
+      "source_issue": 220
     }
   ],
   "remove": [],
