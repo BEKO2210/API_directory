@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2903,
+    "totalAPIs": 2904,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-23T11:26:42.378Z"
+    "lastUpdated": "2026-12-24T09:31:52.340Z"
   },
   "categories": [
     {
@@ -16199,6 +16199,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "jobs-ziprecruiter"
+        },
+        {
+          "name": "Jobpup",
+          "slug": "jobs-jobpup",
+          "description": "Search open remote jobs by profession, with pay when listed and who can apply",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://jobpup.com/agents"
         }
       ]
     },
