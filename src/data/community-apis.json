@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-24T09:31:52.067Z"
+    "lastUpdated": "2026-12-24T12:57:23.944Z"
   },
   "add": [
     {
@@ -1210,6 +1210,16 @@
       "https": true,
       "cors": "yes",
       "source_issue": 222
+    },
+    {
+      "name": "Autentify Verify",
+      "link": "https://autentify.io/docs/",
+      "description": "Email verification: deliverable, undeliverable, risky or unknown, with the reason",
+      "category": "Email",
+      "auth": "apiKey",
+      "https": true,
+      "cors": "no",
+      "source_issue": 223
     }
   ],
   "remove": [],

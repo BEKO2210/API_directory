@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2904,
+    "totalAPIs": 2905,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-24T09:38:29.449Z"
+    "lastUpdated": "2026-12-24T12:57:24.206Z"
   },
   "categories": [
     {
@@ -8894,6 +8894,15 @@
           "https": true,
           "cors": "no",
           "link": "https://bouncenot.com/email-validation-api"
+        },
+        {
+          "name": "Autentify Verify",
+          "slug": "email-autentify-verify",
+          "description": "Email verification: deliverable, undeliverable, risky or unknown, with the reason",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "link": "https://autentify.io/docs/"
         }
       ]
     },
