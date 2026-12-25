@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2907,
+    "totalAPIs": 2908,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-25T09:02:01.916Z"
+    "lastUpdated": "2026-12-25T09:38:24.290Z"
   },
   "categories": [
     {
@@ -7391,6 +7391,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://gimmeproxy.com/docs"
+        },
+        {
+          "name": "Keenable",
+          "slug": "development-keenable",
+          "description": "Web search and page fetch for AI agents, with results as JSON and pages as Markdown",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "link": "https://docs.keenable.ai"
         }
       ]
     },

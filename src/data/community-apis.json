@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-25T09:02:01.588Z"
+    "lastUpdated": "2026-12-25T09:38:24.140Z"
   },
   "add": [
     {
@@ -1240,6 +1240,16 @@
       "https": true,
       "cors": "yes",
       "source_issue": 225
+    },
+    {
+      "name": "Keenable",
+      "link": "https://docs.keenable.ai",
+      "description": "Web search and page fetch for AI agents, with results as JSON and pages as Markdown",
+      "category": "Development",
+      "auth": "apiKey",
+      "https": true,
+      "cors": "yes",
+      "source_issue": 226
     }
   ],
   "remove": [],
