@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-25T06:03:12.500Z"
+    "lastUpdated": "2026-12-25T09:02:01.588Z"
   },
   "add": [
     {
@@ -1230,6 +1230,16 @@
       "https": true,
       "cors": "unknown",
       "source_issue": 224
+    },
+    {
+      "name": "码愿 WishToApp — Public Model Pricing",
+      "link": "https://sub2api.wishtoapp.com/model-plaza",
+      "description": "Public JSON catalog of model IDs, pricing units and group multipliers. Inference is separate.",
+      "category": "Open Data",
+      "auth": "",
+      "https": true,
+      "cors": "yes",
+      "source_issue": 225
     }
   ],
   "remove": [],

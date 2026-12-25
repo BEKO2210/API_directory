@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2906,
+    "totalAPIs": 2907,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-25T06:03:12.911Z"
+    "lastUpdated": "2026-12-25T09:02:01.916Z"
   },
   "categories": [
     {
@@ -18788,6 +18788,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://humanswanted.io/pay/data"
+        },
+        {
+          "name": "码愿 WishToApp — Public Model Pricing",
+          "slug": "open-data-wishtoapp-public-model-pricing",
+          "description": "Public JSON catalog of model IDs, pricing units and group multipliers. Inference is separate.",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://sub2api.wishtoapp.com/model-plaza"
         }
       ]
     },
