@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-24T12:57:23.944Z"
+    "lastUpdated": "2026-12-25T06:03:12.500Z"
   },
   "add": [
     {
@@ -1220,6 +1220,16 @@
       "https": true,
       "cors": "no",
       "source_issue": 223
+    },
+    {
+      "name": "DeedArc Public API",
+      "link": "https://deedarc.com/rest-api/",
+      "description": "Free UK bridging finance API for indicative quotes and scenarios",
+      "category": "Finance",
+      "auth": "",
+      "https": true,
+      "cors": "unknown",
+      "source_issue": 224
     }
   ],
   "remove": [],

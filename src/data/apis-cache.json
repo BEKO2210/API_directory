@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2905,
+    "totalAPIs": 2906,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-24T12:57:24.206Z"
+    "lastUpdated": "2026-12-25T06:03:12.911Z"
   },
   "categories": [
     {
@@ -10853,6 +10853,15 @@
           "https": true,
           "cors": "unknown",
           "link": "https://markets.precisionalgorithms.com/developers/api"
+        },
+        {
+          "name": "DeedArc Public API",
+          "slug": "finance-deedarc-public-api",
+          "description": "Free UK bridging finance API for indicative quotes and scenarios",
+          "auth": "",
+          "https": true,
+          "cors": "unknown",
+          "link": "https://deedarc.com/rest-api/"
         }
       ]
     },
