@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-25T09:38:24.140Z"
+    "lastUpdated": "2026-12-25T18:43:09.651Z"
   },
   "add": [
     {
@@ -1250,6 +1250,16 @@
       "https": true,
       "cors": "yes",
       "source_issue": 226
+    },
+    {
+      "name": "Biking Network",
+      "link": "https://biking.network/mcp/",
+      "description": "Bike specs and geometry, cycling race calendar and route planning as JSON",
+      "category": "Sports & Fitness",
+      "auth": "",
+      "https": true,
+      "cors": "yes",
+      "source_issue": 227
     }
   ],
   "remove": [],

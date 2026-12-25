@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2908,
+    "totalAPIs": 2909,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-25T09:41:08.310Z"
+    "lastUpdated": "2026-12-25T18:43:09.970Z"
   },
   "categories": [
     {
@@ -23183,6 +23183,15 @@
           "https": true,
           "cors": "no",
           "link": "https://nflmeta.org/api-docs"
+        },
+        {
+          "name": "Biking Network",
+          "slug": "sports-fitness-biking-network",
+          "description": "Bike specs and geometry, cycling race calendar and route planning as JSON",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://biking.network/mcp/"
         }
       ]
     },
