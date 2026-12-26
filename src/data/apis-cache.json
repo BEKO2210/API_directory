@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2909,
+    "totalAPIs": 2931,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-25T18:43:09.970Z"
+    "lastUpdated": "2026-12-26T00:38:44.936Z"
   },
   "categories": [
     {
@@ -161,6 +161,15 @@
           "https": true,
           "cors": "yes",
           "slug": "animals-pet-import-guide"
+        },
+        {
+          "name": "Petlium",
+          "link": "https://petlium.dev/docs/api",
+          "description": "Animal species, breeds, coat colors and scientific names in multiple languages",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "animals-petlium"
         },
         {
           "name": "PlaceBear",
@@ -1933,6 +1942,15 @@
           "slug": "business-funding-signals"
         },
         {
+          "name": "Gainflow",
+          "link": "https://docs.gainflow.ai/guides/company-logo-api",
+          "description": "Company logos by domain with a publishable token and a configurable fallback",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "business-gainflow"
+        },
+        {
           "name": "GlobalEntity",
           "link": "https://www.globalentityapi.com/docs",
           "description": "Official company data from 56 European business registers as normalized JSON",
@@ -3172,6 +3190,15 @@
           "slug": "cryptocurrency-bitcoin-halving"
         },
         {
+          "name": "Bitcoin Holding Difficulty",
+          "link": "https://hollandparkcap.com/holding-difficulty-index",
+          "description": "Live 0-100 score of how hard it is to hold bitcoin, from 22 on-chain and market factors",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "cryptocurrency-bitcoin-holding-difficulty"
+        },
+        {
           "name": "BitcoinYield",
           "link": "https://bitcoinyield.co/docs",
           "description": "Live yields on BTC, ETH and stablecoins across DeFi and CeFi, with an A-D risk grade per offer",
@@ -3215,6 +3242,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "cryptocurrency-bitmex"
+        },
+        {
+          "name": "Bitpont Public Market Data",
+          "link": "https://www.bitpont.com/developers/free-access/",
+          "description": "DeFi lending reserves, yield maturities and perpetual markets across blockchains",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "cryptocurrency-bitpont-public-market-data"
         },
         {
           "name": "Bittrex",
@@ -3323,6 +3359,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "cryptocurrency-bybit"
+        },
+        {
+          "name": "CapTicker",
+          "link": "https://capticker.com/developers",
+          "description": "Crypto prices from 13 exchanges, why coins moved, whale positions, liquidation levels, ETF flows",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "cryptocurrency-capticker"
         },
         {
           "name": "ChainK9",
@@ -4027,6 +4072,15 @@
           "slug": "cryptocurrency-slay-money"
         },
         {
+          "name": "SleuthXBT",
+          "link": "https://sleuthxbt.com/docs",
+          "description": "Onchain answers in plain English: token safety, wallet funding trails, Hyperliquid positions",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "cryptocurrency-sleuthxbt"
+        },
+        {
           "name": "SoChain",
           "link": "https://sochain.com/docs",
           "description": "Bitcoin, Litecoin, Dogecoin and Zcash addresses, transactions, blocks and fees",
@@ -4106,6 +4160,15 @@
           "https": true,
           "cors": "yes",
           "slug": "cryptocurrency-the-river"
+        },
+        {
+          "name": "TraderMarketCap",
+          "link": "https://tradermarketcap.com/api",
+          "description": "Prices, market caps and volume for 600+ coins, each market with its public source URL",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "cryptocurrency-tradermarketcap"
         },
         {
           "name": "TronEnergyFrog",
@@ -4205,15 +4268,6 @@
           "https": true,
           "cors": "unknown",
           "slug": "cryptocurrency-zmok"
-        },
-        {
-          "name": "Bitpont Public Market Data",
-          "slug": "cryptocurrency-bitpont-public-market-data",
-          "description": "Free keyless DeFi market discovery, supported market data and unsigned workflow drafts",
-          "auth": "",
-          "https": true,
-          "cors": "yes",
-          "link": "https://www.bitpont.com/developers/free-access/"
         },
         {
           "name": "LimitQuant",
@@ -4580,6 +4634,15 @@
           "https": true,
           "cors": "unknown",
           "link": "https://tradenaira.com/rates-api/"
+        },
+        {
+          "name": "LiraScope",
+          "slug": "currency-exchange-lirascope",
+          "description": "Syrian pound official and parallel market exchange rates, with gold, silver and crypto prices",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "link": "https://lirascope.syria-cloud.sy/en/api-docs"
         }
       ]
     },
@@ -5150,6 +5213,15 @@
           "https": true,
           "cors": "yes",
           "slug": "development-chartbytes"
+        },
+        {
+          "name": "Chartsly",
+          "link": "https://chartsly.com/docs",
+          "description": "Chart images and embeds from data, and images from templates with named layers",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "development-chartsly"
         },
         {
           "name": "Ciprand",
@@ -8527,6 +8599,15 @@
           "slug": "email-email-verifier"
         },
         {
+          "name": "Emailit",
+          "link": "https://emailit.com/docs/api-reference/",
+          "description": "EU-hosted transactional email API, inbound email, webhooks and DMARC (3,000 free/mo)",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "slug": "email-emailit"
+        },
+        {
           "name": "EVA",
           "link": "https://eva.pingutil.com/",
           "description": "Validate email addresses",
@@ -10468,6 +10549,15 @@
           "slug": "finance-seiche"
         },
         {
+          "name": "Sheru Wealth",
+          "link": "https://www.sheruwealth.com/api-docs",
+          "description": "Fundamentals, ratios, shareholding and filings for 2,650 NSE (India) companies as free JSON",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "finance-sheru-wealth"
+        },
+        {
           "name": "SLDX",
           "link": "https://api.sldx.com.br/docs/",
           "description": "Brazilian B3 stock quotes, dividends, fundamentals, FIIs, investment funds and exchange rates",
@@ -10895,6 +10985,15 @@
           "https": true,
           "cors": "yes",
           "slug": "food-drink-calorieninjas"
+        },
+        {
+          "name": "Cannonball",
+          "link": "https://cannonballdata.com/docs",
+          "description": "Daily prices and history at 15 Australian and New Zealand supermarket, liquor and hardware chains",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "food-drink-cannonball"
         },
         {
           "name": "Chomp",
@@ -12233,6 +12332,15 @@
           "https": true,
           "cors": "yes",
           "slug": "games-comics-serverroam"
+        },
+        {
+          "name": "SlotAudit",
+          "link": "https://slotaudit.com/data",
+          "description": "Slot RTP as studios state it, counted demo rounds, and the RTP licensed casinos state",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "games-comics-slotaudit"
         },
         {
           "name": "Social Casino Index",
@@ -14396,6 +14504,15 @@
           "https": true,
           "cors": "yes",
           "slug": "government-kurtaxe"
+        },
+        {
+          "name": "Label Clerk",
+          "link": "https://labelclerk.com/docs/",
+          "description": "18 public U.S. FDA food ingredient and food-contact inventories with parsed GRAS response letters",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "government-label-clerk"
         },
         {
           "name": "LocalGov.jp",
@@ -18232,6 +18349,15 @@
           "slug": "open-data-nomadswipe-city-places"
         },
         {
+          "name": "North Korea Hub",
+          "link": "https://northkoreahub.com/data/api/",
+          "description": "North Korea access rules by nationality, checked against official sources",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "open-data-north-korea-hub"
+        },
+        {
           "name": "Onyx Bazaar",
           "link": "https://onyx-actions.onrender.com/bazaar",
           "description": "Free public leaderboard of x402 paid HTTP services indexed from Coinbase CDP discovery API",
@@ -18302,6 +18428,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "open-data-pan-africa-data"
+        },
+        {
+          "name": "ParcelPermit",
+          "link": "https://parcelpermit.com/docs",
+          "description": "Public US municipal building permit lookups and filing histories across 20 major metros",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "open-data-parcelpermit"
         },
         {
           "name": "PayCrunch",
@@ -19883,6 +20018,15 @@
           "https": true,
           "cors": "yes",
           "slug": "science-math-astroletra"
+        },
+        {
+          "name": "AuroraOval",
+          "link": "https://auroraoval.com/docs",
+          "description": "Live NOAA SWPC solar wind, Kp index and aurora cloud-cover forecasts for 500+ viewing hubs",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "science-math-auroraoval"
         },
         {
           "name": "Botlero",
@@ -22609,6 +22753,15 @@
           "slug": "sports-fitness-fastballapi"
         },
         {
+          "name": "Fine Print NBA",
+          "link": "https://fineprintanalytics.com/api",
+          "description": "NBA injury impact: who plays more when a player is out, stats without a teammate, projected minutes",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "sports-fitness-fine-print-nba"
+        },
+        {
           "name": "Fitbit",
           "link": "https://dev.fitbit.com/",
           "description": "Fitbit Information",
@@ -23281,6 +23434,15 @@
           "slug": "test-data-fakestoreapi"
         },
         {
+          "name": "FakeXLab",
+          "link": "https://fakexlab.com/fake-data-api/",
+          "description": "Fictional identity and address records for testing",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "test-data-fakexlab"
+        },
+        {
           "name": "flaky",
           "link": "https://flakyapi.dev",
           "description": "Fake REST API with chaos controls: force any status code, add latency, or a failure rate",
@@ -23708,6 +23870,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "text-analysis-libretranslate"
+        },
+        {
+          "name": "LocRank",
+          "link": "https://locrank.com/api/",
+          "description": "Check Chinese text for Mainland terms and simplified glyphs that read wrong in Taiwan",
+          "auth": "No",
+          "https": true,
+          "cors": "unknown",
+          "slug": "text-analysis-locrank"
         },
         {
           "name": "Sapling",
@@ -24251,6 +24422,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "transportation-izi"
+        },
+        {
+          "name": "Ktemia",
+          "link": "https://www.ktemia.com/docs/api/",
+          "description": "Flight, hotel and car rental prices from 100+ airlines and booking sites, with booking links",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "transportation-ktemia"
         },
         {
           "name": "Land Transport Authority DataMall, Singapore",
@@ -25486,6 +25666,15 @@
           "slug": "video-ffmpeg-micro"
         },
         {
+          "name": "filmstills",
+          "link": "https://filmstills.io/docs/api",
+          "description": "Search real film stills by description, image or line of dialogue, and get clips of the shots",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "video-filmstills"
+        },
+        {
           "name": "Final Space",
           "link": "https://finalspaceapi.com/docs/",
           "description": "Final Space API",
@@ -26093,6 +26282,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "weather-aviationweather"
+        },
+        {
+          "name": "BaroWatch",
+          "link": "https://barowatch.com/docs",
+          "description": "Barometric pressure-drop velocity forecasts (96-hour) for migraine risk and fishing outlooks",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "weather-barowatch"
         },
         {
           "name": "ColorfulClouds",

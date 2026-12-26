@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-25T18:43:09.651Z"
+    "lastUpdated": "2026-12-26T00:38:44.722Z"
   },
   "add": [
     {
@@ -1260,6 +1260,16 @@
       "https": true,
       "cors": "yes",
       "source_issue": 227
+    },
+    {
+      "name": "LiraScope",
+      "link": "https://lirascope.syria-cloud.sy/en/api-docs",
+      "description": "Syrian pound official and parallel market exchange rates, with gold, silver and crypto prices",
+      "category": "Currency Exchange",
+      "auth": "apiKey",
+      "https": true,
+      "cors": "no",
+      "source_issue": 228
     }
   ],
   "remove": [],
