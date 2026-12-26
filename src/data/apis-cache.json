@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2931,
+    "totalAPIs": 2932,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-26T09:14:58.685Z"
+    "lastUpdated": "2026-12-26T19:53:22.844Z"
   },
   "categories": [
     {
@@ -4286,6 +4286,15 @@
           "https": true,
           "cors": "no",
           "link": "https://www.btcmox.com/api-documentation/#public-research-api"
+        },
+        {
+          "name": "AceChange",
+          "slug": "cryptocurrency-acechange",
+          "description": "Anonymous crypto swaps, checkouts and invoices for apps and AI agents, over REST and MCP",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "link": "https://www.acechange.io/ai-agent-docs/"
         }
       ]
     },
