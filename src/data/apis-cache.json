@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2971,
+    "totalAPIs": 2972,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-27T19:10:53.019Z"
+    "lastUpdated": "2026-12-27T20:50:26.249Z"
   },
   "categories": [
     {
@@ -7598,6 +7598,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://docs.keenable.ai"
+        },
+        {
+          "name": "4Dev",
+          "slug": "development-4dev",
+          "description": "Convert and validate JSON, CSV, XML and YAML, merge, split or compress PDFs, plus dev tools",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "link": "https://4dev.net/api-docs"
         }
       ]
     },
