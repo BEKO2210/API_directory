@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2932,
+    "totalAPIs": 2966,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-26T19:53:22.844Z"
+    "lastUpdated": "2026-12-27T09:39:06.585Z"
   },
   "categories": [
     {
@@ -125,6 +125,15 @@
           "https": true,
           "cors": "yes",
           "slug": "animals-http-dog"
+        },
+        {
+          "name": "Iiinu Dog Breeds",
+          "link": "https://github.com/doocts/iiinu-dog-breeds-api/blob/main/docs/api.md",
+          "description": "Data on 1,000+ dog breeds in English and Japanese, via GraphQL",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "animals-iiinu-dog-breeds"
         },
         {
           "name": "IUCN",
@@ -1096,6 +1105,15 @@
           "slug": "authentication-authorization-signops"
         },
         {
+          "name": "Studid",
+          "link": "https://studid.io/docs",
+          "description": "Verify students and staff through their university login (SAML/eduGAIN), no account needed",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "authentication-authorization-studid"
+        },
+        {
           "name": "Stytch",
           "link": "https://stytch.com/",
           "description": "User infrastructure for modern applications",
@@ -1127,6 +1145,15 @@
           "https": true,
           "cors": "yes",
           "slug": "blockchain-bitquery"
+        },
+        {
+          "name": "Bitview",
+          "link": "https://bitview.space/api/",
+          "description": "Bitcoin on-chain metrics, blocks, mempool, fees and mining",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "blockchain-bitview"
         },
         {
           "name": "Blockscout",
@@ -1325,6 +1352,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "blockchain-watchdata"
+        },
+        {
+          "name": "ZecBlock",
+          "link": "https://zecblock.com/docs",
+          "description": "Zcash blocks, transactions, addresses, mempool and shielded pool balances",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "blockchain-zecblock"
         },
         {
           "name": "链小知区块链",
@@ -2618,8 +2654,8 @@
           "link": "https://www.hebcal.com/home/developer-apis",
           "description": "Convert between Gregorian and Hebrew, fetch Shabbat and Holiday times, etc",
           "auth": "No",
-          "https": false,
-          "cors": "unknown",
+          "https": true,
+          "cors": "yes",
           "slug": "calendar-hebrew-calendar"
         },
         {
@@ -2657,6 +2693,15 @@
           "https": true,
           "cors": "yes",
           "slug": "calendar-intellibook"
+        },
+        {
+          "name": "k7labs Date Maths",
+          "link": "https://k7labs.dev/dates/",
+          "description": "ISO week numbers, business days that skip public holidays, and holiday lists",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "calendar-k7labs-date-maths"
         },
         {
           "name": "Kalenderblick",
@@ -3334,6 +3379,15 @@
           "slug": "cryptocurrency-btcglobe"
         },
         {
+          "name": "BTCMox",
+          "link": "https://www.btcmox.com/api-documentation/#public-research-api",
+          "description": "Bitcoin fee estimates, order book slippage and perpetual funding calculations",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "cryptocurrency-btcmox"
+        },
+        {
           "name": "btcnode.uk",
           "link": "https://btcnode.uk",
           "description": "Bitcoin blockchain data, fees, mempool, SEC insider trades, Reddit sentiment. x402 micropayments for paid endpoints.",
@@ -3593,6 +3647,15 @@
           "https": true,
           "cors": "yes",
           "slug": "cryptocurrency-crypto-cycle-index"
+        },
+        {
+          "name": "Crypto Papi",
+          "link": "https://cryptopapi.dev/en/docs",
+          "description": "Crypto prices since 2011 in 170+ fiat currencies at central-bank rates, with OHLCV and conversion",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "cryptocurrency-crypto-papi"
         },
         {
           "name": "Crypto Vision",
@@ -4117,6 +4180,15 @@
           "slug": "cryptocurrency-sololuck"
         },
         {
+          "name": "SomeNano",
+          "link": "https://node.somenano.com",
+          "description": "Free public Nano (XNO) node RPC: account balances, history, blocks and network status",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "cryptocurrency-somenano"
+        },
+        {
           "name": "Strata Solana Token Safety",
           "link": "https://strataagent.pythonanywhere.com/tools/token-check",
           "description": "Mint and freeze authority, top-10 holder share and a 0-100 safety score for any Solana token",
@@ -4277,15 +4349,6 @@
           "https": true,
           "cors": "yes",
           "link": "https://www.limitquant.com/"
-        },
-        {
-          "name": "BTCMox Public Research",
-          "slug": "cryptocurrency-btcmox-public-research",
-          "description": "Estimate Bitcoin fees, slippage and funding payments and model DeFi collateral risk",
-          "auth": "",
-          "https": true,
-          "cors": "no",
-          "link": "https://www.btcmox.com/api-documentation/#public-research-api"
         },
         {
           "name": "AceChange",
@@ -5555,6 +5618,15 @@
           "https": true,
           "cors": "yes",
           "slug": "development-fair-draw"
+        },
+        {
+          "name": "Fileion",
+          "link": "https://developers.fileion.com/api",
+          "description": "Software versions, official download sources and SHA-256 hashes, plus free tools, Q&A and articles",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "development-fileion"
         },
         {
           "name": "Framejet",
@@ -7267,6 +7339,15 @@
           "slug": "development-tyk"
         },
         {
+          "name": "uaid",
+          "link": "https://ua.tn3w.dev/docs",
+          "description": "Browser, system, device or crawler from a user agent, and whether a crawler is genuine",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "development-uaid"
+        },
+        {
           "name": "unfurlr",
           "link": "https://unfurlr.onrender.com/docs",
           "description": "Link-preview metadata for any URL: title, Open Graph, Twitter tags, favicon, oEmbed",
@@ -7339,6 +7420,15 @@
           "slug": "development-wandbox"
         },
         {
+          "name": "Web checks",
+          "link": "https://webchecks.app/integrations/api",
+          "description": "Free website checks: AI visibility, security, accessibility, design and speed, with fix guides",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "development-web-checks"
+        },
+        {
           "name": "Web Metadata & Contact Extractor",
           "link": "https://rapidapi.com/josejuanjocoding/api/web-metadata-and-contact-extractor",
           "description": "Extract SEO metadata, contact emails, social links, and tech stack (<200ms)",
@@ -7391,6 +7481,15 @@
           "https": true,
           "cors": "yes",
           "slug": "development-whatsdownnow"
+        },
+        {
+          "name": "Wuqiongzhiwai llms.txt Validator",
+          "link": "https://gate.wuqiongzhiwai.com/llms-check",
+          "description": "Validate llms.txt drafts, detect soft-404 and missing files",
+          "auth": "No",
+          "https": true,
+          "cors": "unknown",
+          "slug": "development-wuqiongzhiwai-llms-txt-validator"
         },
         {
           "name": "XLSX Inspector",
@@ -8570,6 +8669,15 @@
           "https": true,
           "cors": "yes",
           "slug": "email-email-spam-tester"
+        },
+        {
+          "name": "EmailDomainCheck",
+          "link": "https://emaildomaincheck.com/email-api",
+          "description": "Disposable email domain check against four open blocklists, domain only",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "email-emaildomaincheck"
         },
         {
           "name": "EmailJS",
@@ -9901,6 +10009,15 @@
           "slug": "finance-dino-markets"
         },
         {
+          "name": "Divr",
+          "link": "https://api.divr.es/docs",
+          "description": "Dividends, dividend calendar and prices of listed companies in Spain, US, UK and the euro zone",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "finance-divr"
+        },
+        {
           "name": "Drillr",
           "link": "https://drillr.ai/docs/api",
           "description": "Fundamentals, filings, earnings, ownership and events for US, China and Japan equities",
@@ -10106,6 +10223,15 @@
           "https": true,
           "cors": "yes",
           "slug": "finance-fxnewsbias"
+        },
+        {
+          "name": "GoldPrice Earth",
+          "link": "https://goldprice.earth/api",
+          "description": "Live gold price in 199 countries with import duty, VAT and dealer premium",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "finance-goldprice-earth"
         },
         {
           "name": "Goldprice.dev",
@@ -10493,6 +10619,15 @@
           "https": true,
           "cors": "yes",
           "slug": "finance-portfolio-optimizer"
+        },
+        {
+          "name": "PSX Lens",
+          "link": "https://api.psxlens.com/docs",
+          "description": "Pakistan Stock Exchange quotes, dividends, financials and company announcements",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "finance-psx-lens"
         },
         {
           "name": "QuiVad",
@@ -13240,6 +13375,15 @@
           "slug": "geocoding-ipkit"
         },
         {
+          "name": "iplore",
+          "link": "https://ip.tn3w.dev/docs",
+          "description": "IP location, network, VPN, proxy, Tor and risk, plus domains, companies and reverse DNS",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "geocoding-iplore"
+        },
+        {
           "name": "IPSnapshot",
           "link": "https://ipsnapshot.com/ip-lookup-api",
           "description": "IP geolocation, ASN and ISP, plus VPN, datacenter and Tor detection for IPv4 and IPv6",
@@ -13481,6 +13625,15 @@
           "https": false,
           "cors": "unknown",
           "slug": "geocoding-openstreetmap"
+        },
+        {
+          "name": "OpenTopography Catalog",
+          "link": "https://portal.opentopography.org/apidocs/",
+          "description": "Find lidar point clouds and raster elevation datasets within a geographic bounding box",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "geocoding-opentopography-catalog"
         },
         {
           "name": "Pandlens",
@@ -14504,6 +14657,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "government-istanbul-i-bb-open-data"
+        },
+        {
+          "name": "Koubo Radar",
+          "link": "https://koubo-radar-ivory.vercel.app/agents/",
+          "description": "Japanese municipal public procurement notices (open sample, no key)",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "government-koubo-radar"
         },
         {
           "name": "Kurtaxe",
@@ -15835,6 +15997,15 @@
           "slug": "health-urgences-qu-bec"
         },
         {
+          "name": "VerifiedDose",
+          "link": "https://verifieddose.com/data/",
+          "description": "US GLP-1 telehealth prices, each with the date we read it on the provider's own page",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "health-verifieddose"
+        },
+        {
           "name": "WIMSTA Formula Registry",
           "link": "https://wimsta.com/registry/",
           "description": "Source-verified body-composition and energy formulas (BMI, body fat, BMR) as JSON",
@@ -15992,6 +16163,15 @@
           "https": true,
           "cors": "no",
           "slug": "jobs-dabloons"
+        },
+        {
+          "name": "DealMahal",
+          "link": "https://dealmahal.com/api",
+          "description": "Who is hiring and what jobs pay, from employers' own job boards; free MCP server",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "jobs-dealmahal"
         },
         {
           "name": "DevITjobs UK",
@@ -16376,6 +16556,15 @@
           "https": true,
           "cors": "no",
           "slug": "machine-learning-adapterspot"
+        },
+        {
+          "name": "Agnost AI",
+          "link": "https://docs.agnost.ai/developer-resources",
+          "description": "Capture AI agent conversations and traces, then query evals, datasets, experiments and tool errors",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "machine-learning-agnost-ai"
         },
         {
           "name": "AI Economics Tools",
@@ -16772,6 +16961,15 @@
           "https": true,
           "cors": "yes",
           "slug": "machine-learning-modelfax"
+        },
+        {
+          "name": "Moderator Labs",
+          "link": "https://moderatorlabs.com/docs",
+          "description": "Says if anyone in a real or AI-generated photo looks under 18, with an age per face; free tier",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "machine-learning-moderator-labs"
         },
         {
           "name": "NLP Cloud",
@@ -17962,6 +18160,15 @@
           "slug": "open-data-carto"
         },
         {
+          "name": "Cellect Data",
+          "link": "https://www.cellect.ai/data/api",
+          "description": "US municipal property tax rates, rents, building permits and zoning limits from public records",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "open-data-cellect-data"
+        },
+        {
           "name": "CityAlert",
           "link": "https://cityalert.live/developers",
           "description": "Live public-safety incidents: crime, fire, disaster, weather and news from 650+ official feeds",
@@ -18221,6 +18428,15 @@
           "https": true,
           "cors": "yes",
           "slug": "open-data-kvartiry-phuket"
+        },
+        {
+          "name": "La Grande Carte",
+          "link": "https://lagrandecarte.fr/api-doc",
+          "description": "French cadastral parcels and communes: property sales, energy ratings, natural risks, census data",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "open-data-la-grande-carte"
         },
         {
           "name": "LinkPreview",
@@ -19276,6 +19492,15 @@
           "slug": "personality-positivequotation"
         },
         {
+          "name": "Presagiora",
+          "link": "https://www.presagiora.com/en/developers",
+          "description": "Astrology: natal charts, transits, solar returns and synastry, readings in English and Spanish",
+          "auth": "X-Mashape-Key",
+          "https": true,
+          "cors": "yes",
+          "slug": "personality-presagiora"
+        },
+        {
           "name": "Programming Quotes",
           "link": "https://github.com/skolakoda/programming-quotes-api",
           "description": "Programming Quotes API for open source projects",
@@ -20128,6 +20353,15 @@
           "slug": "science-math-europe-pmc"
         },
         {
+          "name": "FeuTex",
+          "link": "https://feutex.com/developers/api-reference/",
+          "description": "Convert units of measurement and look up supported conversion pairs",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "science-math-feutex"
+        },
+        {
           "name": "GBIF",
           "link": "https://www.gbif.org/developer/summary",
           "description": "Global Biodiversity Information Facility",
@@ -20135,6 +20369,15 @@
           "https": true,
           "cors": "yes",
           "slug": "science-math-gbif"
+        },
+        {
+          "name": "Harvard Dataverse",
+          "link": "https://guides.dataverse.org/en/latest/api/search.html",
+          "description": "Search public research datasets, files and collections in Harvard Dataverse",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "science-math-harvard-dataverse"
         },
         {
           "name": "iDigBio",
@@ -20396,6 +20639,15 @@
           "https": true,
           "cors": "yes",
           "slug": "science-math-orbitalwiki"
+        },
+        {
+          "name": "Paleobiology Database",
+          "link": "https://paleobiodb.org/data1.2/",
+          "description": "Search fossil occurrences, collections and taxonomic records by location and geological age",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "science-math-paleobiology-database"
         },
         {
           "name": "Purple Air",
@@ -21373,6 +21625,15 @@
           "slug": "shopping-arc"
         },
         {
+          "name": "Arkhas Feen",
+          "link": "https://arkhasfeen.com/api/v1/openapi.json",
+          "description": "Egyptian electronics and appliance prices across 100+ stores, cheapest store first, dated",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "shopping-arkhas-feen"
+        },
+        {
           "name": "Barcode Lookup",
           "link": "https://dataandapis.com/apis/barcode-lookup",
           "description": "Product name, brand, ingredients, Nutri-Score and nutrition for 4.3M EAN, UPC and GTIN barcodes",
@@ -21425,6 +21686,15 @@
           "https": true,
           "cors": "yes",
           "slug": "shopping-checkedpromo"
+        },
+        {
+          "name": "Commercelogica",
+          "link": "https://commercelogica.com/api/",
+          "description": "E-commerce software plans, prices and US marketplace seller fees",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "shopping-commercelogica"
         },
         {
           "name": "CompsAPI",
@@ -22537,6 +22807,15 @@
       "slug": "sports-fitness",
       "apis": [
         {
+          "name": "1club",
+          "link": "https://docs.1club.ai/api-reference/marketplace-api",
+          "description": "Search sports clubs, gyms and studios, and find bookable court times with exact prices",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "sports-fitness-1club"
+        },
+        {
           "name": "5DollarFootball",
           "link": "https://5dollarfootballapi.com/",
           "description": "Football fixtures, results, standings and historical odds with corner and card lines",
@@ -22697,6 +22976,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "sports-fitness-collegefootballdata-com"
+        },
+        {
+          "name": "CrossFit Results",
+          "link": "https://crossfitapi.com/docs",
+          "description": "CrossFit Open since 2011, the Games, athlete careers, workout scores and affiliate gyms",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "sports-fitness-crossfit-results"
         },
         {
           "name": "CrossFitOS Exercises",
@@ -22976,6 +23264,15 @@
           "https": true,
           "cors": "yes",
           "slug": "sports-fitness-oddsbench"
+        },
+        {
+          "name": "OddsGrid",
+          "link": "https://oddsgrid.dev/docs/",
+          "description": "Football odds, live and pre-match, with closing prices, history and match stats",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "sports-fitness-oddsgrid"
         },
         {
           "name": "Oddsmagnet",
@@ -24521,6 +24818,15 @@
           "https": true,
           "cors": "yes",
           "slug": "transportation-openvan"
+        },
+        {
+          "name": "PlaneTrack",
+          "link": "https://planetrack.ai/docs.html",
+          "description": "Live and historical aircraft positions, flight history and US flight status from ADS-B and FAA data",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "transportation-planetrack"
         },
         {
           "name": "Pumperly",
