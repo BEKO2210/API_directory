@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2967,
+    "totalAPIs": 2968,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-27T09:48:18.370Z"
+    "lastUpdated": "2026-12-27T14:24:00.034Z"
   },
   "categories": [
     {
@@ -25421,6 +25421,15 @@
           "https": true,
           "cors": "no",
           "link": "https://ignav.com/docs"
+        },
+        {
+          "name": "CBTC Engineering Tools",
+          "slug": "transportation-cbtc-engineering-tools",
+          "description": "Read-only MCP server for metro signaling projects, contract prices and passenger capacity",
+          "auth": "",
+          "https": true,
+          "cors": "no",
+          "link": "https://cbtcbook.com/mcp/"
         }
       ]
     },

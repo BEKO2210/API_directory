@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-27T09:48:18.109Z"
+    "lastUpdated": "2026-12-27T14:23:59.767Z"
   },
   "add": [
     {
@@ -1290,6 +1290,16 @@
       "https": true,
       "cors": "no",
       "source_issue": 230
+    },
+    {
+      "name": "CBTC Engineering Tools",
+      "link": "https://cbtcbook.com/mcp/",
+      "description": "Read-only MCP server for metro signaling projects, contract prices and passenger capacity",
+      "category": "Transportation",
+      "auth": "",
+      "https": true,
+      "cors": "no",
+      "source_issue": 231
     }
   ],
   "remove": [],
