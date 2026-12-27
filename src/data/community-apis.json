@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-26T19:53:22.260Z"
+    "lastUpdated": "2026-12-27T09:48:18.109Z"
   },
   "add": [
     {
@@ -1280,6 +1280,16 @@
       "https": true,
       "cors": "yes",
       "source_issue": 229
+    },
+    {
+      "name": "eevvy EV API",
+      "link": "https://api.eevvy.co.uk/docs",
+      "description": "Search electric cars by year and trim and look up UK range figures",
+      "category": "Vehicle",
+      "auth": "apiKey",
+      "https": true,
+      "cors": "no",
+      "source_issue": 230
     }
   ],
   "remove": [],

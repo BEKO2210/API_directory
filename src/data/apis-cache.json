@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2966,
+    "totalAPIs": 2967,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-27T09:39:06.585Z"
+    "lastUpdated": "2026-12-27T09:48:18.370Z"
   },
   "categories": [
     {
@@ -25865,6 +25865,15 @@
           "https": true,
           "cors": "yes",
           "slug": "vehicle-whichtrim"
+        },
+        {
+          "name": "eevvy EV API",
+          "slug": "vehicle-eevvy-ev-api",
+          "description": "Search electric cars by year and trim and look up UK range figures",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "link": "https://api.eevvy.co.uk/docs"
         }
       ]
     },
