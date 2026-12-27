@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2970,
+    "totalAPIs": 2971,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-27T19:05:15.444Z"
+    "lastUpdated": "2026-12-27T19:10:53.019Z"
   },
   "categories": [
     {
@@ -2525,6 +2525,15 @@
           "https": true,
           "cors": "unknown",
           "link": "https://zondex.io/api/"
+        },
+        {
+          "name": "Stepthrough Maker APIs",
+          "slug": "business-stepthrough-maker-apis",
+          "description": "Submit an AI tool or SaaS product to a free directory listing; find launch directories",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://ynteractive.com/content/ai-tools/submit-api"
         }
       ]
     },

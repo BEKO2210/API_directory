@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-27T18:37:22.861Z"
+    "lastUpdated": "2026-12-27T19:10:52.771Z"
   },
   "add": [
     {
@@ -1320,6 +1320,16 @@
       "https": true,
       "cors": "unknown",
       "source_issue": 232
+    },
+    {
+      "name": "Stepthrough Maker APIs",
+      "link": "https://ynteractive.com/content/ai-tools/submit-api",
+      "description": "Submit an AI tool or SaaS product to a free directory listing; find launch directories",
+      "category": "Business",
+      "auth": "",
+      "https": true,
+      "cors": "yes",
+      "source_issue": 234
     }
   ],
   "remove": [],
