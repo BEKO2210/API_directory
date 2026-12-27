@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2968,
+    "totalAPIs": 2970,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-27T14:24:00.034Z"
+    "lastUpdated": "2026-12-27T18:37:23.173Z"
   },
   "categories": [
     {
@@ -2516,6 +2516,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://b2binfluencer.marketing/for-agents/"
+        },
+        {
+          "name": "Zondex",
+          "slug": "business-zondex",
+          "description": "Website technographics API: counts by platform, country, mail provider and DNS SaaS, domain lookup",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "link": "https://zondex.io/api/"
         }
       ]
     },
@@ -25430,6 +25439,15 @@
           "https": true,
           "cors": "no",
           "link": "https://cbtcbook.com/mcp/"
+        },
+        {
+          "name": "USDOTRadar",
+          "slug": "transportation-usdotradar",
+          "description": "FMCSA carrier lookup by USDOT number with status, fleet, safety rating, crashes and new authorities",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://usdotradar.com/fmcsa-carrier-api/"
         }
       ]
     },
