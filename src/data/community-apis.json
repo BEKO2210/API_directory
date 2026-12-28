@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-27T20:50:26.021Z"
+    "lastUpdated": "2026-12-28T00:05:04.754Z"
   },
   "add": [
     {
@@ -1340,6 +1340,16 @@
       "https": true,
       "cors": "yes",
       "source_issue": 235
+    },
+    {
+      "name": "Shopblips Hourly Sample",
+      "link": "https://shopblips.com/docs/mcp/",
+      "description": "Free JSON sample of recently verified Shopify storefronts and check timestamps.",
+      "category": "Business",
+      "auth": "",
+      "https": true,
+      "cors": "no",
+      "source_issue": 236
     }
   ],
   "remove": [],

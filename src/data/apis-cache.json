@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2972,
+    "totalAPIs": 2973,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-27T20:50:26.249Z"
+    "lastUpdated": "2026-12-28T00:05:04.954Z"
   },
   "categories": [
     {
@@ -2534,6 +2534,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://ynteractive.com/content/ai-tools/submit-api"
+        },
+        {
+          "name": "Shopblips Hourly Sample",
+          "slug": "business-shopblips-hourly-sample",
+          "description": "Free JSON sample of recently verified Shopify storefronts and check timestamps.",
+          "auth": "",
+          "https": true,
+          "cors": "no",
+          "link": "https://shopblips.com/docs/mcp/"
         }
       ]
     },
