@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2974,
+    "totalAPIs": 2975,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-28T01:18:33.885Z"
+    "lastUpdated": "2026-12-28T09:37:17.851Z"
   },
   "categories": [
     {
@@ -19211,6 +19211,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://sub2api.wishtoapp.com/model-plaza"
+        },
+        {
+          "name": "PolandRent",
+          "slug": "open-data-polandrent",
+          "description": "Dated Polish asking-rent medians, quartiles and sample sizes by city, district and room count.",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://polandrent.com/api"
         }
       ]
     },
