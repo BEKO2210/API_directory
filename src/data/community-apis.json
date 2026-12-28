@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-28T00:05:04.754Z"
+    "lastUpdated": "2026-12-28T01:18:33.609Z"
   },
   "add": [
     {
@@ -1350,6 +1350,16 @@
       "https": true,
       "cors": "no",
       "source_issue": 236
+    },
+    {
+      "name": "PageSnapshot",
+      "link": "https://pagesnapshot.com/",
+      "description": "Capture a full web page or a fixed viewport as a PNG or JPEG at a chosen width.",
+      "category": "Development",
+      "auth": "apiKey",
+      "https": true,
+      "cors": "no",
+      "source_issue": 237
     }
   ],
   "remove": [],

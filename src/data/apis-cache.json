@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2973,
+    "totalAPIs": 2974,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-28T00:05:04.954Z"
+    "lastUpdated": "2026-12-28T01:18:33.885Z"
   },
   "categories": [
     {
@@ -7616,6 +7616,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://4dev.net/api-docs"
+        },
+        {
+          "name": "PageSnapshot",
+          "slug": "development-pagesnapshot",
+          "description": "Capture a full web page or a fixed viewport as a PNG or JPEG at a chosen width.",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "link": "https://pagesnapshot.com/"
         }
       ]
     },
