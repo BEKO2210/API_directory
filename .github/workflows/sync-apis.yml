@@ -14,6 +14,8 @@ permissions:
 jobs:
   sync:
     runs-on: ubuntu-latest
+    outputs:
+      pushed: ${{ steps.push.outputs.pushed }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -52,6 +54,7 @@ jobs:
           fi
 
       - name: Commit and push updated data
+        id: push
         if: steps.diff.outputs.changed == 'true'
         run: |
           git config --global user.name 'github-actions[bot]'
@@ -59,3 +62,18 @@ jobs:
           git add src/data/apis-cache.json src/data/community-apis.json src/data/reported-issues.json
           git commit -m "chore(data): sync APIs & process issues [$(date -u +%Y-%m-%d)]"
           git push
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: sync
+    if: github.ref == 'refs/heads/main' && needs.sync.result == 'success' && needs.sync.outputs.pushed == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - name: Dispatch Pages deployment on main
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        # Unlike push events, workflow_dispatch can trigger a workflow using GITHUB_TOKEN.
+        run: gh workflow run deploy.yml --ref main
