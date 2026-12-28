@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-28T09:37:17.650Z"
+    "lastUpdated": "2026-12-28T13:56:15.536Z"
   },
   "add": [
     {
@@ -1370,6 +1370,16 @@
       "https": true,
       "cors": "yes",
       "source_issue": 238
+    },
+    {
+      "name": "DryScout US Flood Calendar",
+      "link": "https://waterdamagerestorationplanotexas.com/data/flood-api/",
+      "description": "Historical US flood and flash flood reports by area, month and distinct start date, 2016–2025",
+      "category": "Weather",
+      "auth": "",
+      "https": true,
+      "cors": "yes",
+      "source_issue": 239
     }
   ],
   "remove": [],

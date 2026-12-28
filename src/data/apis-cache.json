@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2975,
+    "totalAPIs": 2976,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-28T10:37:39.105Z"
+    "lastUpdated": "2026-12-28T13:56:16.035Z"
   },
   "categories": [
     {
@@ -27083,6 +27083,15 @@
           "https": true,
           "cors": "no",
           "slug": "weather-yandex-weather"
+        },
+        {
+          "name": "DryScout US Flood Calendar",
+          "slug": "weather-dryscout-us-flood-calendar",
+          "description": "Historical US flood and flash flood reports by area, month and distinct start date, 2016–2025",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://waterdamagerestorationplanotexas.com/data/flood-api/"
         }
       ]
     }
