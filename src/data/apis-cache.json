@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2977,
+    "totalAPIs": 2978,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-29T05:16:03.368Z"
+    "lastUpdated": "2026-12-29T08:11:44.260Z"
   },
   "categories": [
     {
@@ -9785,6 +9785,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "events-ticketmaster"
+        },
+        {
+          "name": "Korea Public Events API",
+          "slug": "events-korea-public-events-api",
+          "description": "Free JSON API of Korean public institution giveaway events, deadlines, and guides.",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://maldives7700-commits.github.io/openapi.json"
         }
       ]
     },
