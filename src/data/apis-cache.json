@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2980,
+    "totalAPIs": 2981,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-29T16:14:07.321Z"
+    "lastUpdated": "2026-12-29T20:32:43.533Z"
   },
   "categories": [
     {
@@ -3095,6 +3095,15 @@
           "https": true,
           "cors": "yes",
           "slug": "cloud-storage-file-sharing-web3-storage"
+        },
+        {
+          "name": "Link in Seconds",
+          "slug": "cloud-storage-file-sharing-link-in-seconds",
+          "description": "Publish files and albums as browser links and retrieve link analytics",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "link": "https://linkinseconds.com/docs/api/uploads"
         }
       ]
     },
