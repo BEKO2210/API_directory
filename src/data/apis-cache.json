@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2976,
+    "totalAPIs": 2977,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-28T13:56:16.035Z"
+    "lastUpdated": "2026-12-29T05:16:03.368Z"
   },
   "categories": [
     {
@@ -4385,6 +4385,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://www.acechange.io/ai-agent-docs/"
+        },
+        {
+          "name": "Arbitron Finance",
+          "slug": "cryptocurrency-arbitron-finance",
+          "description": "Live price gaps between crypto exchanges for 48 coins, with a daily index",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://arbitron.finance/data"
         }
       ]
     },
