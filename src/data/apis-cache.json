@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2978,
+    "totalAPIs": 2979,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-29T08:11:44.260Z"
+    "lastUpdated": "2026-12-29T10:13:37.177Z"
   },
   "categories": [
     {
@@ -1808,6 +1808,15 @@
           "https": true,
           "cors": "no",
           "link": "https://www.listofbooks.net/developers"
+        },
+        {
+          "name": "Reading Marker",
+          "slug": "books-reading-marker",
+          "description": "Free book guides: editor's ratings, age guidance and reading lists for 1,106 books",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://readingmarker.com/developers"
         }
       ]
     },
