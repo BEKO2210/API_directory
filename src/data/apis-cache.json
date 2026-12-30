@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2985,
+    "totalAPIs": 2986,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-30T05:56:37.701Z"
+    "lastUpdated": "2026-12-30T10:00:02.109Z"
   },
   "categories": [
     {
@@ -19301,6 +19301,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://polandrent.com/api"
+        },
+        {
+          "name": "Egypt Travel API by Oh Yes Tours",
+          "slug": "open-data-egypt-travel-api-by-oh-yes-tours",
+          "description": "Sunrise and sunset for 16 Egyptian destinations in 2027, plus dated admission prices in EGP.",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://ohyestours.com/en/egypt/travel-api/"
         }
       ]
     },

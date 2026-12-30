@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-30T05:56:37.505Z"
+    "lastUpdated": "2026-12-30T10:00:01.664Z"
   },
   "add": [
     {
@@ -1470,6 +1470,16 @@
       "https": true,
       "cors": "yes",
       "source_issue": 248
+    },
+    {
+      "name": "Egypt Travel API by Oh Yes Tours",
+      "link": "https://ohyestours.com/en/egypt/travel-api/",
+      "description": "Sunrise and sunset for 16 Egyptian destinations in 2027, plus dated admission prices in EGP.",
+      "category": "Open Data",
+      "auth": "",
+      "https": true,
+      "cors": "yes",
+      "source_issue": 249
     }
   ],
   "remove": [],
