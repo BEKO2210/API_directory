@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2982,
+    "totalAPIs": 2983,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-30T00:00:56.564Z"
+    "lastUpdated": "2026-12-30T04:25:19.775Z"
   },
   "categories": [
     {
@@ -2561,6 +2561,15 @@
           "https": true,
           "cors": "no",
           "link": "https://shopblips.com/docs/mcp/"
+        },
+        {
+          "name": "Leadsets",
+          "slug": "business-leadsets",
+          "description": "Search and enrich B2B people and companies, and verify work emails",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "link": "https://www.leadsets.ai"
         }
       ]
     },
