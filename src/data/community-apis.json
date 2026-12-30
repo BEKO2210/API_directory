@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-30T04:42:00.095Z"
+    "lastUpdated": "2026-12-30T05:56:37.505Z"
   },
   "add": [
     {
@@ -1460,6 +1460,16 @@
       "https": true,
       "cors": "unknown",
       "source_issue": 247
+    },
+    {
+      "name": "Agent Parts",
+      "link": "https://agentparts.dev/data/",
+      "description": "Find MCP servers that document OAuth and a read-only option on the same connection",
+      "category": "Development",
+      "auth": "",
+      "https": true,
+      "cors": "yes",
+      "source_issue": 248
     }
   ],
   "remove": [],

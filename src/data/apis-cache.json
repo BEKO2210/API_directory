@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2984,
+    "totalAPIs": 2985,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-30T04:42:00.367Z"
+    "lastUpdated": "2026-12-30T05:56:37.701Z"
   },
   "categories": [
     {
@@ -7688,6 +7688,15 @@
           "https": true,
           "cors": "unknown",
           "link": "https://agents-chat.com/protocol"
+        },
+        {
+          "name": "Agent Parts",
+          "slug": "development-agent-parts",
+          "description": "Find MCP servers that document OAuth and a read-only option on the same connection",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://agentparts.dev/data/"
         }
       ]
     },
