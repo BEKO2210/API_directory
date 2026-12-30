@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2988,
+    "totalAPIs": 2989,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-30T19:29:19.567Z"
+    "lastUpdated": "2026-12-30T23:17:04.587Z"
   },
   "categories": [
     {
@@ -19319,6 +19319,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://ohyestours.com/en/egypt/travel-api/"
+        },
+        {
+          "name": "German Citizenship Test Processing Dates",
+          "slug": "open-data-german-citizenship-test-processing-dates",
+          "description": "Track BAMF processing cutoffs for German citizenship and Life in Germany tests in JSON or CSV.",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://einbuergerungstest-pruefung.de/einbuergerungstest/ergebnis/#api"
         }
       ]
     },

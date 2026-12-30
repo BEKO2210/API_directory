@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-30T19:29:19.349Z"
+    "lastUpdated": "2026-12-30T23:17:04.396Z"
   },
   "add": [
     {
@@ -1500,6 +1500,16 @@
       "https": true,
       "cors": "unknown",
       "source_issue": 251
+    },
+    {
+      "name": "German Citizenship Test Processing Dates",
+      "link": "https://einbuergerungstest-pruefung.de/einbuergerungstest/ergebnis/#api",
+      "description": "Track BAMF processing cutoffs for German citizenship and Life in Germany tests in JSON or CSV.",
+      "category": "Open Data",
+      "auth": "",
+      "https": true,
+      "cors": "yes",
+      "source_issue": 252
     }
   ],
   "remove": [],
