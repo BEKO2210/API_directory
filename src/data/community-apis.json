@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-30T10:00:01.664Z"
+    "lastUpdated": "2026-12-30T13:04:18.601Z"
   },
   "add": [
     {
@@ -1480,6 +1480,16 @@
       "https": true,
       "cors": "yes",
       "source_issue": 249
+    },
+    {
+      "name": "Zeep Public API",
+      "link": "https://zeep.gg/api/public/openapi.json",
+      "description": "Get RUB quotes for Telegram Stars and Premium and check Zeep referral terms",
+      "category": "Shopping",
+      "auth": "",
+      "https": true,
+      "cors": "unknown",
+      "source_issue": 250
     }
   ],
   "remove": [],

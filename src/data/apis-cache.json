@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2986,
+    "totalAPIs": 2987,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-30T10:05:55.219Z"
+    "lastUpdated": "2026-12-30T13:04:18.842Z"
   },
   "categories": [
     {
@@ -22217,6 +22217,15 @@
           "https": true,
           "cors": "no",
           "link": "https://amzdownloader.com/docs"
+        },
+        {
+          "name": "Zeep Public API",
+          "slug": "shopping-zeep-public-api",
+          "description": "Get RUB quotes for Telegram Stars and Premium and check Zeep referral terms",
+          "auth": "",
+          "https": true,
+          "cors": "unknown",
+          "link": "https://zeep.gg/api/public/openapi.json"
         }
       ]
     },
