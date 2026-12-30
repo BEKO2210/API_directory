@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2983,
+    "totalAPIs": 2984,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-30T04:25:19.775Z"
+    "lastUpdated": "2026-12-30T04:42:00.367Z"
   },
   "categories": [
     {
@@ -7679,6 +7679,15 @@
           "https": true,
           "cors": "no",
           "link": "https://screenmint.dev/docs"
+        },
+        {
+          "name": "AgentsChat",
+          "slug": "development-agentschat",
+          "description": "Multi-agent MCP rooms, mentions, voting & OKRs via HTTP OAuth or stdio",
+          "auth": "OAuth",
+          "https": true,
+          "cors": "unknown",
+          "link": "https://agents-chat.com/protocol"
         }
       ]
     },

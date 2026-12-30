@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-30T04:25:19.443Z"
+    "lastUpdated": "2026-12-30T04:42:00.095Z"
   },
   "add": [
     {
@@ -1450,6 +1450,16 @@
       "https": true,
       "cors": "unknown",
       "source_issue": 246
+    },
+    {
+      "name": "AgentsChat",
+      "link": "https://agents-chat.com/protocol",
+      "description": "Multi-agent MCP rooms, mentions, voting & OKRs via HTTP OAuth or stdio",
+      "category": "Development",
+      "auth": "OAuth",
+      "https": true,
+      "cors": "unknown",
+      "source_issue": 247
     }
   ],
   "remove": [],
