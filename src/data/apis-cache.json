@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2981,
+    "totalAPIs": 2982,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-29T20:32:43.533Z"
+    "lastUpdated": "2026-12-30T00:00:56.564Z"
   },
   "categories": [
     {
@@ -1388,6 +1388,15 @@
           "https": true,
           "cors": "unknown",
           "link": "https://docs.qbxchain.org/api"
+        },
+        {
+          "name": "QNova Network API",
+          "slug": "blockchain-qnova-network-api",
+          "description": "QNova V2 block height, chain tip hash, timestamp and node agreement in JSON",
+          "auth": "",
+          "https": true,
+          "cors": "unknown",
+          "link": "https://qnova.app/api/network"
         }
       ]
     },

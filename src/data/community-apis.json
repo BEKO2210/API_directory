@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-29T20:32:43.312Z"
+    "lastUpdated": "2026-12-30T00:00:56.371Z"
   },
   "add": [
     {
@@ -1430,6 +1430,16 @@
       "https": true,
       "cors": "unknown",
       "source_issue": 244
+    },
+    {
+      "name": "QNova Network API",
+      "link": "https://qnova.app/api/network",
+      "description": "QNova V2 block height, chain tip hash, timestamp and node agreement in JSON",
+      "category": "Blockchain",
+      "auth": "",
+      "https": true,
+      "cors": "unknown",
+      "source_issue": 245
     }
   ],
   "remove": [],
