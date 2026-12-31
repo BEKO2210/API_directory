@@ -5,6 +5,15 @@
   },
   "add": [
     {
+      "name": "G Maps Crawl Search API",
+      "link": "https://gmapscrawl.com/guides/create-your-first-api-job",
+      "description": "Search public Google Maps business listings by keyword and location.",
+      "category": "Geocoding",
+      "auth": "apiKey",
+      "https": true,
+      "cors": "unknown"
+    },
+    {
       "name": "PostalCodes.info",
       "link": "https://postalcodes.info/api",
       "description": "Postal-code lookup, country exports, and address validation data",
