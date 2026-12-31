@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-31T15:35:47.361Z"
+    "lastUpdated": "2026-12-31T17:43:12.421Z"
   },
   "add": [
     {
@@ -1567,6 +1567,16 @@
       "auth": "apiKey",
       "https": true,
       "cors": "unknown"
+    },
+    {
+      "name": "Masclet",
+      "link": "https://masclet.finance/reports/pump-fun-stats#free-pump-fun-data-api",
+      "description": "Pump.fun token launches and graduation rate per day and per week, updated every Monday",
+      "category": "Cryptocurrency",
+      "auth": "",
+      "https": true,
+      "cors": "yes",
+      "source_issue": 260
     }
   ],
   "remove": [],

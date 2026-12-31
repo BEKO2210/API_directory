@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2994,
+    "totalAPIs": 2995,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-31T15:47:42.979Z"
+    "lastUpdated": "2026-12-31T17:43:12.663Z"
   },
   "categories": [
     {
@@ -4457,6 +4457,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://arbitron.finance/data"
+        },
+        {
+          "name": "Masclet",
+          "slug": "cryptocurrency-masclet",
+          "description": "Pump.fun token launches and graduation rate per day and per week, updated every Monday",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://masclet.finance/reports/pump-fun-stats#free-pump-fun-data-api"
         }
       ]
     },
