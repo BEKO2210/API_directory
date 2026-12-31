@@ -1,6 +1,5 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
-import compress from '@playform/compress';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
@@ -17,13 +16,6 @@ export default defineConfig({
       changefreq: 'daily',
       priority: 0.7,
       lastmod: new Date(),
-    }),
-    compress({
-      CSS: true,
-      HTML: true,
-      Image: false,
-      JavaScript: true,
-      SVG: true,
     }),
   ],
   vite: {

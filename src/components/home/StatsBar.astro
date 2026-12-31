@@ -1,78 +1,44 @@
 ---
 import { getAllAPIs } from '@lib/getApis';
 import type { SiteStats } from '@lib/types';
-
-interface Props {
-  stats: SiteStats;
-}
-
+interface Props { stats: SiteStats; }
 const { stats } = Astro.props;
 const allAPIs = getAllAPIs();
-const httpsCount = allAPIs.filter((a) => a.https).length;
-const corsCount = allAPIs.filter((a) => a.cors === 'yes').length;
-
 const items = [
-  { value: stats.totalAPIs.toLocaleString(), label: 'Total APIs' },
+  { value: stats.totalAPIs.toLocaleString('en-US'), label: 'Public APIs' },
   { value: String(stats.totalCategories), label: 'Categories' },
-  { value: httpsCount.toLocaleString(), label: 'With HTTPS' },
-  { value: corsCount.toLocaleString(), label: 'CORS Enabled' },
+  { value: allAPIs.filter((a) => a.https).length.toLocaleString('en-US'), label: 'HTTPS supported' },
+  { value: allAPIs.filter((a) => a.cors === 'yes').length.toLocaleString('en-US'), label: 'CORS supported' },
 ];
+const updated = new Date(stats.lastUpdated);
+const dateLabel = Number.isNaN(updated.getTime()) ? '' : updated.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
 ---
 
-<section class="statsbar">
-  <div class="container statsbar-grid">
-    {
-      items.map((item) => (
-        <div class="statsbar-item">
-          <p class="statsbar-value">{item.value}</p>
-          <p class="statsbar-label">{item.label}</p>
-        </div>
-      ))
-    }
+<section class="statsbar" aria-label="Directory statistics">
+  <div class="container">
+    <dl class="statsbar-grid">
+      {items.map((item) => <div><dt>{item.label}</dt><dd>{item.value}</dd></div>)}
+    </dl>
+    {dateLabel && <p class="freshness">Catalog refreshed <time datetime={updated.toISOString()}>{dateLabel}</time> · Community submissions welcome</p>}
   </div>
 </section>
 
 <style>
-  .statsbar {
-    background: var(--surface);
-    padding: 1.5rem 0;
-    border-block: 1px solid var(--border-subtle);
-  }
-
+  .statsbar { padding: 1.25rem 0 0; }
   .statsbar-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 1rem;
-    text-align: center;
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0;
+    border: 1px solid var(--border-subtle); border-radius: var(--r-xl); background: var(--bg-elevated);
+    box-shadow: var(--shadow-xs);
   }
-
-  .statsbar-item {
-    transition: transform var(--t-fast);
-  }
-
-  .statsbar-item:hover .statsbar-value {
-    color: var(--text-1);
-  }
-
-  .statsbar-value {
-    font-size: 1.5rem;
-    font-weight: 700;
-    color: var(--text-1);
-    margin: 0;
-    font-feature-settings: 'tnum';
-    letter-spacing: -0.01em;
-  }
-
-  .statsbar-label {
-    font-size: 0.8125rem;
-    color: var(--text-3);
-    margin: 0.25rem 0 0;
-  }
-
+  .statsbar-grid > div { padding: .95rem 1rem; border-inline-start: 1px solid var(--border-subtle); display: flex; flex-direction: column-reverse; gap: .125rem; }
+  .statsbar-grid > div:first-child { border-inline-start: 0; }
+  dt { color: var(--text-3); font-size: .8125rem; }
+  dd { margin: 0; font-size: clamp(1.35rem, 3vw, 1.7rem); font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: -.025em; line-height: 1.2; }
+  .freshness { margin: .6rem 0 0; font-size: .75rem; color: var(--text-3); text-align: right; }
   @media (max-width: 639px) {
-    .statsbar-grid {
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1.25rem;
-    }
+    .statsbar-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .statsbar-grid > div:nth-child(odd) { border-inline-start: 0; }
+    .statsbar-grid > div:nth-child(n+3) { border-top: 1px solid var(--border-subtle); }
+    .freshness { text-align: left; }
   }
 </style>

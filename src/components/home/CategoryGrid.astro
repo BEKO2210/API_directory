@@ -1,189 +1,79 @@
 ---
 import type { Category } from '@lib/types';
 import { getBaseUrl } from '@lib/utils';
-
-interface Props {
-  categories: Category[];
-}
-
+import CategoryIcon from '@components/common/CategoryIcon.astro';
+interface Props { categories: Category[]; }
 const { categories } = Astro.props;
 const base = getBaseUrl();
 ---
 
-<section class="reveal" style="padding: 3rem 0;">
-  <div class="container">
-    <h2
-      style="
-        font-size: 1.5rem;
-        font-weight: 700;
-        color: var(--text-1);
-        margin: 0 0 1.5rem;
-      "
-    >
-      Browse by Category
-    </h2>
-    <div
-      style="
-        display: grid;
-        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-        gap: 0.75rem;
-      "
-    >
-      {
-        categories.map((cat) => (
-          <a
-            href={`${base}/categories/${cat.slug}`}
-            class="category-card"
-          >
-            <span class="category-card-icon">
-              <svg
-                width="20"
-                height="20"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="m13 2-2 2.5h3L12 7" />
-                <circle cx="12" cy="14" r="4" />
-              </svg>
-            </span>
-            <div style="flex: 1; min-width: 0;">
-              <p class="category-card-name">
-                {cat.name}
-              </p>
-              <p class="category-card-count">
-                {cat.count} APIs
-              </p>
-            </div>
-            <svg class="category-card-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="m9 18 6-6-6-6"/>
-            </svg>
-          </a>
-        ))
-      }
+<section id="categories" class="category-section container" aria-labelledby="category-title">
+  <div class="category-heading">
+    <div>
+      <h2 id="category-title">Browse by category</h2>
+      <p>Discover APIs organized by what you're building.</p>
+    </div>
+    <div id="category-filter" hidden>
+      <label class="sr-only" for="category-query">Filter categories</label>
+      <input type="search" id="category-query" placeholder="Filter categories…" autocomplete="off" />
+      <p id="category-filter-count" role="status">{categories.length} categories</p>
     </div>
   </div>
+  <div class="category-grid">
+    {categories.map((cat) => (
+      <a href={`${base}/categories/${cat.slug}`} class="category-card" data-category={cat.name.toLowerCase()}>
+        <span class="category-card-icon"><CategoryIcon slug={cat.slug} /></span>
+        <div class="category-card-details">
+          <h3>{cat.name}</h3>
+          <p>{cat.count} {cat.count === 1 ? 'API' : 'APIs'}</p>
+        </div>
+        <svg aria-hidden="true" class="category-card-chevron" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+      </a>
+    ))}
+  </div>
+  <p id="category-empty" class="category-empty" hidden>No categories match that search. Try another word.</p>
 </section>
 
 <style>
-  .category-card {
-    position: relative;
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    padding: 1rem;
-    background: var(--bg-elevated);
-    border: 1px solid var(--border);
-    border-radius: var(--r-lg);
-    text-decoration: none;
-    transition: box-shadow 250ms var(--ease), transform 250ms var(--ease),
-      border-color 250ms var(--ease);
-    overflow: hidden;
-  }
-
-  .category-card::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    border-radius: inherit;
-    background: radial-gradient(
-      circle at var(--mx, 50%) var(--my, 50%),
-      color-mix(in srgb, var(--text-1) 6%, transparent),
-      transparent 60%
-    );
-    opacity: 0;
-    transition: opacity 200ms var(--ease);
-    pointer-events: none;
-  }
-
-  .category-card:hover::before {
-    opacity: 1;
-  }
-
-  .category-card:hover {
-    box-shadow: var(--shadow-md);
-    transform: translateY(-2px);
-    border-color: var(--text-1);
-  }
-
-  .category-card:hover .category-card-chevron {
-    color: var(--text-1);
-    transform: translateX(3px);
-  }
-
-  .category-card:hover .category-card-icon {
-    transform: scale(1.05);
-  }
-
-  .category-card:active {
-    transform: translateY(0) scale(0.98);
-    transition-duration: 100ms;
-  }
-
-  .category-card-icon {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 40px;
-    height: 40px;
-    border-radius: var(--r-md);
-    background: var(--accent-muted);
-    color: var(--text-1);
-    flex-shrink: 0;
-    font-size: 1.125rem;
-    transition: transform 250ms var(--ease);
-  }
-
-  .category-card-name {
-    font-weight: 600;
-    font-size: 0.9375rem;
-    color: var(--text-1);
-    margin: 0;
-    line-height: 1.3;
-  }
-
-  .category-card-count {
-    font-size: 0.75rem;
-    color: var(--text-3);
-    margin: 0.125rem 0 0;
-  }
-
-  .category-card-chevron {
-    flex-shrink: 0;
-    color: var(--text-4);
-    transition: color 0.15s, transform 0.15s;
-  }
-
-  @media (max-width: 767px) {
-    .category-card {
-      padding: 0.875rem;
-    }
-  }
-
-  @media (hover: none) {
-    .category-card::before {
-      display: none;
-    }
-  }
+  .category-section { padding-block: 2.4rem; scroll-margin-top: calc(var(--header-h) + 1rem); }
+  .category-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; margin-bottom: 1.2rem; flex-wrap: wrap; }
+  .category-heading h2 { font-size: clamp(1.5rem,3vw,1.8rem); margin: 0; font-weight: 720; letter-spacing: -.025em; }
+  .category-heading p { color: var(--text-3); font-size: .875rem; margin: .3rem 0 0; }
+  #category-filter input { color: var(--text-1); background: var(--bg-elevated); border: 1px solid var(--border); border-radius: var(--r-md); padding: .65rem .85rem; width: min(100%, 240px); min-height: 44px; font-size: .875rem; }
+  #category-filter input::placeholder { color: var(--text-4); opacity: 1; }
+  #category-filter-count { font-size: .75rem; margin-top: .25rem; }
+  .category-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(min(100%, 238px),1fr)); gap: .75rem; }
+  .category-card { display: flex; align-items: center; min-height: 82px; gap: .75rem; padding: .9rem; background: var(--bg-elevated); border: 1px solid var(--border-subtle); border-radius: var(--r-lg); text-decoration: none; box-shadow: var(--shadow-xs); transition: box-shadow var(--t-base), border-color var(--t-base); }
+  .category-card[hidden] { display: none; }
+  .category-card:hover { border-color: var(--text-3); box-shadow: var(--shadow-md); }
+  .category-card-icon { display: grid; place-items: center; width: 42px; height: 42px; border-radius: var(--r-md); background: var(--blue-bg); color: var(--blue-text); flex-shrink: 0; }
+  .category-card-details { min-width: 0; flex: 1; }
+  .category-card h3 { font-weight: 650; font-size: .9375rem; color: var(--text-1); margin: 0; line-height: 1.3; overflow-wrap: anywhere; }
+  .category-card p { color: var(--text-3); font-size: .8125rem; margin: .25rem 0 0; font-variant-numeric: tabular-nums; }
+  .category-card-chevron { color: var(--text-4); flex-shrink: 0; }
+  .category-empty { color: var(--text-2); text-align: center; padding: 2rem; border: 1px dashed var(--border); border-radius: var(--r-lg); }
+  @media (max-width: 639px) { #category-filter { width: 100%; } #category-filter input { width: 100%; } }
 </style>
-
 <script is:inline>
   (function () {
-    if (typeof window === 'undefined') return;
-    if (window.matchMedia && window.matchMedia('(hover: none)').matches) return;
-
-    var cards = document.querySelectorAll('.category-card');
-    cards.forEach(function (card) {
-      card.addEventListener('pointermove', function (e) {
-        var rect = card.getBoundingClientRect();
-        var x = ((e.clientX - rect.left) / rect.width) * 100;
-        var y = ((e.clientY - rect.top) / rect.height) * 100;
-        card.style.setProperty('--mx', x + '%');
-        card.style.setProperty('--my', y + '%');
+    var input = document.getElementById('category-query');
+    var panel = document.getElementById('category-filter');
+    var count = document.getElementById('category-filter-count');
+    var empty = document.getElementById('category-empty');
+    var cards = document.querySelectorAll('.category-card[data-category]');
+    if (!input || !panel || !count || !empty) return;
+    panel.hidden = false;
+    function filter() {
+      var query = input.value.trim().toLowerCase();
+      var shown = 0;
+      cards.forEach(function (card) {
+        card.hidden = !card.getAttribute('data-category').includes(query);
+        if (!card.hidden) shown++;
       });
-    });
+      count.textContent = shown + ' of ' + cards.length + ' categories';
+      empty.hidden = shown !== 0;
+    }
+    input.addEventListener('input', filter);
+    input.addEventListener('search', filter);
   })();
 </script>

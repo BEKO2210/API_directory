@@ -1,7 +1,7 @@
 ---
 ---
 
-<button id="back-to-top" type="button" aria-label="Back to top" class="back-to-top">
+<button id="back-to-top" hidden type="button" aria-label="Back to top" class="back-to-top">
   <svg
     width="18"
     height="18"
@@ -74,9 +74,11 @@
 
     function update() {
       if (window.scrollY > 400) {
+        btn.hidden = false;
         btn.classList.add('is-visible');
       } else {
         btn.classList.remove('is-visible');
+        btn.hidden = true;
       }
       ticking = false;
     }
@@ -92,8 +94,9 @@
       { passive: true },
     );
 
+    update();
     btn.addEventListener('click', function () {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
     });
   })();
 </script>

@@ -9,7 +9,9 @@
   --text-1: #1d1d1f;
   --text-2: #424245;
   --text-3: #636366;
-  --text-4: #7c7c80;
+  --text-4: #60616a;
+  --focus: #0055cc;
+  color-scheme: light;
   --accent: #1d1d1f;
   --accent-hover: #000000;
   --accent-muted: #f5f5f7;
@@ -62,7 +64,9 @@
   --text-1: #f5f5f7;
   --text-2: #a1a1a6;
   --text-3: #8e8e93;
-  --text-4: #636366;
+  --text-4: #a1a1a6;
+  --focus: #64d2ff;
+  color-scheme: dark;
   --accent: #f5f5f7;
   --accent-hover: #ffffff;
   --accent-muted: #1c1c1e;

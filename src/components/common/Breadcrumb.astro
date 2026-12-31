@@ -31,6 +31,7 @@ const jsonLd = JSON.stringify({
       display: flex;
       align-items: center;
       gap: 0.5rem;
+      flex-wrap: wrap;
       list-style: none;
       margin: 0;
       padding: 0;
@@ -40,7 +41,7 @@ const jsonLd = JSON.stringify({
   >
     {
       items.map((item, index) => (
-        <li style="display: flex; align-items: center; gap: 0.5rem;">
+        <li style="display: flex; align-items: center; gap: 0.5rem; min-width: 0;">
           {index > 0 && (
             <span aria-hidden="true" style="color: var(--text-4);">
               /
@@ -54,7 +55,7 @@ const jsonLd = JSON.stringify({
               {item.label}
             </a>
           ) : (
-            <span style="color: var(--text-1); font-weight: 500;">{item.label}</span>
+            <span aria-current="page" style="color: var(--text-1); font-weight: 500;">{item.label}</span>
           )}
         </li>
       ))

@@ -1,5 +1,6 @@
 ---
 import CategoryLayout from '@layouts/CategoryLayout.astro';
+import CategoryIcon from '@components/common/CategoryIcon.astro';
 import Breadcrumb from '@components/common/Breadcrumb.astro';
 import APICard from '@components/api/APICard.astro';
 import FilterBar from '@components/filter/FilterBar.astro';
@@ -50,23 +51,13 @@ const jsonLd = JSON.stringify({
           height: 48px;
           border-radius: var(--r-lg);
           background: var(--accent-muted);
-          color: var(--text-1);
+          color: var(--blue-text);
+          background: var(--blue-bg);
+          flex-shrink: 0;
           font-size: 1.25rem;
         "
       >
-        <svg
-          width="24"
-          height="24"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-        >
-          <path d="m13 2-2 2.5h3L12 7"></path>
-          <circle cx="12" cy="14" r="4"></circle>
-        </svg>
+        <CategoryIcon slug={category.slug} size={26} />
       </span>
       <div>
         <h1 style="font-size: 1.75rem; font-weight: 700; color: var(--text-1); margin: 0;">
@@ -87,7 +78,7 @@ const jsonLd = JSON.stringify({
   <div
     style="
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
       gap: 1rem;
     "
   >

@@ -34,7 +34,7 @@
   }
 
   :focus-visible {
-    outline: 2px solid var(--text-1);
+    outline: 2px solid var(--focus);
     outline-offset: 2px;
     border-radius: var(--r-sm);
   }
@@ -143,55 +143,9 @@
     transition: background-color var(--t-base), color var(--t-base);
   }
 
-  /* Reveal-on-scroll: starts hidden, slides up on intersect */
-  .reveal {
-    opacity: 0;
-    transform: translateY(8px);
-    transition: opacity 600ms var(--ease), transform 600ms var(--ease);
-    will-change: opacity, transform;
-  }
-
-  .reveal.is-visible {
-    opacity: 1;
-    transform: none;
-  }
-
-  /* Page-load fade for the main content (avoids janky flash) */
-  main {
-    animation: page-in 400ms var(--ease) both;
-  }
-
-  @keyframes page-in {
-    from {
-      opacity: 0;
-      transform: translateY(4px);
-    }
-    to {
-      opacity: 1;
-      transform: none;
-    }
-  }
-
-  /* Subtle hero entrance */
-  .hero-section h1,
-  .hero-section > .container > p,
-  .hero-section > .container > div {
-    animation: hero-up 700ms var(--ease) both;
-  }
-  .hero-section h1 { animation-delay: 0ms; }
-  .hero-section > .container > p { animation-delay: 80ms; }
-  .hero-section > .container > div { animation-delay: 160ms; }
-
-  @keyframes hero-up {
-    from {
-      opacity: 0;
-      transform: translateY(12px);
-    }
-    to {
-      opacity: 1;
-      transform: none;
-    }
-  }
+  /* Content is visible without JavaScript and on first paint. */
+  [hidden] { display: none !important; }
+  main { overflow-wrap: anywhere; }
 
   /* Shared CTA button styles (used on home + guide) */
   .cta-button {
@@ -257,12 +211,6 @@
 
   .cat-chip:active {
     transform: translateY(0) scale(0.97);
-  }
-
-  /* Refined hero search bar interaction (used on Hero) */
-  .hero-section a[href$='/search']:hover {
-    border-color: var(--text-2) !important;
-    box-shadow: var(--shadow-sm);
   }
 
   /* Reduce motion: respect user preference */
