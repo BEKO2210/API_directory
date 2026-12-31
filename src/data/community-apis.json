@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-31T06:42:44.517Z"
+    "lastUpdated": "2026-12-31T15:35:47.361Z"
   },
   "add": [
     {
@@ -1548,6 +1548,13 @@
         "link": "https://thejobsapi.com/docs",
         "description": "Search employer jobs by country and track changes. Free US sample, API key for live data."
       }
+    },
+    {
+      "name": "DeedArc Public API",
+      "fields": {
+        "cors": "no"
+      },
+      "source_issue": 256
     }
   ]
 }
