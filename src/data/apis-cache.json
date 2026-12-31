@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2989,
+    "totalAPIs": 2990,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-30T23:17:04.587Z"
+    "lastUpdated": "2026-12-31T01:14:24.911Z"
   },
   "categories": [
     {
@@ -7706,6 +7706,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://agentparts.dev/data/"
+        },
+        {
+          "name": "KitKoi MCP",
+          "slug": "development-kitkoi-mcp",
+          "description": "Read-only MCP catalog API to search KitKoi creative agent skills and check availability.",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "link": "https://kitkoi.com/mcp"
         }
       ]
     },
