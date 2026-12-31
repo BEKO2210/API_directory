@@ -32,7 +32,7 @@ const navLinks = [
 <header class="site-header">
   <div class="header-inner">
     <!-- Logo -->
-    <a href={`${base}/`} class="logo-link">
+    <a href={`${base}/`} class="logo-link" aria-label="API Hub home">
       <svg width="28" height="28" viewBox="0 0 40 40" style="flex-shrink: 0;" aria-hidden="true" role="img">
         <rect width="40" height="40" rx="8" fill="#09090b"/>
         <text x="20" y="27" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="16" fill="#ffffff" letter-spacing="-0.5">API</text>
@@ -40,44 +40,18 @@ const navLinks = [
       <span class="logo-text">Hub</span>
     </a>
 
-    <!-- Desktop Nav (text links, hidden on mobile) -->
-    <nav class="desktop-nav" aria-label="Main navigation">
-      {
-        navLinks.map((link) => {
-          const fullHref = `${base}${link.href}`;
-          const isActive = currentPath === fullHref || currentPath === `${fullHref}/`;
-          return (
-            <a
-              href={fullHref}
-              class:list={['nav-link', { active: isActive }]}
-              {...(isActive ? { 'aria-current': 'page' } : {})}
-            >
-              {link.label}
-            </a>
-          );
-        })
-      }
-    </nav>
-
-    <!-- Mobile Nav (icon-only, hidden on desktop) -->
-    <nav class="mobile-nav" aria-label="Main navigation">
-      {
-        navLinks.map((link) => {
-          const fullHref = `${base}${link.href}`;
-          const isActive = currentPath === fullHref || currentPath === `${fullHref}/`;
-          return (
-            <a
-              href={fullHref}
-              aria-label={link.label}
-              title={link.label}
-              class:list={['mobile-nav-icon', { active: isActive }]}
-              {...(isActive ? { 'aria-current': 'page' } : {})}
-            >
-              <Fragment set:html={link.icon} />
-            </a>
-          );
-        })
-      }
+    <nav class="main-nav" aria-label="Main navigation">
+      {navLinks.map((link) => {
+        const fullHref = `${base}${link.href}`;
+        const isActive = currentPath === fullHref || currentPath === `${fullHref}/`;
+        return (
+          <a href={fullHref} class:list={['nav-link', { active: isActive }]}
+             aria-label={link.label} title={link.label} {...(isActive ? { 'aria-current': 'page' } : {})}>
+            <span class="nav-icon" aria-hidden="true"><Fragment set:html={link.icon} /></span>
+            <span class="nav-label">{link.label}</span>
+          </a>
+        );
+      })}
     </nav>
 
     <!-- Right side -->
@@ -100,126 +74,43 @@ const navLinks = [
 
 <style is:global>
   .site-header {
-    position: sticky;
-    top: 0;
-    z-index: 50;
-    height: var(--header-h);
-    border-bottom: 1px solid var(--border);
-    background: color-mix(in srgb, var(--bg) 80%, transparent);
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
+    position: sticky; top: 0; z-index: 50; height: var(--header-h);
+    background: color-mix(in srgb, var(--bg) 94%, transparent);
+    border-bottom: 1px solid var(--border-subtle); backdrop-filter: blur(16px);
   }
-
   .site-header .header-inner {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    height: 100%;
-    padding: 0 1rem;
-    max-width: 1200px;
-    margin: 0 auto;
-    gap: 0.5rem;
+    display: flex; align-items: center; justify-content: space-between; height: 100%;
+    padding: 0 max(1rem, env(safe-area-inset-left)); max-width: var(--container); margin: 0 auto; gap: .5rem;
   }
-
   .site-header .logo-link {
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    font-weight: 700;
-    font-size: 1.125rem;
-    color: var(--text-1);
-    text-decoration: none;
-    flex-shrink: 0;
-    min-height: auto;
-    min-width: auto;
+    display: flex; align-items: center; gap: .5rem; font-weight: 750; font-size: 1.125rem;
+    color: var(--text-1); text-decoration: none; flex-shrink: 0;
   }
-
+  .site-header .main-nav, .site-header .header-actions { display: flex; align-items: center; gap: .25rem; }
+  .site-header .header-actions { flex-shrink: 0; }
   .site-header .nav-link {
-    font-size: 0.875rem;
-    font-weight: 500;
-    color: var(--text-3);
-    text-decoration: none;
-    transition: color 0.15s;
-    min-height: auto;
-    min-width: auto;
+    display: inline-flex; align-items: center; justify-content: center; gap: .45rem;
+    min-height: 40px; padding: .5rem .85rem; border-radius: var(--r-md);
+    font-size: .875rem; font-weight: 550; color: var(--text-2); text-decoration: none;
   }
-
-  .site-header .nav-link.active {
-    color: var(--text-1);
-  }
-
-  .site-header .header-actions {
-    display: flex;
-    align-items: center;
-    gap: 0.25rem;
-    flex-shrink: 0;
-  }
-
+  .site-header .nav-link:hover, .site-header .nav-link.active { background: var(--surface); color: var(--text-1); }
+  .site-header .nav-link.active { font-weight: 700; }
+  .site-header .nav-icon { display: inline-flex; align-items: center; }
+  .site-header .nav-icon svg { width: 17px; height: 17px; }
   .site-header .github-link {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 36px;
-    height: 36px;
-    min-height: 36px;
-    min-width: 36px;
-    border-radius: var(--r-md);
-    border: 1px solid var(--border);
-    color: var(--text-2);
-    transition: background 0.2s, color 0.2s;
+    display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px;
+    border-radius: var(--r-md); color: var(--text-2); border: 1px solid var(--border-subtle);
   }
-
-  .site-header .mobile-nav-icon {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 44px;
-    height: 44px;
-    min-height: 44px;
-    min-width: 44px;
-    border-radius: var(--r-md);
-    color: var(--text-3);
-    text-decoration: none;
-    transition: color 0.15s, background 0.15s;
+  .site-header .github-link:hover { background: var(--surface); }
+  @media (max-width: 767px) {
+    .site-header .header-inner { padding: 0 .5rem; gap: .25rem; }
+    .site-header .nav-link { min-height: 44px; min-width: 44px; padding: .5rem; }
+    .site-header .nav-label, .site-header .logo-text { display: none; }
+    .site-header .nav-icon svg { width: 20px; height: 20px; }
+    .site-header .main-nav, .site-header .header-actions { gap: 0; }
+    .site-header .github-link { width: 44px; height: 44px; border-color: transparent; }
   }
-
-  .site-header .mobile-nav-icon.active {
-    color: var(--accent);
-  }
-
-  .site-header .mobile-nav-icon:active {
-    background: var(--surface);
-  }
-
-  /* DEFAULT: Mobile layout (mobile-first) */
-  .site-header .desktop-nav {
-    display: none;
-  }
-
-  .site-header .mobile-nav {
-    display: flex;
-    align-items: center;
-    gap: 0;
-  }
-
-  .site-header .logo-text {
-    display: none;
-  }
-
-  /* DESKTOP: 768px and up — show text nav, hide icon nav */
-  @media (min-width: 768px) {
-    .site-header .desktop-nav {
-      display: flex;
-      align-items: center;
-      gap: 1.5rem;
-    }
-
-    .site-header .mobile-nav {
-      display: none;
-    }
-
-    .site-header .logo-text {
-      display: inline;
-    }
+  @media (max-width: 350px) {
+    .site-header .github-link { display: none; }
   }
 </style>

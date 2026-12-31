@@ -1,161 +1,87 @@
 ---
-interface Props {
-  totalCount: number;
-}
-
+interface Props { totalCount: number; }
 const { totalCount } = Astro.props;
+const filters = [
+  { id: 'all', label: 'All' }, { id: 'https', label: 'HTTPS' },
+  { id: 'noauth', label: 'No auth' }, { id: 'cors', label: 'CORS' },
+];
 ---
-
-<div id="filter-bar" style="margin-bottom: 1.5rem;">
-  <div
-    style="
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 0.5rem;
-      margin-bottom: 0.75rem;
-    "
-  >
-    <button
-      class="filter-chip active"
-      data-filter="all"
-      type="button"
-      role="button"
-      aria-pressed="true"
-      style="
-        padding: 6px 14px;
-        border-radius: var(--r-full);
-        border: 1px solid var(--border);
-        background: var(--text-1);
-        color: var(--bg);
-        font-size: 0.8125rem;
-        font-weight: 500;
-        cursor: pointer;
-        transition: all var(--t-fast);
-      "
-    >
-      All
-    </button>
-    <button
-      class="filter-chip"
-      data-filter="https"
-      type="button"
-      role="button"
-      aria-pressed="false"
-      style="
-        padding: 6px 14px;
-        border-radius: var(--r-full);
-        border: 1px solid var(--border);
-        background: transparent;
-        color: var(--text-2);
-        font-size: 0.8125rem;
-        font-weight: 500;
-        cursor: pointer;
-        transition: all var(--t-fast);
-      "
-    >
-      HTTPS
-    </button>
-    <button
-      class="filter-chip"
-      data-filter="noauth"
-      type="button"
-      role="button"
-      aria-pressed="false"
-      style="
-        padding: 6px 14px;
-        border-radius: var(--r-full);
-        border: 1px solid var(--border);
-        background: transparent;
-        color: var(--text-2);
-        font-size: 0.8125rem;
-        font-weight: 500;
-        cursor: pointer;
-        transition: all var(--t-fast);
-      "
-    >
-      No Auth
-    </button>
-    <button
-      class="filter-chip"
-      data-filter="cors"
-      type="button"
-      role="button"
-      aria-pressed="false"
-      style="
-        padding: 6px 14px;
-        border-radius: var(--r-full);
-        border: 1px solid var(--border);
-        background: transparent;
-        color: var(--text-2);
-        font-size: 0.8125rem;
-        font-weight: 500;
-        cursor: pointer;
-        transition: all var(--t-fast);
-      "
-    >
-      CORS
-    </button>
+<div id="filter-bar">
+  <div class="filter-options">
+    <label class="sr-only" for="category-api-query">Search APIs in this category</label>
+    <input id="category-api-query" type="search" placeholder="Search within this category…" autocomplete="off" disabled/>
+    <div class="filter-chips" role="group" aria-label="Filter APIs">
+      {filters.map((filter) => <button class="filter-chip" data-filter={filter.id} type="button" disabled aria-pressed={filter.id === 'all' ? 'true' : 'false'}>{filter.label}</button>)}
+    </div>
   </div>
-  <p
-    id="filter-count"
-    style="
-      font-size: 0.8125rem;
-      color: var(--text-3);
-      margin: 0;
-    "
-  >
-    Showing {totalCount} of {totalCount} APIs
-  </p>
+  <noscript><p class="filter-no-js">Enable JavaScript to search and filter the list.</p></noscript>
+  <p id="filter-count" role="status">Showing {totalCount} of {totalCount} APIs</p>
+  <div id="filter-empty" hidden>
+    <p>No APIs match your search and filters.</p>
+    <button id="filter-reset" type="button">Clear search and filters</button>
+  </div>
 </div>
-
+<style>
+  #filter-bar { margin-bottom: 1.5rem; padding: 1rem; border-radius: var(--r-lg); border: 1px solid var(--border-subtle); background: var(--surface); }
+  .filter-options, .filter-chips { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; }
+  .filter-options { justify-content: space-between; }
+  #category-api-query { flex: 1 1 230px; min-width: 0; max-width: 100%; color: var(--text-1); padding: .65rem .85rem; min-height: 44px; background: var(--bg-elevated); border: 1px solid var(--border); border-radius: var(--r-md); font-size: .9375rem; }
+  #category-api-query::placeholder { color: var(--text-4); opacity: 1; }
+  .filter-chip { padding: .5rem .8rem; border-radius: var(--r-full); border: 1px solid var(--border); background: var(--bg-elevated); color: var(--text-2); font-size: .8125rem; font-weight: 550; cursor: pointer; white-space: nowrap; }
+  .filter-chip[aria-pressed='true'] { background: var(--text-1); color: var(--bg); border-color: var(--text-1); }
+  .filter-no-js { color: var(--text-2); font-size: .8125rem; margin: .65rem 0 0; }
+  .filter-chip:disabled, #category-api-query:disabled { cursor: not-allowed; opacity: .8; }
+  #filter-count { color: var(--text-2); font-size: .8125rem; margin: .65rem 0 0; }
+  #filter-empty { color: var(--text-2); text-align: center; padding: 1.5rem .5rem; }
+  #filter-empty p { margin: 0 0 .5rem; }
+  #filter-reset { color: var(--blue-text); text-decoration: underline; text-underline-offset: 3px; font-weight: 600; cursor: pointer; }
+</style>
 <script is:inline define:vars={{ totalCount }}>
-  (function () {
-    var chips = document.querySelectorAll('.filter-chip');
+  function initCategoryFilters() {
+    var panel = document.getElementById('filter-bar');
+    var input = document.getElementById('category-api-query');
+    var count = document.getElementById('filter-count');
+    var empty = document.getElementById('filter-empty');
+    var reset = document.getElementById('filter-reset');
+    if (!panel || !input || !count || !empty || !reset) return;
+    var chips = panel.querySelectorAll('.filter-chip');
     var cards = document.querySelectorAll('.api-card');
-    var countEl = document.getElementById('filter-count');
     var activeFilters = new Set();
-
-    function applyFilters() {
+    function apply() {
+      var query = input.value.trim().toLowerCase();
       var shown = 0;
       cards.forEach(function (card) {
-        var show = true;
+        var haystack = card.getAttribute('data-search') || card.textContent.toLowerCase();
+        var show = !query || haystack.includes(query);
         if (activeFilters.has('https') && card.getAttribute('data-https') !== 'true') show = false;
         if (activeFilters.has('noauth') && card.getAttribute('data-auth') !== 'none') show = false;
         if (activeFilters.has('cors') && card.getAttribute('data-cors') !== 'yes') show = false;
-        card.style.display = show ? '' : 'none';
+        card.hidden = !show;
         if (show) shown++;
       });
-      if (countEl) countEl.textContent = 'Showing ' + shown + ' of ' + totalCount + ' APIs';
+      count.textContent = 'Showing ' + shown + ' of ' + totalCount + ' APIs';
+      empty.hidden = shown !== 0;
+      chips.forEach(function (chip) {
+        var f = chip.getAttribute('data-filter');
+        chip.setAttribute('aria-pressed', (f === 'all' ? activeFilters.size === 0 : activeFilters.has(f)) ? 'true' : 'false');
+      });
     }
-
     chips.forEach(function (chip) {
       chip.addEventListener('click', function () {
-        var filter = chip.getAttribute('data-filter');
-        if (filter === 'all') {
-          activeFilters.clear();
-          chips.forEach(function (c) {
-            c.setAttribute('aria-pressed', c.getAttribute('data-filter') === 'all' ? 'true' : 'false');
-            c.style.background = c.getAttribute('data-filter') === 'all' ? 'var(--text-1)' : 'transparent';
-            c.style.color = c.getAttribute('data-filter') === 'all' ? 'var(--bg)' : 'var(--text-2)';
-          });
-        } else {
-          if (activeFilters.has(filter)) {
-            activeFilters.delete(filter);
-          } else {
-            activeFilters.add(filter);
-          }
-          // Update chip styles
-          chips.forEach(function (c) {
-            var f = c.getAttribute('data-filter');
-            var isActive = f === 'all' ? activeFilters.size === 0 : activeFilters.has(f);
-            c.setAttribute('aria-pressed', isActive ? 'true' : 'false');
-            c.style.background = isActive ? 'var(--text-1)' : 'transparent';
-            c.style.color = isActive ? 'var(--bg)' : 'var(--text-2)';
-          });
-        }
-        applyFilters();
+        var f = chip.getAttribute('data-filter');
+        if (f === 'all') activeFilters.clear();
+        else if (activeFilters.has(f)) activeFilters.delete(f);
+        else activeFilters.add(f);
+        apply();
       });
     });
-  })();
+    input.addEventListener('input', apply);
+    input.addEventListener('search', apply);
+    reset.addEventListener('click', function () { input.value = ''; activeFilters.clear(); apply(); input.focus(); });
+    input.disabled = false;
+    chips.forEach(function (chip) { chip.disabled = false; });
+    apply();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initCategoryFilters);
+  else initCategoryFilters();
 </script>

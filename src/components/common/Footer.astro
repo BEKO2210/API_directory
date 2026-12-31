@@ -81,48 +81,7 @@ const links = [
     gap: 0.5rem;
   }
 
-  /* Horizontal scroll row */
-  .footer-scroll {
-    position: relative;
-    overflow: hidden;
-  }
-
-  .footer-scroll::before,
-  .footer-scroll::after {
-    content: '';
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    width: 1.5rem;
-    pointer-events: none;
-    z-index: 1;
-  }
-
-  .footer-scroll::before {
-    left: 0;
-    background: linear-gradient(to right, var(--surface), transparent);
-  }
-
-  .footer-scroll::after {
-    right: 0;
-    background: linear-gradient(to left, var(--surface), transparent);
-  }
-
-  .footer-links {
-    display: flex;
-    align-items: center;
-    gap: 1.25rem;
-    overflow-x: auto;
-    scrollbar-width: none;
-    -ms-overflow-style: none;
-    padding: 0.25rem 0;
-    white-space: nowrap;
-    scroll-padding-inline: 1rem;
-  }
-
-  .footer-links::-webkit-scrollbar {
-    display: none;
-  }
+  .footer-links { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; padding: .5rem 0; }
 
   .footer-brand {
     font-weight: 700;
@@ -167,8 +126,9 @@ const links = [
   }
 
   .footer-inline-link {
-    color: var(--text-3);
-    text-decoration: none;
+    color: var(--text-2);
+    text-decoration: underline;
+    text-underline-offset: 2px;
   }
 
   .footer-inline-link:hover {

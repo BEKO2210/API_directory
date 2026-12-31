@@ -21,7 +21,7 @@ function getStyles(): { bg: string; color: string; label: string } {
   // auth
   const authStr = String(value);
   if (!authStr || authStr === '') {
-    return { bg: 'var(--green-bg)', color: 'var(--green-text)', label: 'Free' };
+    return { bg: 'var(--green-bg)', color: 'var(--green-text)', label: 'No auth' };
   }
   return { bg: 'var(--amber-bg)', color: 'var(--amber-text)', label: authStr };
 }

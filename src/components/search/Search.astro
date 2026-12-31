@@ -4,37 +4,79 @@ const base = getBaseUrl();
 ---
 
 <div id="search-container">
-  <link href={`${base}/pagefind/pagefind-ui.css`} rel="stylesheet" />
+  <link href={`${base}/pagefind/pagefind-ui.css`} rel="stylesheet"/>
+  <p id="search-status" role="status" hidden>Loading the search index…</p>
   <div id="pagefind-ui"></div>
+  <noscript><p>Search needs JavaScript. You can still browse all categories below.</p></noscript>
 </div>
 
 <script is:inline define:vars={{ base }}>
   (function () {
+    var status = document.getElementById('search-status');
+    if (!status) return;
+    status.hidden = false;
+    function failed() {
+      status.hidden = false;
+      status.textContent = 'The search index could not be loaded. Please reload or browse by category below.';
+    }
     function loadPagefind() {
       var script = document.createElement('script');
       script.src = base + '/pagefind/pagefind-ui.js';
+      script.onerror = failed;
       script.onload = function () {
-        if (typeof PagefindUI !== 'undefined') {
-          new PagefindUI({
-            element: '#pagefind-ui',
-            showSubResults: true,
-            showImages: false,
+        if (typeof PagefindUI === 'undefined') { failed(); return; }
+        try {
+          var ui = new PagefindUI({
+            element: '#pagefind-ui', showSubResults: false, showImages: false,
+            translations: { placeholder: 'Search APIs by name or use case', zero_results: 'No APIs match [SEARCH_TERM]' },
           });
-        }
+          var input = document.querySelector('#pagefind-ui input');
+          if (input) {
+            input.setAttribute('aria-label', 'Search APIs');
+            input.setAttribute('maxlength', '160');
+            var initial = new URLSearchParams(location.search).get('q');
+            if (initial && initial.trim()) ui.triggerSearch(initial.slice(0,160).trim());
+            function syncUrl() {
+              var url = new URL(location.href);
+              var query = input.value.trim();
+              if (query) url.searchParams.set('q', query);
+              else url.searchParams.delete('q');
+              history.replaceState(history.state, '', url.pathname + url.search + url.hash);
+            }
+            document.getElementById('pagefind-ui').addEventListener('input', syncUrl);
+            document.getElementById('pagefind-ui').addEventListener('click', function (event) {
+              if (event.target.closest('.pagefind-ui__search-clear')) queueMicrotask(syncUrl);
+            });
+          }
+          status.hidden = true;
+        } catch { failed(); }
       };
       document.head.appendChild(script);
     }
-    if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', loadPagefind);
-    } else {
-      loadPagefind();
-    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', loadPagefind);
+    else loadPagefind();
   })();
 </script>
 
 <style>
-  #search-container {
-    max-width: 640px;
-    margin: 0 auto;
+  #search-container { max-width: 760px; margin-inline: auto; }
+  #search-status { color: var(--text-3); text-align: center; font-size: .875rem; }
+  #pagefind-ui {
+    --pagefind-ui-scale: .95;
+    --pagefind-ui-primary: var(--blue-text);
+    --pagefind-ui-text: var(--text-1);
+    --pagefind-ui-background: var(--bg-elevated);
+    --pagefind-ui-border: var(--border);
+    --pagefind-ui-tag: var(--surface);
+    --pagefind-ui-border-width: 1px;
+    --pagefind-ui-border-radius: 12px;
+    --pagefind-ui-font: 'Geist Variable', system-ui, sans-serif;
   }
+  #pagefind-ui :global(.pagefind-ui__search-input) { font-size: 1rem; }
+  #pagefind-ui :global(.pagefind-ui__search-input::placeholder) { color: var(--text-4); opacity: 1; }
+  #pagefind-ui :global(.pagefind-ui__result) { padding-block: 1rem; }
+  #pagefind-ui :global(.pagefind-ui__result-link) { text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+  #pagefind-ui :global(.pagefind-ui__result-excerpt) { color: var(--text-2); }
+  #pagefind-ui :global(.pagefind-ui__result-excerpt mark) { background: var(--blue-bg); color: var(--blue-text); border-radius: 2px; }
+  #pagefind-ui :global(.pagefind-ui__search-clear) { color: var(--text-2); font-size: .875rem; }
 </style>

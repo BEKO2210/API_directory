@@ -25,17 +25,12 @@ const jsonLd = JSON.stringify({
   description: api.description,
   url: api.link,
   applicationCategory: api.category,
-  offers: {
-    '@type': 'Offer',
-    price: '0',
-    priceCurrency: 'USD',
-  },
 });
 ---
 
 <Page
-  title={`${api.name} API`}
-  description={`${api.name} - ${api.description}. Free ${api.category} API with ${api.https ? 'HTTPS' : 'HTTP'} support.`}
+  title={/\bapi$/i.test(api.name) ? api.name : `${api.name} API`}
+  description={`${api.name} - ${api.description}. ${api.category} API with ${api.https ? 'HTTPS' : 'HTTP'} support.`}
   jsonLd={jsonLd}
 >
   <Breadcrumb
@@ -46,8 +41,8 @@ const jsonLd = JSON.stringify({
     ]}
   />
 
-  <article>
-    <h1 style="font-size: 2rem; font-weight: 700; color: var(--text-1); margin: 0 0 1rem;">
+  <article data-pagefind-body>
+    <h1 data-pagefind-meta="title" style="font-size: 2rem; font-weight: 700; color: var(--text-1); margin: 0 0 1rem;">
       {api.name}
     </h1>
 
@@ -64,14 +59,14 @@ const jsonLd = JSON.stringify({
     </p>
 
     <!-- Actions -->
-    <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 2.5rem;">
+    <div data-pagefind-ignore style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 2.5rem;">
       <a
         href={api.link}
         target="_blank"
         rel="noopener noreferrer"
         class="cta-button"
       >
-        Visit API
+        Visit API website
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
           <polyline points="15 3 21 3 21 9"></polyline>
@@ -84,7 +79,7 @@ const jsonLd = JSON.stringify({
         rel="noopener noreferrer"
         class="cta-button cta-button--ghost"
       >
-        Report Issue
+        Report an issue
       </a>
     </div>
 
@@ -98,7 +93,7 @@ const jsonLd = JSON.stringify({
         max-width: 480px;
       "
     >
-      <div style="display: grid; grid-template-columns: 140px 1fr;">
+      <div style="display: grid; grid-template-columns: minmax(100px, 30%) minmax(0, 1fr);">
         <div style="padding: 0.75rem 1rem; background: var(--surface); font-size: 0.8125rem; font-weight: 600; color: var(--text-2); border-bottom: 1px solid var(--border);">
           Category
         </div>
@@ -134,7 +129,7 @@ const jsonLd = JSON.stringify({
     <!-- API URL -->
     <div style="margin-bottom: 3rem;">
       <p style="font-size: 0.8125rem; font-weight: 600; color: var(--text-3); margin: 0 0 0.5rem; text-transform: uppercase; letter-spacing: 0.05em;">
-        API Endpoint
+        Website or documentation URL
       </p>
       <code
         style="
@@ -156,7 +151,7 @@ const jsonLd = JSON.stringify({
     <!-- Related -->
     {
       related.length > 0 && (
-        <section>
+        <section data-pagefind-ignore>
           <h2
             style="
               font-size: 1.25rem;
@@ -170,7 +165,7 @@ const jsonLd = JSON.stringify({
           <div
             style="
               display: grid;
-              grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+              grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
               gap: 1rem;
             "
           >

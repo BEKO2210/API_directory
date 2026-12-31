@@ -10,7 +10,7 @@ const stats = getSiteStats();
 const categories = getAllCategories();
 const base = getBaseUrl();
 
-const description = `Browse, search and filter ${stats.totalAPIs.toLocaleString()}+ free public APIs across ${stats.totalCategories}+ categories. The most complete directory of open APIs for developers.`;
+const description = `Browse, search and filter ${stats.totalAPIs.toLocaleString()}+ free public APIs across ${stats.totalCategories}+ categories. A community-powered directory for developers.`;
 
 const jsonLd = JSON.stringify({
   '@context': 'https://schema.org',
@@ -36,7 +36,7 @@ const jsonLd = JSON.stringify({
     <div
       class="container"
       style="
-        max-width: 640px;
+        width: min(calc(100% - 2rem), 640px);
         text-align: center;
         padding: 2.5rem;
         background: var(--surface);
@@ -55,7 +55,7 @@ const jsonLd = JSON.stringify({
         Want to add your API?
       </h2>
       <p style="font-size: 0.9375rem; color: var(--text-3); margin: 0 0 1.25rem;">
-        Submit a new free public API via our issue form — it gets added automatically on the next build.
+        Submit a new free public API via our issue form — eligible submissions are processed by our catalog workflow.
       </p>
       <a
         href={`${base}/submit`}
