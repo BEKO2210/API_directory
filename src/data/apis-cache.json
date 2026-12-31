@@ -2,7 +2,7 @@
   "meta": {
     "totalAPIs": 2991,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-31T09:58:23.582Z"
+    "lastUpdated": "2026-12-31T15:34:52.843Z"
   },
   "categories": [
     {
@@ -16561,9 +16561,9 @@
           "slug": "jobs-techrole-index"
         },
         {
-          "name": "The Jobs",
-          "link": "https://rapidapi.com/thejobsapi/api/the-jobs-api-us-canada-job-search",
-          "description": "US and Canada employer jobs, search and change feeds; 250 free records per month",
+          "name": "The Jobs API",
+          "link": "https://thejobsapi.com/docs",
+          "description": "Search employer jobs by country and track changes. Free US sample, API key for live data.",
           "auth": "apiKey",
           "https": true,
           "cors": "no",
