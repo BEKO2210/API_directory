@@ -22,6 +22,9 @@ jobs:
 
       - run: pnpm install --frozen-lockfile
 
+      - name: Test catalog refresh
+        run: node --experimental-strip-types --test scripts/fetch-apis.test.ts
+
       - name: Build
         run: pnpm run build
 

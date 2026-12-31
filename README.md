@@ -89,8 +89,9 @@ pnpm dev          # Start dev server at localhost:4321
 ```
 
 ```bash
-pnpm build        # Production build (1,481 static pages)
+pnpm build        # Production build and Pagefind search index
 pnpm preview      # Preview production build locally
+node --experimental-strip-types --test scripts/fetch-apis.test.ts # Catalog refresh tests
 ```
 
 </details>
