@@ -6,14 +6,15 @@ const filters = [
   { id: 'noauth', label: 'No auth' }, { id: 'cors', label: 'CORS' },
 ];
 ---
-<div id="filter-bar" hidden>
+<div id="filter-bar">
   <div class="filter-options">
     <label class="sr-only" for="category-api-query">Search APIs in this category</label>
-    <input id="category-api-query" type="search" placeholder="Search within this category…" autocomplete="off"/>
+    <input id="category-api-query" type="search" placeholder="Search within this category…" autocomplete="off" disabled/>
     <div class="filter-chips" role="group" aria-label="Filter APIs">
-      {filters.map((filter) => <button class="filter-chip" data-filter={filter.id} type="button" aria-pressed={filter.id === 'all' ? 'true' : 'false'}>{filter.label}</button>)}
+      {filters.map((filter) => <button class="filter-chip" data-filter={filter.id} type="button" disabled aria-pressed={filter.id === 'all' ? 'true' : 'false'}>{filter.label}</button>)}
     </div>
   </div>
+  <noscript><p class="filter-no-js">Enable JavaScript to search and filter the list.</p></noscript>
   <p id="filter-count" role="status">Showing {totalCount} of {totalCount} APIs</p>
   <div id="filter-empty" hidden>
     <p>No APIs match your search and filters.</p>
@@ -28,6 +29,8 @@ const filters = [
   #category-api-query::placeholder { color: var(--text-4); opacity: 1; }
   .filter-chip { padding: .5rem .8rem; border-radius: var(--r-full); border: 1px solid var(--border); background: var(--bg-elevated); color: var(--text-2); font-size: .8125rem; font-weight: 550; cursor: pointer; white-space: nowrap; }
   .filter-chip[aria-pressed='true'] { background: var(--text-1); color: var(--bg); border-color: var(--text-1); }
+  .filter-no-js { color: var(--text-2); font-size: .8125rem; margin: .65rem 0 0; }
+  .filter-chip:disabled, #category-api-query:disabled { cursor: not-allowed; opacity: .8; }
   #filter-count { color: var(--text-2); font-size: .8125rem; margin: .65rem 0 0; }
   #filter-empty { color: var(--text-2); text-align: center; padding: 1.5rem .5rem; }
   #filter-empty p { margin: 0 0 .5rem; }
@@ -75,7 +78,8 @@ const filters = [
     input.addEventListener('input', apply);
     input.addEventListener('search', apply);
     reset.addEventListener('click', function () { input.value = ''; activeFilters.clear(); apply(); input.focus(); });
-    panel.hidden = false;
+    input.disabled = false;
+    chips.forEach(function (chip) { chip.disabled = false; });
     apply();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initCategoryFilters);
