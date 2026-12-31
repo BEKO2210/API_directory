@@ -1530,6 +1530,14 @@
         "link": "https://malware-families-catalog.systemhelpdesk.com/api"
       },
       "source_issue": 198
+    },
+    {
+      "name": "The Jobs",
+      "fields": {
+        "name": "The Jobs API",
+        "link": "https://thejobsapi.com/docs",
+        "description": "Search employer jobs by country and track changes. Free US sample, API key for live data."
+      }
     }
   ]
 }
