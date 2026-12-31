@@ -34,7 +34,7 @@ const filters = [
   #filter-reset { color: var(--blue-text); text-decoration: underline; text-underline-offset: 3px; font-weight: 600; cursor: pointer; }
 </style>
 <script is:inline define:vars={{ totalCount }}>
-  (function () {
+  function initCategoryFilters() {
     var panel = document.getElementById('filter-bar');
     var input = document.getElementById('category-api-query');
     var count = document.getElementById('filter-count');
@@ -77,5 +77,7 @@ const filters = [
     reset.addEventListener('click', function () { input.value = ''; activeFilters.clear(); apply(); input.focus(); });
     panel.hidden = false;
     apply();
-  })();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initCategoryFilters);
+  else initCategoryFilters();
 </script>
