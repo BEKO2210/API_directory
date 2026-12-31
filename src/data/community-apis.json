@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2026-12-31T01:14:24.722Z"
+    "lastUpdated": "2026-12-31T06:42:44.517Z"
   },
   "add": [
     {
@@ -1520,6 +1520,16 @@
       "https": true,
       "cors": "unknown",
       "source_issue": 253
+    },
+    {
+      "name": "FreshRemoteRoles",
+      "link": "https://freshremoteroles.com/developers/api",
+      "description": "Jobs checked for fully remote work, directly from company career pages",
+      "category": "Jobs",
+      "auth": "",
+      "https": true,
+      "cors": "yes",
+      "source_issue": 255
     }
   ],
   "remove": [],

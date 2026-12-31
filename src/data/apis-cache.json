@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2990,
+    "totalAPIs": 2991,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-31T01:14:24.911Z"
+    "lastUpdated": "2026-12-31T06:42:44.718Z"
   },
   "categories": [
     {
@@ -16685,6 +16685,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://jobpup.com/agents"
+        },
+        {
+          "name": "FreshRemoteRoles",
+          "slug": "jobs-freshremoteroles",
+          "description": "Jobs checked for fully remote work, directly from company career pages",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://freshremoteroles.com/developers/api"
         }
       ]
     },
