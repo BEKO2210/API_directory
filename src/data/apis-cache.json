@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2991,
+    "totalAPIs": 2994,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-31T15:35:47.676Z"
+    "lastUpdated": "2026-12-31T15:47:42.979Z"
   },
   "categories": [
     {
@@ -34,7 +34,7 @@
           "auth": "No",
           "https": true,
           "cors": "no",
-          "slug": "animals-cat-facts"
+          "slug": "animals-cat-facts-alexwohlbruck-github-io-7f1c58f0bf"
         },
         {
           "name": "Cat Facts",
@@ -61,7 +61,7 @@
           "auth": "No",
           "https": true,
           "cors": "yes",
-          "slug": "animals-dog-facts"
+          "slug": "animals-dog-facts-dukengn-github-io-4c179ee27a"
         },
         {
           "name": "Dog Facts",
@@ -667,7 +667,7 @@
           "auth": "",
           "https": true,
           "cors": "yes",
-          "link": "https://malware-families-catalog.systemhelpdesk.com/api/openapi.json"
+          "link": "https://malware-families-catalog.systemhelpdesk.com/api"
         }
       ]
     },
@@ -1397,6 +1397,15 @@
           "https": true,
           "cors": "unknown",
           "link": "https://qnova.app/api/network"
+        },
+        {
+          "name": "TronixRent",
+          "slug": "blockchain-tronixrent",
+          "description": "Read public TRON Energy and Bandwidth rental quotes; renting resources is paid.",
+          "auth": "",
+          "https": true,
+          "cors": "no",
+          "link": "https://tronix.rent/v1/dashboard"
         }
       ]
     },
@@ -2579,6 +2588,15 @@
           "https": true,
           "cors": "unknown",
           "link": "https://payappcheck.com/api"
+        },
+        {
+          "name": "Revenue Scout MCP",
+          "slug": "business-revenue-scout-mcp",
+          "description": "Read saved leads and replies free via MCP; new searches use credits (2,000 once, then paid).",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "link": "https://revenuescout.ai/product/agents"
         }
       ]
     },
@@ -2836,7 +2854,7 @@
           "auth": "No",
           "https": true,
           "cors": "unknown",
-          "slug": "calendar-non-working-days"
+          "slug": "calendar-non-working-days-github-com-65ebd8b090"
         },
         {
           "name": "Non-Working Days",
@@ -6706,7 +6724,7 @@
           "auth": "No",
           "https": true,
           "cors": "yes",
-          "slug": "development-qr-code"
+          "slug": "development-qr-code-qrtag-net-0e3b88e4e7"
         },
         {
           "name": "QR code",
@@ -11247,7 +11265,7 @@
           "description": "Free UK bridging finance API for indicative quotes and scenarios",
           "auth": "",
           "https": true,
-          "cors": "unknown",
+          "cors": "no",
           "link": "https://deedarc.com/rest-api/"
         }
       ]
@@ -12664,7 +12682,7 @@
           "auth": "apiKey",
           "https": true,
           "cors": "no",
-          "slug": "games-comics-steam"
+          "slug": "games-comics-steam-steamapi-xpaw-me-3dc91de5f1"
         },
         {
           "name": "Steam",
@@ -12925,8 +12943,8 @@
           "slug": "geocoding-17nas"
         },
         {
-          "name": "IPstack",
-          "link": "https://ipstack.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers",
+          "name": "ipstack",
+          "link": "https://ipstack.com/",
           "description": "Locate and identify website visitors by IP address",
           "auth": "apiKey",
           "https": true,
@@ -13535,15 +13553,6 @@
           "https": true,
           "cors": "yes",
           "slug": "geocoding-ipsnapshot"
-        },
-        {
-          "name": "ipstack",
-          "link": "https://ipstack.com/",
-          "description": "Locate and identify website visitors by IP address",
-          "auth": "apiKey",
-          "https": true,
-          "cors": "unknown",
-          "slug": "geocoding-ipstack"
         },
         {
           "name": "ipwhois",
@@ -15097,7 +15106,7 @@
           "auth": "No",
           "https": true,
           "cors": "unknown",
-          "slug": "government-open-government-mexico"
+          "slug": "government-open-government-mexico-inegi-org-mx-c588d3ea43"
         },
         {
           "name": "Open Government, Mexico",
@@ -15670,7 +15679,7 @@
           "auth": "No",
           "https": true,
           "cors": "yes",
-          "slug": "health-covid-19"
+          "slug": "health-covid-19-covid19api-com-3b891ffd72"
         },
         {
           "name": "Covid-19",
@@ -17447,6 +17456,15 @@
           "https": true,
           "cors": "unknown",
           "link": "https://api.yisama.asia/"
+        },
+        {
+          "name": "SandBase",
+          "slug": "machine-learning-sandbase",
+          "description": "AI models and data APIs; 100 free calls/day on eligible data APIs per organization.",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "link": "https://www.sandbase.ai/docs/getting-started/quickstart"
         }
       ]
     },
@@ -20899,7 +20917,7 @@
           "auth": "No",
           "https": true,
           "cors": "no",
-          "slug": "science-math-spacex"
+          "slug": "science-math-spacex-github-com-0b317af6ec"
         },
         {
           "name": "SpaceX",
@@ -23840,6 +23858,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://biking.network/mcp/"
+        },
+        {
+          "name": "SportsDataHQ",
+          "slug": "sports-fitness-sportsdatahq",
+          "description": "Stats and play-by-play for nine sports via REST and MCP; 1,000 free credits/month.",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "link": "https://sportsdatahq.com/docs"
         }
       ]
     },
@@ -25420,7 +25447,7 @@
           "auth": "apiKey",
           "https": true,
           "cors": "unknown",
-          "slug": "transportation-transport-for-switzerland"
+          "slug": "transportation-transport-for-switzerland-opentransportdata-swiss-cc27fc0b34"
         },
         {
           "name": "Transport for Switzerland",
@@ -25438,7 +25465,7 @@
           "auth": "apiKey",
           "https": false,
           "cors": "unknown",
-          "slug": "transportation-transport-for-the-netherlands"
+          "slug": "transportation-transport-for-the-netherlands-ns-nl-b3103e6b4c"
         },
         {
           "name": "Transport for The Netherlands",
@@ -26473,7 +26500,7 @@
           "auth": "No",
           "https": true,
           "cors": "yes",
-          "slug": "video-swapi"
+          "slug": "video-swapi-swapi-dev-d4386d3915"
         },
         {
           "name": "SWAPI",

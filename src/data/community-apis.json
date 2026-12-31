@@ -1530,6 +1530,43 @@
       "https": true,
       "cors": "yes",
       "source_issue": 255
+    },
+    {
+      "name": "SportsDataHQ",
+      "link": "https://sportsdatahq.com/docs",
+      "description": "Stats and play-by-play for nine sports via REST and MCP; 1,000 free credits/month.",
+      "category": "Sports & Fitness",
+      "auth": "apiKey",
+      "https": true,
+      "cors": "unknown",
+      "source_issue": 199
+    },
+    {
+      "name": "TronixRent",
+      "link": "https://tronix.rent/v1/dashboard",
+      "description": "Read public TRON Energy and Bandwidth rental quotes; renting resources is paid.",
+      "category": "Blockchain",
+      "auth": "",
+      "https": true,
+      "cors": "no"
+    },
+    {
+      "name": "Revenue Scout MCP",
+      "link": "https://revenuescout.ai/product/agents",
+      "description": "Read saved leads and replies free via MCP; new searches use credits (2,000 once, then paid).",
+      "category": "Business",
+      "auth": "apiKey",
+      "https": true,
+      "cors": "unknown"
+    },
+    {
+      "name": "SandBase",
+      "link": "https://www.sandbase.ai/docs/getting-started/quickstart",
+      "description": "AI models and data APIs; 100 free calls/day on eligible data APIs per organization.",
+      "category": "Machine Learning",
+      "auth": "apiKey",
+      "https": true,
+      "cors": "unknown"
     }
   ],
   "remove": [],

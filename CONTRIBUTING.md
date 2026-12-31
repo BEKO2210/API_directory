@@ -20,6 +20,12 @@ Want to add a new free public API to the directory?
 3. Fill in the required fields (name, URL, description, category, auth, HTTPS, CORS)
 4. The API will be automatically added on the next workflow run if all fields are valid
 
+### Free access and limits
+
+The directory is for APIs with useful functionality that remains available without payment. A free API key, account requirement, recurring free quota, or permanently available free endpoint is fine. A one-time trial or welcome-credit grant alone does not establish ongoing free access.
+
+If only certain endpoints, data, or operations are free, describe that scope and any documented limits in the entry. Clearly distinguish metered or paid features from the free functionality. Include links to official API documentation and, where available, pricing or quota details in the issue or PR so maintainers can verify the claim.
+
 ## Direct Contributions via Pull Request
 
 For more complex changes, you can submit a PR directly:
