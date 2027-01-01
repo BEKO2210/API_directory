@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 3000,
+    "totalAPIs": 3001,
     "totalCategories": 51,
-    "lastUpdated": "2027-01-01T09:42:26.067Z"
+    "lastUpdated": "2027-01-01T17:02:14.749Z"
   },
   "categories": [
     {
@@ -25700,6 +25700,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://usdotradar.com/fmcsa-carrier-api/"
+        },
+        {
+          "name": "CarrierProspects Carrier Signals",
+          "slug": "transportation-carrierprospects-carrier-signals",
+          "description": "Daily US motor carrier registration, authority and insurance filing signals by state",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "link": "https://carrierprospects.com/developers"
         }
       ]
     },

@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2027-01-01T09:42:25.677Z"
+    "lastUpdated": "2027-01-01T17:02:14.473Z"
   },
   "add": [
     {
@@ -1627,6 +1627,16 @@
       "https": true,
       "cors": "yes",
       "source_issue": 265
+    },
+    {
+      "name": "CarrierProspects Carrier Signals",
+      "link": "https://carrierprospects.com/developers",
+      "description": "Daily US motor carrier registration, authority and insurance filing signals by state",
+      "category": "Transportation",
+      "auth": "apiKey",
+      "https": true,
+      "cors": "no",
+      "source_issue": 266
     }
   ],
   "remove": [],
