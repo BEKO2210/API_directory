@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2027-01-01T00:07:37.631Z"
+    "lastUpdated": "2027-01-01T00:41:46.014Z"
   },
   "add": [
     {
@@ -1587,6 +1587,16 @@
       "https": true,
       "cors": "yes",
       "source_issue": 261
+    },
+    {
+      "name": "Vaneform Website Traffic API",
+      "link": "https://vaneform.com/docs/api",
+      "description": "Look up estimated website traffic, domain registration data and popularity rank by domain",
+      "category": "Business",
+      "auth": "apiKey",
+      "https": true,
+      "cors": "unknown",
+      "source_issue": 262
     }
   ],
   "remove": [],

@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2996,
+    "totalAPIs": 2997,
     "totalCategories": 51,
-    "lastUpdated": "2027-01-01T00:07:37.866Z"
+    "lastUpdated": "2027-01-01T00:41:46.294Z"
   },
   "categories": [
     {
@@ -2597,6 +2597,15 @@
           "https": true,
           "cors": "unknown",
           "link": "https://revenuescout.ai/product/agents"
+        },
+        {
+          "name": "Vaneform Website Traffic API",
+          "slug": "business-vaneform-website-traffic-api",
+          "description": "Look up estimated website traffic, domain registration data and popularity rank by domain",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "link": "https://vaneform.com/docs/api"
         }
       ]
     },
