@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2027-01-01T09:16:31.487Z"
+    "lastUpdated": "2027-01-01T09:42:25.677Z"
   },
   "add": [
     {
@@ -1617,6 +1617,16 @@
       "https": true,
       "cors": "yes",
       "source_issue": 264
+    },
+    {
+      "name": "Dutch NT2 State Exam Calendar",
+      "link": "https://inburgering-examen.nl/staatsexamen-nt2/rooster/#api",
+      "description": "Find NT2 B1 and B2 registration deadlines, exam dates and planned result dates by skill.",
+      "category": "Open Data",
+      "auth": "",
+      "https": true,
+      "cors": "yes",
+      "source_issue": 265
     }
   ],
   "remove": [],

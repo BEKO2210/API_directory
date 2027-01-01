@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2999,
+    "totalAPIs": 3000,
     "totalCategories": 51,
-    "lastUpdated": "2027-01-01T09:16:31.724Z"
+    "lastUpdated": "2027-01-01T09:42:26.067Z"
   },
   "categories": [
     {
@@ -19400,6 +19400,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://einbuergerungstest-pruefung.de/einbuergerungstest/ergebnis/#api"
+        },
+        {
+          "name": "Dutch NT2 State Exam Calendar",
+          "slug": "open-data-dutch-nt2-state-exam-calendar",
+          "description": "Find NT2 B1 and B2 registration deadlines, exam dates and planned result dates by skill.",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://inburgering-examen.nl/staatsexamen-nt2/rooster/#api"
         }
       ]
     },
