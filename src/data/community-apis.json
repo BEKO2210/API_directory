@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2027-01-01T01:59:20.940Z"
+    "lastUpdated": "2027-01-01T09:16:31.487Z"
   },
   "add": [
     {
@@ -1607,6 +1607,16 @@
       "https": true,
       "cors": "yes",
       "source_issue": 263
+    },
+    {
+      "name": "MTG Deck With",
+      "link": "https://mtg.deck-with.com/developers",
+      "description": "Competitive Magic: The Gathering decks by card, metagames and tournament decklists",
+      "category": "Games & Comics",
+      "auth": "",
+      "https": true,
+      "cors": "yes",
+      "source_issue": 264
     }
   ],
   "remove": [],

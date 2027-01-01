@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2998,
+    "totalAPIs": 2999,
     "totalCategories": 51,
-    "lastUpdated": "2027-01-01T01:59:21.165Z"
+    "lastUpdated": "2027-01-01T09:16:31.724Z"
   },
   "categories": [
     {
@@ -12944,6 +12944,15 @@
           "https": true,
           "cors": "no",
           "link": "https://bitsandbobbers.com/docs"
+        },
+        {
+          "name": "MTG Deck With",
+          "slug": "games-comics-mtg-deck-with",
+          "description": "Competitive Magic: The Gathering decks by card, metagames and tournament decklists",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://mtg.deck-with.com/developers"
         }
       ]
     },
