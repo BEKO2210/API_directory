@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2997,
+    "totalAPIs": 2998,
     "totalCategories": 51,
-    "lastUpdated": "2027-01-01T00:41:46.294Z"
+    "lastUpdated": "2027-01-01T01:59:21.165Z"
   },
   "categories": [
     {
@@ -17483,6 +17483,15 @@
           "https": true,
           "cors": "unknown",
           "link": "https://www.sandbase.ai/docs/getting-started/quickstart"
+        },
+        {
+          "name": "MartLLM Price API",
+          "slug": "machine-learning-martllm-price-api",
+          "description": "Live prices for 1,000 AI video, image, audio and text models as JSON, no key or account needed",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://martllm.com/docs/price-api?ref=agent:api-directory"
         }
       ]
     },

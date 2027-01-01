@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2027-01-01T00:41:46.014Z"
+    "lastUpdated": "2027-01-01T01:59:20.940Z"
   },
   "add": [
     {
@@ -1597,6 +1597,16 @@
       "https": true,
       "cors": "unknown",
       "source_issue": 262
+    },
+    {
+      "name": "MartLLM Price API",
+      "link": "https://martllm.com/docs/price-api?ref=agent:api-directory",
+      "description": "Live prices for 1,000 AI video, image, audio and text models as JSON, no key or account needed",
+      "category": "Machine Learning",
+      "auth": "",
+      "https": true,
+      "cors": "yes",
+      "source_issue": 263
     }
   ],
   "remove": [],
