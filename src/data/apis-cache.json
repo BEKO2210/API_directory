@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 2995,
+    "totalAPIs": 2996,
     "totalCategories": 51,
-    "lastUpdated": "2026-12-31T17:43:12.663Z"
+    "lastUpdated": "2027-01-01T00:07:37.866Z"
   },
   "categories": [
     {
@@ -27263,6 +27263,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://waterdamagerestorationplanotexas.com/data/flood-api/"
+        },
+        {
+          "name": "Festival Weather API",
+          "slug": "weather-festival-weather-api",
+          "description": "Compare 20 years of historical weather and three-day temperature swings for 25 festivals.",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://festivalraveoutfits.com/data/festival-weather-api/"
         }
       ]
     }
