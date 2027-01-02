@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 3024,
+    "totalAPIs": 3025,
     "totalCategories": 51,
-    "lastUpdated": "2027-01-02T05:11:41.293Z"
+    "lastUpdated": "2027-01-02T09:39:07.570Z"
   },
   "categories": [
     {
@@ -19562,6 +19562,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://inburgering-examen.nl/staatsexamen-nt2/rooster/#api"
+        },
+        {
+          "name": "French Civic Exam List Crosswalk",
+          "slug": "open-data-french-civic-exam-list-crosswalk",
+          "description": "Match question positions across the CSP, CR and naturalisation lists by anonymous identifier.",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://examen-civique-test.fr/questions/#api"
         }
       ]
     },
