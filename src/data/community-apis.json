@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2027-01-02T12:08:12.988Z"
+    "lastUpdated": "2027-01-02T14:36:14.317Z"
   },
   "add": [
     {
@@ -1716,6 +1716,16 @@
       "auth": "",
       "https": true,
       "cors": "yes"
+    },
+    {
+      "name": "TypeMosaic Practice Catalog",
+      "link": "https://typemosaic.com/openapi.json",
+      "description": "Read-only catalog of Chinese typing exercises, input guides, benchmarks, and teacher resources.",
+      "category": "Documents & Productivity",
+      "auth": "",
+      "https": true,
+      "cors": "yes",
+      "source_issue": 276
     }
   ],
   "remove": [],

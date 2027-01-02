@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 3030,
+    "totalAPIs": 3031,
     "totalCategories": 51,
-    "lastUpdated": "2027-01-02T12:51:28.142Z"
+    "lastUpdated": "2027-01-02T14:36:15.139Z"
   },
   "categories": [
     {
@@ -8789,6 +8789,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://iphonedocumentscanner.com/paper-size-api"
+        },
+        {
+          "name": "TypeMosaic Practice Catalog",
+          "slug": "documents-productivity-typemosaic-practice-catalog",
+          "description": "Read-only catalog of Chinese typing exercises, input guides, benchmarks, and teacher resources.",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://typemosaic.com/openapi.json"
         }
       ]
     },
