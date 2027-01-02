@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2027-01-02T11:30:13.304Z"
+    "lastUpdated": "2027-01-02T12:04:52.263Z"
   },
   "add": [
     {
@@ -1687,6 +1687,16 @@
       "https": true,
       "cors": "no",
       "source_issue": 272
+    },
+    {
+      "name": "Paper Size API",
+      "link": "https://iphonedocumentscanner.com/paper-size-api",
+      "description": "Paper and envelope sizes in mm, inches, points and pixels at any DPI, plus photo print size",
+      "category": "Documents & Productivity",
+      "auth": "",
+      "https": true,
+      "cors": "yes",
+      "source_issue": 273
     }
   ],
   "remove": [],

@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 3027,
+    "totalAPIs": 3028,
     "totalCategories": 51,
-    "lastUpdated": "2027-01-02T11:30:13.488Z"
+    "lastUpdated": "2027-01-02T12:04:52.526Z"
   },
   "categories": [
     {
@@ -8762,6 +8762,15 @@
           "https": true,
           "cors": "unknown",
           "link": "https://mcp.homechecker.com.au/openapi.json"
+        },
+        {
+          "name": "Paper Size API",
+          "slug": "documents-productivity-paper-size-api",
+          "description": "Paper and envelope sizes in mm, inches, points and pixels at any DPI, plus photo print size",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://iphonedocumentscanner.com/paper-size-api"
         }
       ]
     },
