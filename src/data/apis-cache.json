@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 3026,
+    "totalAPIs": 3027,
     "totalCategories": 51,
-    "lastUpdated": "2027-01-02T11:23:56.925Z"
+    "lastUpdated": "2027-01-02T11:30:13.488Z"
   },
   "categories": [
     {
@@ -5081,6 +5081,15 @@
           "https": true,
           "cors": "unknown",
           "link": "https://neomundi.io/verified-ai-evidence/"
+        },
+        {
+          "name": "TOTAME Lead Outcome Audit",
+          "slug": "data-validation-totame-lead-outcome-audit",
+          "description": "Audits anonymised lead CSVs for missing, duplicate, unknown and notification issues.",
+          "auth": "",
+          "https": true,
+          "cors": "no",
+          "link": "https://totame.com/docs/public/API.md"
         }
       ]
     },
