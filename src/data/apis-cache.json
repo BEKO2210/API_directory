@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 3029,
+    "totalAPIs": 3030,
     "totalCategories": 51,
-    "lastUpdated": "2027-01-02T12:08:13.217Z"
+    "lastUpdated": "2027-01-02T12:51:28.142Z"
   },
   "categories": [
     {
@@ -5099,6 +5099,15 @@
           "https": true,
           "cors": "no",
           "link": "https://totame.com/docs/public/API.md"
+        },
+        {
+          "name": "PolicyWorks Global Tax ID Validator",
+          "slug": "data-validation-policyworks-global-tax-id-validator",
+          "description": "Checks tax and company registration ID formats and checksums, not government registries. Free without a key for 10 checks per IP per UTC day; paid packs for more.",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://tax-id.policyworks.com.au/"
         }
       ]
     },
