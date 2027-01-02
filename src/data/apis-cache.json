@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 3025,
+    "totalAPIs": 3026,
     "totalCategories": 51,
-    "lastUpdated": "2027-01-02T09:39:07.570Z"
+    "lastUpdated": "2027-01-02T11:23:56.925Z"
   },
   "categories": [
     {
@@ -19571,6 +19571,15 @@
           "https": true,
           "cors": "yes",
           "link": "https://examen-civique-test.fr/questions/#api"
+        },
+        {
+          "name": "Finance Clearly UK Payment Practices",
+          "slug": "open-data-finance-clearly-uk-payment-practices",
+          "description": "UK payment practices data 2017 to 2026 as JSON. Free, no key, no sign-up, CC BY 4.0",
+          "auth": "",
+          "https": true,
+          "cors": "yes",
+          "link": "https://financeclearly.com/payment-practices-api/"
         }
       ]
     },

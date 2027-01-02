@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2027-01-02T09:39:07.305Z"
+    "lastUpdated": "2027-01-02T11:23:56.754Z"
   },
   "add": [
     {
@@ -1667,6 +1667,16 @@
       "https": true,
       "cors": "yes",
       "source_issue": 270
+    },
+    {
+      "name": "Finance Clearly UK Payment Practices",
+      "link": "https://financeclearly.com/payment-practices-api/",
+      "description": "UK payment practices data 2017 to 2026 as JSON. Free, no key, no sign-up, CC BY 4.0",
+      "category": "Open Data",
+      "auth": "",
+      "https": true,
+      "cors": "yes",
+      "source_issue": 271
     }
   ],
   "remove": [],
