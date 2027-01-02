@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2027-01-01T17:02:14.473Z"
+    "lastUpdated": "2027-01-02T03:22:54.343Z"
   },
   "add": [
     {
@@ -1637,6 +1637,16 @@
       "https": true,
       "cors": "no",
       "source_issue": 266
+    },
+    {
+      "name": "PredictAsiaX",
+      "link": "https://docs.predictasiax.com/prediction-market-api-guide",
+      "description": "Prediction market prices, rules, order books and price history. Reading needs no key.",
+      "category": "Finance",
+      "auth": "",
+      "https": true,
+      "cors": "no",
+      "source_issue": 267
     }
   ],
   "remove": [],

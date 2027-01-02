@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 3001,
+    "totalAPIs": 3023,
     "totalCategories": 51,
-    "lastUpdated": "2027-01-01T17:02:14.749Z"
+    "lastUpdated": "2027-01-02T03:22:54.833Z"
   },
   "categories": [
     {
@@ -829,6 +829,15 @@
           "slug": "art-design-harvard-art-museums"
         },
         {
+          "name": "Horrd",
+          "link": "https://horrd.com/developers/",
+          "description": "Search 3D models and PBR textures by provider and retrieve previews, licenses and file URLs",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "art-design-horrd"
+        },
+        {
           "name": "Icon Horse",
           "link": "https://icon.horse",
           "description": "Favicons for any website, with fallbacks",
@@ -1421,6 +1430,15 @@
           "https": true,
           "cors": "no",
           "slug": "books-a-b-blia-digital"
+        },
+        {
+          "name": "Akıl Kuran",
+          "link": "https://github.com/alitura1/akilkuran-api",
+          "description": "Quran text, Turkish translations, word analysis, Arabic roots and classical dictionaries",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "books-ak-l-kuran"
         },
         {
           "name": "Al Montaka",
@@ -4016,6 +4034,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "cryptocurrency-kucoin"
+        },
+        {
+          "name": "LASIIMOV Rug Check",
+          "link": "https://lasiimov.com/developers",
+          "description": "Rug-pull warning signs of any memecoin, badge image and daily crash data",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "cryptocurrency-lasiimov-rug-check"
         },
         {
           "name": "Leverage Ceiling",
@@ -6817,6 +6844,15 @@
           "slug": "development-qrdx"
         },
         {
+          "name": "QRHold",
+          "link": "https://qrhold.com/qr-code-api",
+          "description": "Free QR code images as PNG or SVG from a GET request, with custom size, colors, margin and ECC",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "development-qrhold"
+        },
+        {
           "name": "QRlanza",
           "link": "https://qrlanza.com/free-qr-code-api",
           "description": "Static QR codes as SVG or PNG from one GET request, with size, colors and error correction",
@@ -6842,6 +6878,15 @@
           "https": true,
           "cors": "no",
           "slug": "development-quantumrand"
+        },
+        {
+          "name": "Querit",
+          "link": "https://www.querit.ai/en/docs/reference/post",
+          "description": "Search the web with site, language and date filters and extract page contents",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "slug": "development-querit"
         },
         {
           "name": "QuickChart",
@@ -7241,7 +7286,7 @@
         },
         {
           "name": "SolidPing",
-          "link": "https://docs.solidping.io/docs/api",
+          "link": "https://docs.solidping.io/api",
           "description": "Create and run uptime checks, read results and incidents, manage status pages, with a free tier",
           "auth": "apiKey",
           "https": true,
@@ -9298,6 +9343,15 @@
           "slug": "entertainment-anycrap"
         },
         {
+          "name": "Blablagues",
+          "link": "https://www.blablagues.net/api.html",
+          "description": "Random jokes, funny pictures, videos and odd news in French",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "entertainment-blablagues"
+        },
+        {
           "name": "Bucketlist Dream of the Day",
           "link": "https://bucketlist.nl/samenwerken?lang=en#droom-van-de-dag",
           "description": "Daily travel and life-experience inspiration with canonical links and images",
@@ -9619,6 +9673,15 @@
           "slug": "environment-kanari"
         },
         {
+          "name": "Landfill Near Me",
+          "link": "https://landfill-near-me.com/data/api/",
+          "description": "US landfills, transfer stations and drop-off sites by coordinates or ZIP",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "environment-landfill-near-me"
+        },
+        {
           "name": "Luchtmeetnet",
           "link": "https://api-docs.luchtmeetnet.nl/",
           "description": "Predicted and actual air quality components for The Netherlands (RIVM)",
@@ -9884,6 +9947,15 @@
           "https": true,
           "cors": "yes",
           "slug": "events-suumer"
+        },
+        {
+          "name": "The Local Swell",
+          "link": "https://thelocalswell.com/about",
+          "description": "Live verified local events across 42 US & Gulf metros via JSON, OpenAPI 3.1, RSS and MCP",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "events-the-local-swell"
         },
         {
           "name": "Things To Do",
@@ -10297,6 +10369,15 @@
           "slug": "finance-fed-treasury"
         },
         {
+          "name": "Feel",
+          "link": "https://feel.cash/agents",
+          "description": "Buy and sell quotes for tokenized US stocks, compared across issuers and chains",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "finance-feel"
+        },
+        {
           "name": "Filingrail",
           "link": "https://rapidapi.com/hudson-enterprises-llc-hudson-enterprises-llc-default/api/filingrail",
           "description": "SEC EDGAR filings, XBRL financials, Form 4 insider trades, 8-K events and 13F holdings",
@@ -10513,6 +10594,15 @@
           "slug": "finance-ig"
         },
         {
+          "name": "Index One",
+          "link": "https://indexone.io/docs/start/quickstart",
+          "description": "Build, backtest and run rules-based stock and ETF indices, with values, holdings and weights",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "finance-index-one"
+        },
+        {
           "name": "India GST HSN & SAC",
           "link": "https://gst-hsn-sac-api.vercel.app/docs",
           "description": "Indian GST HSN and SAC classification code lookup and search",
@@ -10601,6 +10691,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "finance-live-sec-form-4-insider-trades"
+        },
+        {
+          "name": "LoanGlass",
+          "link": "https://www.loanglass.com/developers/api/",
+          "description": "Today's US mortgage offers from 1,000+ lenders, lender track records and a daily rate index",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "finance-loanglass"
         },
         {
           "name": "matchwire.win",
@@ -10972,6 +11071,15 @@
           "slug": "finance-t21"
         },
         {
+          "name": "Tariff Changes",
+          "link": "https://tariffchanges.com/api/",
+          "description": "US import duty rates and landed cost estimates by product code and origin country",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "finance-tariff-changes"
+        },
+        {
           "name": "Tax Data",
           "link": "https://apilayer.com/developers/suite",
           "description": "Instant VAT number and tax validation across the globe",
@@ -11285,6 +11393,15 @@
           "https": true,
           "cors": "no",
           "link": "https://deedarc.com/rest-api/"
+        },
+        {
+          "name": "PredictAsiaX",
+          "slug": "finance-predictasiax",
+          "description": "Prediction market prices, rules, order books and price history. Reading needs no key.",
+          "auth": "",
+          "https": true,
+          "cors": "no",
+          "link": "https://docs.predictasiax.com/prediction-market-api-guide"
         }
       ]
     },
@@ -15970,6 +16087,15 @@
           "slug": "health-medlineplus-genetics"
         },
         {
+          "name": "MedTourism",
+          "link": "https://medtourism.guide/api/",
+          "description": "Prices that clinics abroad publish, each with its source URL and check date",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "health-medtourism"
+        },
+        {
           "name": "Meducate",
           "link": "https://meducateapi.com/docs",
           "description": "Structured MedlinePlus health topics with ICD-11 codes",
@@ -17938,6 +18064,15 @@
           "slug": "news-chronicling-america"
         },
         {
+          "name": "CLSTR",
+          "link": "https://clstr.news/developers",
+          "description": "News coverage grouped into events and ongoing stories, with outlet counts and dated timelines",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "news-clstr"
+        },
+        {
           "name": "Currents",
           "link": "https://currentsapi.services/",
           "description": "Real-time and historical global news with multilingual support",
@@ -18934,6 +19069,15 @@
           "slug": "open-data-prosto-tools"
         },
         {
+          "name": "Proxmint Blocked Sites",
+          "link": "https://proxmint.com/free-proxies/blocked-sites",
+          "description": "Which of the top 1,000 sites refuse datacenter IPs but open for residential ones, as JSON or CSV",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "open-data-proxmint-blocked-sites"
+        },
+        {
           "name": "PublicDataHub",
           "link": "https://publicdatahub.org/api",
           "description": "US public schools, hospitals and federal agency budgets as JSON/CSV, with provenance",
@@ -18995,6 +19139,15 @@
           "https": true,
           "cors": "yes",
           "slug": "open-data-repairinfo"
+        },
+        {
+          "name": "Robotics Rankings",
+          "link": "https://roboticsrankings.com/methodology/#data",
+          "description": "Robot specs and robotics companies as static JSON/CSV, every value with its source URL, CC BY 4.0",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "open-data-robotics-rankings"
         },
         {
           "name": "Scoop.it",
@@ -21403,6 +21556,15 @@
           "slug": "security-hackerone"
         },
         {
+          "name": "HARD Agent Check",
+          "link": "https://api.hard.fyi/openapi.json",
+          "description": "Check a company's agent card for lookalike domains and other risks",
+          "auth": "No",
+          "https": true,
+          "cors": "no",
+          "slug": "security-hard-agent-check"
+        },
+        {
           "name": "Hashable",
           "link": "https://hashable.space/pages/api/",
           "description": "A REST API to access high level cryptographic functions and methods",
@@ -21842,15 +22004,6 @@
           "https": true,
           "cors": "unknown",
           "link": "https://synthient.com/context"
-        },
-        {
-          "name": "HARD Agent Check",
-          "slug": "security-hard-agent-check",
-          "description": "Check a company's Personal Agent Protocol card for lookalike domains and other risks",
-          "auth": "",
-          "https": true,
-          "cors": "no",
-          "link": "https://api.hard.fyi/openapi.json"
         }
       ]
     },
@@ -23545,6 +23698,15 @@
           "slug": "sports-fitness-oddsradarwire"
         },
         {
+          "name": "OddsSocket",
+          "link": "https://oddssocket.com/docs/",
+          "description": "Sports odds from 760+ bookmakers in 54 countries over REST and WebSocket, with a free plan",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "sports-fitness-oddssocket"
+        },
+        {
           "name": "OpenF1",
           "link": "https://openf1.org/",
           "description": "Real-time and historical Formula 1 data including laps, car telemetry and positions",
@@ -23786,6 +23948,15 @@
           "https": false,
           "cors": "no",
           "slug": "sports-fitness-suredbits"
+        },
+        {
+          "name": "Tabularium",
+          "link": "https://tabularium.markets/docs",
+          "description": "UFC odds since 2007, Kalshi and Polymarket trades, and official results since 1993",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "no",
+          "slug": "sports-fitness-tabularium"
         },
         {
           "name": "TheRundown",
@@ -24484,6 +24655,15 @@
           "slug": "text-analysis-slopcheck"
         },
         {
+          "name": "Tafqeet",
+          "link": "https://ahmed-abdelhamed.com/en/tools/tafqeet-api/",
+          "description": "Numbers and money amounts to Arabic and English words for invoices and cheques, 20 currencies",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "text-analysis-tafqeet"
+        },
+        {
           "name": "Tisane",
           "link": "https://tisane.ai/",
           "description": "Text Analytics with focus on detection of abusive content and law enforcement applications",
@@ -24509,15 +24689,6 @@
           "https": true,
           "cors": "unknown",
           "slug": "text-analysis-watson-natural-language-understanding"
-        },
-        {
-          "name": "Tafqeet",
-          "slug": "text-analysis-tafqeet",
-          "description": "Converts numbers and money amounts to Arabic and English words, 20 currencies, no key",
-          "auth": "",
-          "https": true,
-          "cors": "yes",
-          "link": "https://ahmed-abdelhamed.com/en/tools/tafqeet-api/"
         }
       ]
     },
@@ -24901,6 +25072,15 @@
           "slug": "transportation-cts"
         },
         {
+          "name": "FlightByte",
+          "link": "https://flightbyte.dev/docs",
+          "description": "Flight status by number and date, with signed webhooks for delays, gates and cancellations",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "yes",
+          "slug": "transportation-flightbyte"
+        },
+        {
           "name": "FlyItalyADSB",
           "link": "https://flyitalyadsb.com/en/data/api/docs/",
           "description": "Live and historical ADS-B and MLAT aircraft positions worldwide, from a community receiver network",
@@ -25025,6 +25205,15 @@
           "https": false,
           "cors": "no",
           "slug": "transportation-metro-lisboa"
+        },
+        {
+          "name": "MileArc",
+          "link": "https://flightmilecalculator.com/api/",
+          "description": "WGS-84 airport flight distance, duration, CO2 proxy, EU261 band and 4,080 airports",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "transportation-milearc"
         },
         {
           "name": "Navitia",
@@ -25664,6 +25853,15 @@
           "https": true,
           "cors": "yes",
           "slug": "transportation-waymatrix"
+        },
+        {
+          "name": "Whentofly",
+          "link": "https://whentofly.io/free-flight-api",
+          "description": "Cheapest flight fares by month, weekend or trip length, with booking links",
+          "auth": "No",
+          "https": true,
+          "cors": "yes",
+          "slug": "transportation-whentofly"
         },
         {
           "name": "Windsock",
