@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 3028,
+    "totalAPIs": 3029,
     "totalCategories": 51,
-    "lastUpdated": "2027-01-02T12:04:52.526Z"
+    "lastUpdated": "2027-01-02T12:08:13.217Z"
   },
   "categories": [
     {
@@ -1415,6 +1415,15 @@
           "https": true,
           "cors": "no",
           "link": "https://tronix.rent/v1/dashboard"
+        },
+        {
+          "name": "BIU Payment Evidence API",
+          "slug": "blockchain-biu-payment-evidence-api",
+          "description": "Free read-only x402 and Circle USDC settlement evidence verification API for AI agents (no keys).",
+          "auth": "",
+          "https": true,
+          "cors": "no",
+          "link": "https://api.usebiu.com/openapi.json"
         }
       ]
     },

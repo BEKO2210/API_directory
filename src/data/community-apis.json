@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2027-01-02T12:04:52.263Z"
+    "lastUpdated": "2027-01-02T12:08:12.988Z"
   },
   "add": [
     {
@@ -1697,6 +1697,16 @@
       "https": true,
       "cors": "yes",
       "source_issue": 273
+    },
+    {
+      "name": "BIU Payment Evidence API",
+      "link": "https://api.usebiu.com/openapi.json",
+      "description": "Free read-only x402 and Circle USDC settlement evidence verification API for AI agents (no keys).",
+      "category": "Blockchain",
+      "auth": "",
+      "https": true,
+      "cors": "no",
+      "source_issue": 274
     }
   ],
   "remove": [],
