@@ -1,8 +1,8 @@
 {
   "meta": {
-    "totalAPIs": 3023,
+    "totalAPIs": 3024,
     "totalCategories": 51,
-    "lastUpdated": "2027-01-02T03:22:54.833Z"
+    "lastUpdated": "2027-01-02T05:11:41.293Z"
   },
   "categories": [
     {
@@ -24689,6 +24689,15 @@
           "https": true,
           "cors": "unknown",
           "slug": "text-analysis-watson-natural-language-understanding"
+        },
+        {
+          "name": "Veyra by RubricLock",
+          "slug": "text-analysis-veyra-by-rubriclock",
+          "description": "Classifies English text as human-written, AI-assisted or AI-generated.",
+          "auth": "apiKey",
+          "https": true,
+          "cors": "unknown",
+          "link": "https://rubriclock.com/developers/docs/quickstart"
         }
       ]
     },

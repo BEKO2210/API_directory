@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Community-contributed APIs that supplement the original public-apis dataset",
-    "lastUpdated": "2027-01-02T03:22:54.343Z"
+    "lastUpdated": "2027-01-02T05:11:40.980Z"
   },
   "add": [
     {
@@ -1647,6 +1647,16 @@
       "https": true,
       "cors": "no",
       "source_issue": 267
+    },
+    {
+      "name": "Veyra by RubricLock",
+      "link": "https://rubriclock.com/developers/docs/quickstart",
+      "description": "Classifies English text as human-written, AI-assisted or AI-generated.",
+      "category": "Text Analysis",
+      "auth": "apiKey",
+      "https": true,
+      "cors": "unknown",
+      "source_issue": 268
     }
   ],
   "remove": [],
