@@ -1657,6 +1657,15 @@
       "https": true,
       "cors": "unknown",
       "source_issue": 268
+    },
+    {
+      "name": "PolicyWorks Global Tax ID Validator",
+      "link": "https://tax-id.policyworks.com.au/",
+      "description": "Check tax and company registration identifier formats and checksums. Free without a key for 10 checks per IP address per day, with paid packs for more.",
+      "category": "Data Validation",
+      "auth": "",
+      "https": true,
+      "cors": "yes"
     }
   ],
   "remove": [],
